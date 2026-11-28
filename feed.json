@@ -1,8 +1,69 @@
 {
-  "last_updated": "2026-11-28T13:55:08.045448+00:00",
+  "last_updated": "2026-11-28T18:52:25.193582+00:00",
   "total_articles": 102,
-  "sources_checked": 60,
+  "sources_checked": 61,
   "articles": [
+    {
+      "id": "0b797386d4e4",
+      "title": "New Balance’s Waterproof Skate Shoe Is Basically a Thrash-able Winter Boot",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/premier-new-balance-numeric-gore-tex-770/",
+      "original_publish_time": "2026-11-28T18:33:00+00:00",
+      "scraped_time": "2026-11-28T18:45:14.092088+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "New Balance"
+      ],
+      "keywords_matched": [
+        "boot"
+      ],
+      "relevance_score": 6,
+      "summary": "Premier debuts its New Balance Numeric GORE-TEX 770 sneaker, complete with an ice-cold colorway & rugged winter-ready finishes.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "578d1ff1f80e",
+      "title": "Nike Sweetens Up The Air Force 1 Low For Valentine’s Day 2027",
+      "source_name": "Sneaker News",
+      "source_domain": "sneakernews.com",
+      "source_url": "https://sneakernews.com/2026/11/28/nike-air-force-1-low-valentines-day-ir2423-100/",
+      "original_publish_time": "2026-11-28T15:44:20+00:00",
+      "scraped_time": "2026-11-28T18:41:42.810949+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "sneakers"
+      ],
+      "relevance_score": 3,
+      "summary": "We’re still in the midst of the holiday shopping season, but Nike is already looking ahead to the next big gift-giving occasion. Valentine’s Day-themed sneakers... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Nike Sweetens Up The Air Force 1 Low For Valentine's Day 2027 appeared first on Sneaker News . The post Nike Sweetens Up The Air Force 1 Low For Valentine’s Day 2027 appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "ebdacbfdf9f7",
+      "title": "Footwear production in Azerbaijan records sharp growth in 2026 - AzerNews",
+      "source_name": "Google News - Footwear Industry",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA0YXBOM0piQ0JQWldVb0hXU050a1F5cDVWNWZua0s1U21sYXBZeFU5NE1vSnQxN0hLaFAtOXlELTRWUnhXbHhuZEpaNGtBLW1rTWg4Smtyaw?oc=5",
+      "original_publish_time": "2026-11-28T13:55:00+00:00",
+      "scraped_time": "2026-11-28T18:41:53.617145+00:00",
+      "time_delta_mins": 0,
+      "category": "Manufacturing",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "Footwear production in Azerbaijan records sharp growth in 2026 AzerNews",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "7d3395602036",
       "title": "Coordinated initiatives needed for sustainable development of leather industry: LFB - Bangladesh Sangbad Sangstha (BSS)",
@@ -2042,65 +2103,6 @@
       ],
       "relevance_score": 3,
       "summary": "Cactus Jack releases GTA Nike Air Force 1 Low sneakers with six-star stamps & money bands, all in honor of the latest video game launch.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "878521eaf282",
-      "title": "Leather, footwear workers get new minimum wage after six years - The Daily Star",
-      "source_name": "Google News - Bangladesh Garment",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMXV1QjJUWFNQWWhUSTluRjE1QXBfdks5THdydjliSXNtN3Zrek1idHdaQ0lSRWk3eG54SGlPQVJUbWpzaUE0cktiNFh0WWVLd01lUkZvMkRCYlB0Ukp3X0RkbVdDVFV3d3ZLek41TmpjZ0RJRzA3WWV1UTlfa3FSVHVlcW51VVZpQnBFdEVxcHRpekV4dmxudWRuWHdrdFBHX2doX0xmY1N4ODZ6d0Zpc1NxdVZXd2ZDZDhwWg?oc=5",
-      "original_publish_time": "2026-11-21T17:51:36+00:00",
-      "scraped_time": "2026-11-27T01:05:46.328188+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "Leather, footwear workers get new minimum wage after six years The Daily Star",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "b2ff95755d35",
-      "title": "Nike’s Fan-Favorite Air Max Boot Is Getting a Stealthy Black Foamposite Update for Winter",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/sneaker-news/nike-acg-air-max-goadome-low-foam-black-dark-smoke-gray-release-date-iv7693-001-1239461436/",
-      "original_publish_time": "2026-11-21T16:44:15+00:00",
-      "scraped_time": "2026-11-21T17:53:06.173109+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "boot"
-      ],
-      "relevance_score": 5,
-      "summary": "The latest ACG Air Max Goadome Low Foam is set to arrive at retail in December.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "bbe18842bb1d",
-      "title": "This label brings Indian craftsmanship to contemporary festive footwear - IndulgExpress",
-      "source_name": "Google News - Footwear Industry",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPREdrZU5vSHkxLU9FUUViakZpclR1MWEzRWU5eUtOQWJ2Q0NfYTJPVW5YOWhOdUpVX2xQQV80UW91TVFwaGwxRlE3MENmb1BDcjRQMHFGQUZQOGdmc1RPc09iWmNIVFRYTkR3bWd4c0hBWGRCd3lJampNRUNwcjEzYW9RcnF4UjlKZlRqRUNtQy13bWtOY3dOZHo5VFV1ZGxSY1NOZkk5RzZqSXR1eVNyU2kyMGlUUlZKOGtvUzNsN3hPcy0yR0dHejJISFhqckXSAdwBQVVfeXFMT0hTQWpGQ0s2VzFaV2ZMdDRSQ0JnYmF2T1J1eS1rWVd4VWtNN3o5Q25jVUdOc3BENFpKRjZiVGJDMW1MR3pkdHQ4bGtYZ0tDczZwcU5tMVFVX1czM3hCa29ybzJuN1ZLQkItd2JTVXMySlRNbE1iSVhaQjlfQzhscDNjckU3UWs2Sk8wbDhVeHRxUUpqaHhvN0F4YnVkNlVzRW9nczZ1RjFLY1hheGU4SU96SmwxWXhYMFNILXJ2STlmeHA4bVB3WHZLNVh6WXJLWVRsal8tNUJxZkZ6Tw?oc=5",
-      "original_publish_time": "2026-11-21T16:30:00+00:00",
-      "scraped_time": "2026-11-21T17:53:27.577957+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "This label brings Indian craftsmanship to contemporary festive footwear IndulgExpress",
       "ren_take": "",
       "image_url": ""
     }
