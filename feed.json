@@ -1,8 +1,51 @@
 {
-  "last_updated": "2026-11-28T18:52:25.193582+00:00",
-  "total_articles": 102,
-  "sources_checked": 61,
+  "last_updated": "2026-11-28T22:50:54.642800+00:00",
+  "total_articles": 101,
+  "sources_checked": 60,
   "articles": [
+    {
+      "id": "0ec8dbc0c713",
+      "title": "Paisaboys' Mega-Textural Nike Skate Shoes Are Wildly Good",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/paisaboys-nike-sb-paul-rodriguez-zoom-air-low/",
+      "original_publish_time": "2026-11-28T21:23:38+00:00",
+      "scraped_time": "2026-11-28T22:43:39.762798+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "shoes"
+      ],
+      "relevance_score": 5,
+      "summary": "Paisaboys redesigns the Nike SB Paul Rodriguez Zoom Air Low into a ultra-textural, western-inspired masterpiece. Here's everything on the wildly good release.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "ac19c2e94f50",
+      "title": "Nike Weaves Together Pretty Pink “Bottega” Jordans",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/jordan-1-low-mm-neo-pink/",
+      "original_publish_time": "2026-11-28T21:20:19+00:00",
+      "scraped_time": "2026-11-28T22:43:39.763429+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Nike",
+        "Jordan"
+      ],
+      "keywords_matched": [
+        "upper"
+      ],
+      "relevance_score": 5,
+      "summary": "The Air Jordan 1 Low \"Neo Pink\" is a new Method of Make sneaker with woven leather uppers. It's basically a \"Bottega\" purse for your feet.",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "0b797386d4e4",
       "title": "New Balance’s Waterproof Skate Shoe Is Basically a Thrash-able Winter Boot",
@@ -61,6 +104,25 @@
       ],
       "relevance_score": 3,
       "summary": "Footwear production in Azerbaijan records sharp growth in 2026 AzerNews",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "68881ea5b409",
+      "title": "Leather Foundation seeks Tk 5,000 crore fund for leather industry deve - dhakamagazine.com",
+      "source_name": "Google News - Leather Industry",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYTB6enZpcDg4NnFTNW5RQnJoUDJGRzRwbDVfeFJkUjdnOVdicGtxaFViT0RyRVVlQ2d6Tlo2VThaMmQ5UzRFRXBndEFVNFJMYldaM0I5SXQ3VERvOC12N29HNUp0VUFIMzdGdlZCM1E0S3RrNmFqRGdrVXY3dmdxV2dtbmhGUlQ4aFlxNUtZbHU3ak1hTnViZ2J5QVYxRVppX1l5MHZ4VE1WY3k0N3JWTGhNWnB2ODgxSElGYk05c3M?oc=5",
+      "original_publish_time": "2026-11-28T13:16:05+00:00",
+      "scraped_time": "2026-11-28T22:40:21.064379+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "leather industry"
+      ],
+      "relevance_score": 3,
+      "summary": "Leather Foundation seeks Tk 5,000 crore fund for leather industry deve dhakamagazine.com",
       "ren_take": "",
       "image_url": ""
     },
@@ -2020,89 +2082,6 @@
       ],
       "relevance_score": 5,
       "summary": "Summary Jerry Lorenzo has officially unveiled the Fear of God Trainer as his first independent sneaker model since parting ways with adidas in 2025The low-top silhouette features a lightweight mesh base overlaid with a molded synthetic cage and a contrasting suede toe capThe new athletic sneaker is officially slated to release in Summer 2027 Following his highly publicized departure from adidas in 2025, Jerry Lorenzo has officially introduced the independent Fear of God Trainer. Despite recent speculation regarding a potential return to Nike after the designer was spotted wearing vintage Moon Shoes, the new silhouette marks a definitive return to entirely in-house footwear for the luxury American label.The Fear of God Trainer opts for a low-cut profile, anchored by a breathable lightweight",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "0a84b8533d58",
-      "title": "Nike's Velvet Mary Jane Is a Cozy Lil' Ballerina Sneaker",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/nike-shox-z-calistra-black-velvet/",
-      "original_publish_time": "2026-11-21T21:58:09+00:00",
-      "scraped_time": "2026-11-21T22:03:39.077321+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "upper"
-      ],
-      "relevance_score": 3,
-      "summary": "Nike's Shox Z Calistra lands with soft black velvet uppers ahead of the winter season. Here's everything on the coziest Swoosh Mary Jane hybrid.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "79cb7a9511f7",
-      "title": "adidas Took the New Balance Route With Its All-New Techy Sneaker-Loafer",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/adidas-formotion-f50-loafer/",
-      "original_publish_time": "2026-11-21T21:50:10+00:00",
-      "scraped_time": "2026-11-21T22:03:39.076489+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Adidas",
-        "New Balance"
-      ],
-      "keywords_matched": [],
-      "relevance_score": 4,
-      "summary": "adidas drops a Formotion F50 Loafer inspired by its dadcore running shoe. It's also oozing New Balance energy.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "c4b52f552d3c",
-      "title": "Nike’s Olive Suede Sneaker-Boot Is a Dream Winter Shoe",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/nike-air-max-goadome-low-twilight-marsh/",
-      "original_publish_time": "2026-11-21T21:42:22+00:00",
-      "scraped_time": "2026-11-21T22:03:39.077936+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "boot"
-      ],
-      "relevance_score": 5,
-      "summary": "Nike's Air Max Goadome Low sneaker-boot gets an olive green suede makeover for its \"Twilight Marsh\" drop.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "12883c876772",
-      "title": "GTA's Most Wanted? Cactus Jack's Six-Star Nike Air Forces",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/cactus-jack-gta-nike-air-force-1-shoes/",
-      "original_publish_time": "2026-11-21T21:40:54+00:00",
-      "scraped_time": "2026-11-21T22:03:39.078524+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "sneakers"
-      ],
-      "relevance_score": 3,
-      "summary": "Cactus Jack releases GTA Nike Air Force 1 Low sneakers with six-star stamps & money bands, all in honor of the latest video game launch.",
       "ren_take": "",
       "image_url": ""
     }
