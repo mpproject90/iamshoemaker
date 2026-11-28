@@ -1,8 +1,68 @@
 {
-  "last_updated": "2026-11-28T04:47:10.863908+00:00",
-  "total_articles": 100,
-  "sources_checked": 61,
+  "last_updated": "2026-11-28T13:55:08.045448+00:00",
+  "total_articles": 102,
+  "sources_checked": 60,
   "articles": [
+    {
+      "id": "7d3395602036",
+      "title": "Coordinated initiatives needed for sustainable development of leather industry: LFB - Bangladesh Sangbad Sangstha (BSS)",
+      "source_name": "Google News - Leather Industry",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDMENLdnR5bk04dloxV3NvNVJYalZPaFRxNHRvYTBXQmMyMmZTdFk5bHJnZkNUYWRrcGthd2hiOWI0YmFDamVZdlN4bHhQTkpl?oc=5",
+      "original_publish_time": "2026-11-28T10:19:17+00:00",
+      "scraped_time": "2026-11-28T13:44:24.519718+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "leather industry"
+      ],
+      "relevance_score": 3,
+      "summary": "Coordinated initiatives needed for sustainable development of leather industry: LFB Bangladesh Sangbad Sangstha (BSS)",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "6f79dc0aa371",
+      "title": "Fashion for Good launches a footwear project to improve carbon data - Textile Today",
+      "source_name": "Google News - Footwear Industry",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVm5saVJHbVMybWp6RmJYOG1JeTRRRUJmYWpGQzhLLUlrVkRmejRSWlRGYkUzWEhuYWZXenBrdU5td2M4QjEyQU41NHcwMkUtN1pTSTlFVTI5WnVSaEIyOVdiSHVlM1JoaDRJT3BqbzNxNHZ2dG96M3hpZFVHTXUyRDBTT3o4RXN2Uk1SWmtDc3lTbTByUW5mdVY5dXJBTzl1?oc=5",
+      "original_publish_time": "2026-11-28T06:45:21+00:00",
+      "scraped_time": "2026-11-28T13:44:22.662334+00:00",
+      "time_delta_mins": 0,
+      "category": "Sustainability",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "Fashion for Good launches a footwear project to improve carbon data Textile Today",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "b804cae8b3b2",
+      "title": "Jun Takahashi’s UNDERCOVER and Nike Return With a Minimalist GYAKUSOU Capsule",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/11/nike-undercover-gyakusou-collab-release-info",
+      "original_publish_time": "2026-11-28T06:00:51+00:00",
+      "scraped_time": "2026-11-28T13:44:11.700207+00:00",
+      "time_delta_mins": 0,
+      "category": "Trade Data",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "footwear",
+        "upper"
+      ],
+      "relevance_score": 4,
+      "summary": "Summary Nike and UNDERCOVER revive GYAKUSOU after a five-year hiatus.Highlights include the Alphafly 4 SP, Vomero Plus SP, and AeroLoft apparel.Drops start December 3 at UNDERCOVER before a December 11 global release. Jun Takahashi’s UNDERCOVER and Nike have officially unveiled the Holiday 2026 GYAKUSOU collection, marking the running label’s first release since 2021. Centered on 16 years of Nike innovation and Takahashi’s dual perspective as a designer and runner, the capsule evolves the “running in reverse” ethos for a new generation.Rather than using its historically eclectic palettes, GYAKUSOU strips back the colors to tonal whites and earthy greens. Headlining the footwear is the Alphafly 4 SP ($275 USD) in “Sail/Sequoia/University Red,” featuring an Atomknit upper, wider carbon Flypl",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "3fd51a7fbd95",
       "title": "Proposed US tariff puts $7.74b Bangladesh apparel exports under pressure",
@@ -19,6 +79,27 @@
       ],
       "relevance_score": 3,
       "summary": "The proposed US tariff of up to 18% on Bangladeshi goods has raised fresh concerns for the country's garment industry. Although exporters expect limited immediate disruption because competing supplier...",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "3017d2e99da7",
+      "title": "Denim Tears Wraps Timberland's 6-Inch Boot and Field Boot in Cotton Wreaths and Denim",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/11/denim-tears-timberland-6-inch-boot-field-boot-tb0a5rnwa5k-tb0a5pkm06i-release-info",
+      "original_publish_time": "2026-11-28T04:00:24+00:00",
+      "scraped_time": "2026-11-28T13:44:11.702893+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Timberland"
+      ],
+      "keywords_matched": [
+        "boot"
+      ],
+      "relevance_score": 6,
+      "summary": "Summary Denim Tears and Timberland rework the 6-Inch and Field Boots for winter.The duo pairs embossed cotton wreath black nubuck with dark blue denim.Both boots release December 3 via BSTN for $340 and $400. Name: Denim Tears x Timberland 6-Inch Boot, Denim Tears x Timberland Field Boot DenimColorway: Black/Black, Dark Blue/TanSKU:TB0A5RNWA5K, TB0A5PKM06IMSRP:$400, $340 USDRelease Date: December 3Where to Buy: BSTNTremaine Emory’s Denim Tears is joining forces with Timberland to put a signature spin on two winter staples. Spanning the iconic 6-Inch Boot and the rugged Field Boot, the two-piece capsule turns the label’s most recognizable motifs into cold-weather-ready styles.Leading the collection, the Denim Tears x Timberland 6-Inch Boot arrives in a stealthy black-on-black nubuck constru",
       "ren_take": "",
       "image_url": ""
     },
@@ -2020,46 +2101,6 @@
       ],
       "relevance_score": 3,
       "summary": "This label brings Indian craftsmanship to contemporary festive footwear IndulgExpress",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "94a4a027377b",
-      "title": "Nike Hits the Grid With a Long-Term Formula 1 Partnership Starting in 2027",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/11/nike-formula-1-f1-partnership-announcement-info",
-      "original_publish_time": "2026-11-21T08:00:35+00:00",
-      "scraped_time": "2026-11-21T13:05:47.079723+00:00",
-      "time_delta_mins": 0,
-      "category": "Supply Chain",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "Summary Nike becomes an official Formula 1 partner from the 2027 season under a long-term global agreementThe deal spans uniforms for F1 event staff, sporting apparel for F1 ACADEMY and fan collections across footwear, apparel and accessoriesA limited Nike x Las Vegas Grand Prix capsule debuts during race weekend, with more limited capsules planned from 2027 Nike and Formula 1 have signed a long-term global partnership that makes the Swoosh an official F1 partner from the 2027 season, with a remit that runs from event uniforms to fan-facing sportswear. Neither company has put a number on the term, but the scope is clearly mapped, covering F1’s own staff, the all-female F1 ACADEMY series, fan collections and new race-weekend experiences.The most direct piece of the agreement puts Nike in ch",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "86ce3d9ba351",
-      "title": "Vietnam and South Africa promote value chain linkages in the leather, footwear, and handbag industries. - Vietnam.vn",
-      "source_name": "Google News - Footwear Industry",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNHpOb0hMMFhKN0duc2hnSWVVaWtPdUJ3VHJpYlcxZmpRZk10Mmw2M0JHUmVLdFU2bmpRYmtaZF95cjBQS1JDemItUFVGakdkQ3VENW1hMkFYNHFnbmVNS1RBcjJKOU5Nc3l5ckxOd2gxamk5UHpHRHNuWjRtTGIxLURta3NOaXNURHV2NUNlbGFPaWI2cnlRcG9uNVN5M1NSVWc?oc=5",
-      "original_publish_time": "2026-11-21T07:32:28+00:00",
-      "scraped_time": "2026-11-21T13:05:57.610057+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "Vietnam and South Africa promote value chain linkages in the leather, footwear, and handbag industries. Vietnam.vn",
       "ren_take": "",
       "image_url": ""
     }
