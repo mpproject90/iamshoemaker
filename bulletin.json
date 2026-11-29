@@ -1,6 +1,107 @@
 {
-  "last_updated": "2026-11-22T16:01:39.592035+00:00",
+  "last_updated": "2026-11-29T16:48:18.544298+00:00",
   "bulletins": [
+    {
+      "id": "wk48-2026",
+      "week_number": 48,
+      "year": 2026,
+      "date_from": "2026-11-23",
+      "date_to": "2026-11-29",
+      "published": "2026-11-29T16:48:18.543791+00:00",
+      "intro": "Week 48 arrives with the industry still navigating the tension between material innovation and commercial reality — KEEN's recyclability admission, a surge in textured leather collaborations, and waterproofing becoming a category expectation rather than a premium signal. The noise is in the drops; the signal is in what brands are quietly communicating about where product is heading. Read accordingly.",
+      "articles": [
+        {
+          "title": "KEEN is trying to solve one of the footwear industry's biggest problems, but its sustainability chief says \"we're not there yet\" when it comes to fully recyclable shoes - T3",
+          "source_name": "Google News - Footwear Industry",
+          "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSFpjMEJuZzZ5WGpScThmNm1UdWV2YmNRVGJ3TXN3MWNFbWxoTmFUNUxIcXdjV2ZERFdCOHduZEJZMFRySVpxaTctOE1SZzVRY1R2WGQtaGNCQ3RhTXJTLW5NVHBDSWVXV2lWTDRIeTZrRFZSeFJ6YjRvVWVXZGhqM1VnR2lsZ0ZsUjRDbWd3?oc=5",
+          "category": "Retail",
+          "relevance_score": 11,
+          "original_publish_time": "2026-11-24T13:15:00+00:00",
+          "misaki_take": ""
+        },
+        {
+          "title": "From Converse to Salomon, the Seven Best Sneakers to Cop This Week",
+          "source_name": "Highsnobiety",
+          "source_url": "https://www.highsnobiety.com/p/the-seven-best-sneakers-to-cop-this-week-november-week-4/",
+          "category": "Brand News",
+          "relevance_score": 8,
+          "original_publish_time": "2026-11-24T15:34:47+00:00",
+          "misaki_take": "Noah x Converse and tactical HOKA in the same weekly roundup signals how thoroughly the performance-lifestyle boundary has collapsed — brands are no longer choosing a lane, they are licensing across all of them simultaneously. For sourcing teams, this translates to increasingly fragmented SKU runs, which pressures factory MOQs and complicates capacity planning for mid-tier suppliers."
+        },
+        {
+          "title": "All the Best Shoes Look Like Your Grandma’s Couch",
+          "source_name": "Highsnobiety",
+          "source_url": "https://www.highsnobiety.com/p/clarks-kith-grandma-shoes/",
+          "category": "Retail",
+          "relevance_score": 8,
+          "original_publish_time": "2026-11-23T22:22:00+00:00",
+          "misaki_take": ""
+        },
+        {
+          "title": "Vans’ Cozy Boots Are Genuinely UGG-cellent",
+          "source_name": "Highsnobiety",
+          "source_url": "https://www.highsnobiety.com/p/vans-mid-slip-platform-light/",
+          "category": "Brand News",
+          "relevance_score": 8,
+          "original_publish_time": "2026-11-22T21:04:37+00:00",
+          "misaki_take": ""
+        },
+        {
+          "title": "Timberland x Aimé Leon Dore Remaster the 6-Inch Boot in Twill-Embossed C.F. Stead Leather",
+          "source_name": "Hypebeast",
+          "source_url": "https://hypebeast.com/2026/11/timberland-aime-leon-dore-fall-winter-fw-2026-collaboration-collection-release-info",
+          "category": "Leather",
+          "relevance_score": 7,
+          "original_publish_time": "2026-11-29T08:00:39+00:00",
+          "misaki_take": "C.F. Stead is a Saddler's leather merchant out of Leeds with a waiting list — specifying their hide on a collab upper is a deliberate provenance signal that cannot be replicated by substituting a comparable tannery, and both parties know it. This is fifth-installment partnership maturity: the leather selection is doing the storytelling so the design doesn't have to work as hard."
+        },
+        {
+          "title": "The Nike Mind 001 \"Electric Green\" Hides Its Loudest Color Underfoot",
+          "source_name": "Hypebeast",
+          "source_url": "https://hypebeast.com/2026/11/nike-mind-001-electric-green-hq4307-702-official-images",
+          "category": "Leather",
+          "relevance_score": 7,
+          "original_publish_time": "2026-11-29T02:30:59+00:00",
+          "misaki_take": ""
+        },
+        {
+          "title": "New Balance’s Waterproof Skate Shoe Is Basically a Thrash-able Winter Boot",
+          "source_name": "Highsnobiety",
+          "source_url": "https://www.highsnobiety.com/p/premier-new-balance-numeric-gore-tex-770/",
+          "category": "Retail",
+          "relevance_score": 6,
+          "original_publish_time": "2026-11-28T18:33:00+00:00",
+          "misaki_take": ""
+        },
+        {
+          "title": "Denim Tears Wraps Timberland's 6-Inch Boot and Field Boot in Cotton Wreaths and Denim",
+          "source_name": "Hypebeast",
+          "source_url": "https://hypebeast.com/2026/11/denim-tears-timberland-6-inch-boot-field-boot-tb0a5rnwa5k-tb0a5pkm06i-release-info",
+          "category": "Leather",
+          "relevance_score": 6,
+          "original_publish_time": "2026-11-28T04:00:24+00:00",
+          "misaki_take": "Embossed nubuck with a cotton wreath pattern at $340–$400 retail is a deliberate exercise in material contrast — nubuck's surface receptivity to deep embossing is high, but pattern registration across a three-dimensional lasted upper requires tight die alignment that adds cost at the clicking and embossing stage. The denim colorway on the Field Boot will be the inventory risk: dark indigo on nubuck reads beautifully in studio photography and unpredictably in-store lighting, which historically drives higher return rates on collab drops."
+        },
+        {
+          "title": "Aimé Leon Dore Adds A Twill Texture To Timberland’s 6″ Boot",
+          "source_name": "Sneaker News",
+          "source_url": "https://sneakernews.com/2026/11/27/ald-aime-leon-dore-timberland-6-inch-boot/",
+          "category": "Brand News",
+          "relevance_score": 6,
+          "original_publish_time": "2026-11-27T19:00:06+00:00",
+          "misaki_take": ""
+        },
+        {
+          "title": "Asian footwears pays tribute to artisans shaping India's footwear industry on International Shoemaker Day - IFAB MEDIA",
+          "source_name": "Google News - Footwear Industry",
+          "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xV1BBZm1pVEF6M0RPMDVhMzl2dlowUlBvYXE3NVNaWkJCQ1MxVlE0WXl5dVpYUU0wcnBkMWpLb0Nwb1VtTFJXZzktSF8xTDU1YTZaVEZYWjJLcHZxSFl3c28xeEM?oc=5",
+          "category": "Retail",
+          "relevance_score": 6,
+          "original_publish_time": "2026-11-27T12:05:23+00:00",
+          "misaki_take": "India's artisan footwear base — concentrated in Agra, Kanpur, and Chennai — represents genuine technical depth that the global sourcing community continues to underutilize relative to its capacity and cost position. As Bangladesh wage pressures mount and Vietnam FOB floors creep upward, India's combination of leather-to-last vertical integration and an underappreciated skilled labor pool deserves a more serious look in sourcing diversification conversations."
+        }
+      ]
+    },
     {
       "id": "wk47-2026",
       "week_number": 47,
@@ -907,107 +1008,6 @@
           "relevance_score": 6,
           "original_publish_time": "2026-09-24T07:01:51+00:00",
           "misaki_take": "At $175 USD with croc-embossed leather, Nike is testing whether the Goadome Low can hold a premium price tier that the original high-top never consistently commanded — the silhouette reduction alone does not justify the material upgrade unless the emboss quality is visibly distinct from mid-tier alternatives already on the market. Factory allocation for this SKU will be critical: embossed leather colorways in two-way colorblocking require tighter roll matching tolerances, and a November shelf date with an October 6 drop gives almost no buffer for a production or logistics deviation."
-        }
-      ]
-    },
-    {
-      "id": "wk38-2026",
-      "week_number": 38,
-      "year": 2026,
-      "date_from": "2026-09-14",
-      "date_to": "2026-09-20",
-      "published": "2026-09-20T12:56:19.426312+00:00",
-      "intro": "Week 38 lands with a familiar tension: brands chasing story through collaboration while the supply chain underneath them recalibrates after years of structural overcorrection. India's leather export ambitions are accelerating at the same moment Dick's is telling anyone who will listen that legacy silhouette inventory is choking the athletic floor. These two signals are not unrelated.",
-      "articles": [
-        {
-          "title": "NN.07 and Fracap Reunite for a Third M127 Boot Collaboration",
-          "source_name": "Hypebeast",
-          "source_url": "https://hypebeast.com/2026/9/nn-07-fracap-third-collaboration-m127-boots-release-info",
-          "category": "Leather",
-          "relevance_score": 8,
-          "original_publish_time": "2026-09-20T06:15:20+00:00",
-          "misaki_take": "A third collaboration on the same silhouette tells you everything about where the margin sits — Fracap's Vibram-soled, Italian-constructed M127 holds its retail integrity precisely because both partners resist the temptation to novelty-chase. At $450 FOB economics on a Vibram-outsole mountain boot built in Italy, the brand is not competing on price; it is competing on provenance repeatability, which is a defensible position very few labels actually achieve."
-        },
-        {
-          "title": "Vans Mixes Up The Half Cab With Floral Tapestries And Vibram Soles",
-          "source_name": "Sneaker News",
-          "source_url": "https://sneakernews.com/2026/09/18/vans-half-cab-33-decon-floral-tapestry/",
-          "category": "Brand News",
-          "relevance_score": 7,
-          "original_publish_time": "2026-09-18T17:00:41+00:00",
-          "misaki_take": "Vibram appearing on a second headline this week is not coincidence — outsole upgrading is becoming the premium signal of choice for brands that cannot justify a full construction overhaul at current FOB pressure points. The Half Cab with a Vibram unit is a relatively low-cost BOM intervention that shifts perceived value upward without touching the last, the upper pattern, or the factory line."
-        },
-        {
-          "title": "These Are the Best Shoes for Lower Back Pain, According to Podiatrists—Including Brooks, Hoka and More - EatingWell",
-          "source_name": "Google News - Sneaker Brand",
-          "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVmlKanNDcjJpWkVOZUlIN0xYZkp2QVNNOWZ6WFZhcFNIYnpzVU5EY2p0N3Jvdy1wOUdsSEhDQzNsa0pIYXZ5bU9lTElRNi15V1pwZmxkb0hYZUFQdW11U1BDUS0yT0RiUGFFa0xKR1Z0ai1yMkc4cjhIZlNabTZqc2x2Z0VFcGtBMGlsSFJWZHU1cm8?oc=5",
-          "category": "Retail",
-          "relevance_score": 7,
-          "original_publish_time": "2026-09-18T05:30:00+00:00",
-          "misaki_take": "Editorial health validation from registered podiatrists is now a core channel strategy for performance-comfort brands, and Brooks and Hoka have built enough clinical credibility to own that placement consistently. For sourcing teams, this matters because it anchors retail price floors — a shoe that a podiatrist recommends does not discount easily, which protects FOB negotiating position upstream."
-        },
-        {
-          "title": "The S’YTE x MOONSTAR 001 Marks a New Footwear Chapter for Yohji Yamamoto’s Label",
-          "source_name": "Hypebeast",
-          "source_url": "https://hypebeast.com/2026/9/yohji-yamamoto-syte-moonstar-logo-cotton-canvas-sneakers-gc-001-black-white-collaboration-release-info",
-          "category": "Quality",
-          "relevance_score": 7,
-          "original_publish_time": "2026-09-17T12:16:05+00:00",
-          "misaki_take": ""
-        },
-        {
-          "title": "Dick’s Ed Stack: Inventory Misalignment Is the Problem in Athletic Footwear, Not Demand",
-          "source_name": "Footwear News",
-          "source_url": "https://wwd.com/footwear-news/shoe-industry-news/dicks-ed-stack-athletic-footwear-overcapacity-legacy-shoes-1239234726/",
-          "category": "Manufacturing",
-          "relevance_score": 7,
-          "original_publish_time": "2026-09-15T20:13:29+00:00",
-          "misaki_take": ""
-        },
-        {
-          "title": "Nike Air Force 1 Low \"Leopard\" Features All-Over Printed Canvas Upper",
-          "source_name": "Hypebeast",
-          "source_url": "https://hypebeast.com/2026/9/nike-air-force-1-low-leopard-ja5714-900-official-look-release-info",
-          "category": "Retail",
-          "relevance_score": 7,
-          "original_publish_time": "2026-09-15T03:49:47+00:00",
-          "misaki_take": "Printed canvas upper substitution on the AF1 silhouette is a BOM cost lever dressed as a design story — canvas over the standard tumbled leather meaningfully reduces material cost while the print treatment justifies the departure aesthetically. The risk is that it trains a loyal consumer base to accept lower-cost construction at unchanged retail, which compresses the margin rationale for the leather version long-term."
-        },
-        {
-          "title": "Balenciaga and J.M. Weston Team up on Hybrid Footwear Collection for Winter 2026",
-          "source_name": "Hypebeast",
-          "source_url": "https://hypebeast.com/2026/9/balenciaga-j-m-weston-hybrid-footwear-winter-2026-collaboration-collection-release-info",
-          "category": "Leather",
-          "relevance_score": 6,
-          "original_publish_time": "2026-09-18T05:07:08+00:00",
-          "misaki_take": "J.M. Weston's Limoges ateliers running alongside Balenciaga's design direction is a pairing that works structurally because Weston's Goodyear-welt heritage is bankable provenance — it gives the collaboration a construction argument, not just a logo argument. Soft calf and Nappa leather in brogues and d'Orsay silhouettes at luxury price points is a tannery-upstream story worth watching, as consistent demand for these grades of French and Italian calf keeps hide pricing firm through Q4."
-        },
-        {
-          "title": "Two Decades of Studying Feet Went Into These Shoes",
-          "source_name": "Highsnobiety",
-          "source_url": "https://www.highsnobiety.com/p/footworks-brand-interview/",
-          "category": "Leather",
-          "relevance_score": 6,
-          "original_publish_time": "2026-09-17T18:33:00+00:00",
-          "misaki_take": "Footworks is executing the most disciplined brand architecture in this week's coverage — leading with the insole engineer's credentials rather than the leather aesthetic inverts the usual luxury footwear pitch and makes the functional claim the anchor. For product development teams, this is a reminder that biomechanical R&D amortized over twenty years is a moat that no fast-follow competitor can replicate in a single season brief."
-        },
-        {
-          "title": "Footwear industry is backbone of India’s economy: Union Minister Giriraj Singh - News On AIR",
-          "source_name": "Google News - Footwear Industry",
-          "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ29UaXZQZHFWUm1nX2FHV3h5VGlhdFRaX01vcllPcGc2bU5fRFdmR282RjQ1ZnkyTE9Ic0drOHQ2SjM3NkI5ZFI3eEZsRHUyaTI0LW15clpXMnJYcS15QmN6Qy0xR1NEbVd0QVp6b0taVXVkZXVYNUxsdHdlX2JFUGtKLUFXenJ6eVdxU1I5NF9ud2tPVTFLM3hwbmNZdHl4cFFZdQ?oc=5",
-          "category": "Sustainability",
-          "relevance_score": 6,
-          "original_publish_time": "2026-09-17T14:05:42+00:00",
-          "misaki_take": ""
-        },
-        {
-          "title": "Leather, Footwear Exports May Jump To USD 5.5 Bn In 2026-27, Up Over 12%: CLE Chairman - KNN India",
-          "source_name": "Google News - India Leather",
-          "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbzY4RnNHNjFuRnVKazhkcHZXTHBmOTU2Zm04THdablJyc2VZRVZ2NEdGNjEwbGdyQzZMOXhzTGNIWEttNlRDUXgwa00zX1Q3LW5qX05MWk0wTmd6ekJ2YXZjVG9FVER1REhHck04MVkwZ2pxSjJOVHpqbXh4dkNLdEpMd0N6MFNMZFRzVmxlN25xZjJkc0hxVHlFbWhZLVh4TDROdGkxbkVGSElnMS1nNjVxb056NEZ5SC1QRi1jaUdUU0VsXzZreA?oc=5",
-          "category": "Leather",
-          "relevance_score": 6,
-          "original_publish_time": "2026-09-17T11:37:15+00:00",
-          "misaki_take": "A 12% export growth projection from the Council for Leather Exports is aggressive but not implausible given current order diversion patterns, and if tannery and finishing capacity in Chennai and Kanpur can absorb the volume without compressing lead times, FOB pricing discipline should hold. The variable to watch is wet-blue and crust leather import throughput — if Indian tanneries are running on constrained raw hide supply while chasing export volume, quality consistency will be the first casualty."
         }
       ]
     }
