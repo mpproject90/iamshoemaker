@@ -1,8 +1,31 @@
 {
-  "last_updated": "2026-11-28T22:50:54.642800+00:00",
-  "total_articles": 101,
-  "sources_checked": 60,
+  "last_updated": "2026-11-29T03:45:20.025704+00:00",
+  "total_articles": 103,
+  "sources_checked": 61,
   "articles": [
+    {
+      "id": "f6698216c1ee",
+      "title": "The Nike Mind 001 \"Electric Green\" Hides Its Loudest Color Underfoot",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/11/nike-mind-001-electric-green-hq4307-702-official-images",
+      "original_publish_time": "2026-11-29T02:30:59+00:00",
+      "scraped_time": "2026-11-29T03:34:21.992881+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "hide",
+        "outsole",
+        "sole"
+      ],
+      "relevance_score": 7,
+      "summary": "Name: Nike Mind 001 \"Electric Green\"Colorway: Lemon Twist/Electric Green-Metallic PlatinumSKU: HQ4307-702MSRP: $90 USDRelease Date: Holiday 2026Nike is gearing up to release the Nike Mind 001 in a new \"Electric Green\" colorway, according to official images that recently surfaced. The pair works in Lemon Twist, Electric Green and Metallic Platinum, and the brightest of the three shades sits where most people will only spot it in motion.From the outside, the Mind 001 keeps things fairly calm with a soft Lemon Twist base across the exterior. The real punch comes from Electric Green, which lines the interior and runs through the outsole. The same green picks out each of the cushioning nodes on the underside, so the most vivid part of the shoe shows up mostly in a flash of sole. Metallic Platin",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "0ec8dbc0c713",
       "title": "Paisaboys' Mega-Textural Nike Skate Shoes Are Wildly Good",
@@ -64,6 +87,25 @@
       ],
       "relevance_score": 6,
       "summary": "Premier debuts its New Balance Numeric GORE-TEX 770 sneaker, complete with an ice-cold colorway & rugged winter-ready finishes.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "c9501a89afb3",
+      "title": "You need to replace your sneakers every 6 months — 37+ Black Friday sneaker deals to shop now - NBC News",
+      "source_name": "Google News - Sneaker Brand",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdGRfdURxZnBwa1QtU0FaM183SFhyS2IxTHFBZjJ6OWVpUjNUU25KWWJYVDhDSm1DcGF3ckZEQlk2bm5tNi11NHBkeHVXYmxjWDdyb3k3TFdOMGh3Y2ViNm5HNVJzZUZ1XzNFaW53Z1pyVDI2eE00ZHA3YUVxa2hqRV9rRXJ2cEM2TXc?oc=5",
+      "original_publish_time": "2026-11-28T17:55:08+00:00",
+      "scraped_time": "2026-11-29T03:34:33.742836+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "sneakers"
+      ],
+      "relevance_score": 3,
+      "summary": "You need to replace your sneakers every 6 months — 37+ Black Friday sneaker deals to shop now NBC News",
       "ren_take": "",
       "image_url": ""
     },
