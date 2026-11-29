@@ -1,8 +1,71 @@
 {
-  "last_updated": "2026-11-29T19:12:19.894022+00:00",
+  "last_updated": "2026-11-29T23:09:20.236907+00:00",
   "total_articles": 102,
-  "sources_checked": 60,
+  "sources_checked": 61,
   "articles": [
+    {
+      "id": "88739c3be55d",
+      "title": "Thanks to Y-3, the Sleekest Stan Smith Dress Shoes Exist",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/adidas-y-3-stan-smith-sq/",
+      "original_publish_time": "2026-11-29T21:07:22+00:00",
+      "scraped_time": "2026-11-29T23:02:04.479966+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Adidas"
+      ],
+      "keywords_matched": [
+        "shoes",
+        "upper"
+      ],
+      "relevance_score": 5,
+      "summary": "Y-3's adidas Stan Smith SQ is basically a full-on dress sneaker complete with a heel, sleek leather uppers, & square-toes.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "9506733eba42",
+      "title": "adidas Covers The Samba In Bedazzled Jewel Netting",
+      "source_name": "Sneaker News",
+      "source_domain": "sneakernews.com",
+      "source_url": "https://sneakernews.com/2026/11/29/adidas-samba-jewel-netting/",
+      "original_publish_time": "2026-11-29T21:00:21+00:00",
+      "scraped_time": "2026-11-29T22:58:28.078339+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Adidas",
+        "Vans"
+      ],
+      "keywords_matched": [],
+      "relevance_score": 3,
+      "summary": "adidas has been feeling really bejeweled lately, simultaneously riding and driving the trend of jewel-covered lifestyle silhouettes with Vans as its main co-pilot. No model... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post adidas Covers The Samba In Bedazzled Jewel Netting appeared first on Sneaker News . The post adidas Covers The Samba In Bedazzled Jewel Netting appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "6aeefb2a9e93",
+      "title": "Nike's Tasty “7-Eleven” Air Maxes Are Back in Business",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/nike-air-max-95-7-eleven-sneakers/",
+      "original_publish_time": "2026-11-29T20:52:43+00:00",
+      "scraped_time": "2026-11-29T23:02:04.479469+00:00",
+      "time_delta_mins": 0,
+      "category": "Trade Data",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "sneakers"
+      ],
+      "relevance_score": 3,
+      "summary": "Nike's Air Max 95 Big Bubble \"7-Eleven\" sneakers are back on the menu following the dismissal of the viral trademark lawsuit.",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "9383b537a055",
       "title": "adidas’ Military Sneaker Was Already Good. Now, It’s Flat-out Perfect",
@@ -2043,71 +2106,6 @@
       ],
       "relevance_score": 3,
       "summary": "Summary Disney is currently in early development on a new sequel to the beloved holiday classic 'Home Alone'Original star Macaulay Culkin is collaborating with Seth Rogen and Evan Goldberg to shape the scriptRogen and Goldberg will also produce the highly anticipated project through their Point Grey banner Disney is officially in early development on a new Home Alone reboot. Shaping the script alongside original franchise star Macaulay Culkin, comedy heavyweights Seth Rogen and Evan Goldberg are spearheading the project and will produce the upcoming film through their Point Grey banner.While official plot details and casting decisions remain strictly under wraps, the announcement arrives following recent reports that Culkin was eyeing a return to the historic franchise. The nostalgic rumor",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "e881bc960a45",
-      "title": "adidas’ Steel-Toe Superstar Works Hard, Flexes Harder",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/nati-lopez-adidas-superstar-ii-shoes/",
-      "original_publish_time": "2026-11-22T21:10:37+00:00",
-      "scraped_time": "2026-11-22T22:20:38.864645+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "Adidas"
-      ],
-      "keywords_matched": [
-        "boot"
-      ],
-      "relevance_score": 3,
-      "summary": "Nati Lopez treats her adidas Superstar II sneaker like a work boot, giving it \"steel toes\" & vintage-style leather.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "426513944509",
-      "title": "Vans’ Cozy Boots Are Genuinely UGG-cellent",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/vans-mid-slip-platform-light/",
-      "original_publish_time": "2026-11-22T21:04:37+00:00",
-      "scraped_time": "2026-11-22T22:20:38.865497+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [
-        "Vans",
-        "UGG"
-      ],
-      "keywords_matched": [
-        "boot",
-        "shoes"
-      ],
-      "relevance_score": 8,
-      "summary": "Vans' Mid Slip Platform Light shoes marries UGG-level coziness with the brand's slip-on boot design.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "32b177519264",
-      "title": "Studio Hagel and ASICS’ Recycled Neotide Is Back In Grey And Black",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/11/22/asics-studio-hagel-neotide-1203a862-001-1203a862-020/",
-      "original_publish_time": "2026-11-22T21:00:52+00:00",
-      "scraped_time": "2026-11-22T22:16:59.734934+00:00",
-      "time_delta_mins": 0,
-      "category": "Manufacturing",
-      "brands_mentioned": [
-        "ASICS"
-      ],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "It’s an unfortunate fact that green manufacturing really isn’t something you hear about as much in footwear any longer. Around the turn of the decade,... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Studio Hagel and ASICS' Recycled Neotide Is Back In Grey And Black appeared first on Sneaker News . The post Studio Hagel and ASICS’ Recycled Neotide Is Back In Grey And Black appeared first on Sneaker News .",
       "ren_take": "",
       "image_url": ""
     }
