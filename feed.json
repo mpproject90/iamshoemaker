@@ -1,8 +1,72 @@
 {
-  "last_updated": "2026-11-29T14:01:38.961067+00:00",
-  "total_articles": 101,
-  "sources_checked": 61,
+  "last_updated": "2026-11-29T19:12:19.894022+00:00",
+  "total_articles": 102,
+  "sources_checked": 60,
   "articles": [
+    {
+      "id": "9383b537a055",
+      "title": "adidas’ Military Sneaker Was Already Good. Now, It’s Flat-out Perfect",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/adidas-bw-army-lo-pro/",
+      "original_publish_time": "2026-11-29T18:51:49+00:00",
+      "scraped_time": "2026-11-29T19:05:13.683867+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Adidas"
+      ],
+      "keywords_matched": [
+        "sole"
+      ],
+      "relevance_score": 3,
+      "summary": "adidas releases a BW Army Lo Pro sneaker, an extra-luxe, thin-soled version of the stylish military trainer.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "fa2d80decc34",
+      "title": "Solefly’s Air Jordan \"Boxing\" Shoes Are Total Knockouts",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/solefly-jordan-5/",
+      "original_publish_time": "2026-11-29T18:11:20+00:00",
+      "scraped_time": "2026-11-29T19:05:13.684375+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [
+        "Jordan"
+      ],
+      "keywords_matched": [
+        "shoes",
+        "sole"
+      ],
+      "relevance_score": 8,
+      "summary": "SoleFly returns with an Air Jordan 5 sneaker collaboration featuring boxing-style details & a vintage-style finishes.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "70909bf6fe4f",
+      "title": "SoleFly Jordan 5, Westside Gunn Saucony, And This Week’s Best Releases",
+      "source_name": "Sneaker News",
+      "source_domain": "sneakernews.com",
+      "source_url": "https://sneakernews.com/2026/11/29/sneaker-releases-november-30-december-5-2026/",
+      "original_publish_time": "2026-11-29T17:00:15+00:00",
+      "scraped_time": "2026-11-29T19:01:05.364357+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Jordan"
+      ],
+      "keywords_matched": [
+        "sole"
+      ],
+      "relevance_score": 5,
+      "summary": "There’s but a few weeks left in the year. Whether by design or as a matter of tossing in some late-stage buzzer beaters, a lack... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post SoleFly Jordan 5, Westside Gunn Saucony, And This Week's Best Releases appeared first on Sneaker News . The post SoleFly Jordan 5, Westside Gunn Saucony, And This Week’s Best Releases appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "91dd6b078ca0",
       "title": "Timberland x Aimé Leon Dore Remaster the 6-Inch Boot in Twill-Embossed C.F. Stead Leather",
@@ -2044,47 +2108,6 @@
       ],
       "relevance_score": 3,
       "summary": "It’s an unfortunate fact that green manufacturing really isn’t something you hear about as much in footwear any longer. Around the turn of the decade,... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Studio Hagel and ASICS' Recycled Neotide Is Back In Grey And Black appeared first on Sneaker News . The post Studio Hagel and ASICS’ Recycled Neotide Is Back In Grey And Black appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "c005d743ff2b",
-      "title": "Timberland’s Latest Limited-Edition Field Boot Collaboration Is Getting a Wide Release",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/sneaker-news/loso-timberland-field-boot-wheat-nubuck-gold-release-date-1239461745/",
-      "original_publish_time": "2026-11-22T18:19:55+00:00",
-      "scraped_time": "2026-11-22T22:16:49.062818+00:00",
-      "time_delta_mins": 0,
-      "category": "Sustainability",
-      "brands_mentioned": [
-        "Timberland"
-      ],
-      "keywords_matched": [
-        "boot"
-      ],
-      "relevance_score": 5,
-      "summary": "The outdoor brand's second official collaboration with Bronx-based customizer Loso will be released Monday.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "7cdc80273229",
-      "title": "Jordan 4 “Bred,” adidas Jellyfish “Triple Black,” And This Week’s Best Releases",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/11/22/sneaker-releases-november-22-november-28-2026/",
-      "original_publish_time": "2026-11-22T17:00:09+00:00",
-      "scraped_time": "2026-11-22T18:15:33.193926+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Adidas",
-        "Jordan"
-      ],
-      "keywords_matched": [],
-      "relevance_score": 4,
-      "summary": "It’s been “Holiday 2026,” but the sprint to the holidays proper earnestly kicks off this week. Of course, for shopping purposes, the crown jewel is Black Friday,... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Jordan 4 \"Bred,\" adidas Jellyfish \"Triple Black,\" And This Week's Best Releases appeared first on Sneaker News . The post Jordan 4 “Bred,” adidas Jellyfish “Triple Black,” And This Week’s Best Releases appeared first on Sneaker News .",
       "ren_take": "",
       "image_url": ""
     }
