@@ -1,8 +1,49 @@
 {
-  "last_updated": "2026-11-29T23:09:20.236907+00:00",
-  "total_articles": 102,
+  "last_updated": "2026-11-30T04:11:27.467550+00:00",
+  "total_articles": 103,
   "sources_checked": 61,
   "articles": [
+    {
+      "id": "7649fb125eb0",
+      "title": "Reintroducing BASF Infinergy: From a Single E-TPU Innovation to a Broader TPU Platform - World Footwear",
+      "source_name": "Google News - Footwear Industry",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYWhZQ1R4SnIzSkpGQ0xNOXBoclhidFd0U2RGdFFVdUNRVDJvMmNaQzVtMzZwQnR6R3RPX3JPaTVpREQwbTZRWUc4NkpUeGNZTk9oQnFoeHZLSnJadndTdzRBY2RhSGUyLUpXUTFTRjdhRXQ4OFdON3FRNDg2S01aaHkzcWV2ODFEenltbWRxbW9wd1A3SlkzeUczb0I3VXBiM1k5QXJITjhIZ3Bxd1Vya2NzZGsweDdUT3JTMnM4ZkNHcEJlR1YxUkZn?oc=5",
+      "original_publish_time": "2026-11-30T00:04:34+00:00",
+      "scraped_time": "2026-11-30T04:00:55.115066+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "Reintroducing BASF Infinergy: From a Single E-TPU Innovation to a Broader TPU Platform World Footwear",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "1cc9ce99cabd",
+      "title": "Hairy Suede Covers The Midsole Of This Upcoming Nike Air Force 1",
+      "source_name": "Sneaker News",
+      "source_domain": "sneakernews.com",
+      "source_url": "https://sneakernews.com/2026/11/29/nike-air-force-1-low-suede-cream-ii-jf0682-200/",
+      "original_publish_time": "2026-11-29T23:00:20+00:00",
+      "scraped_time": "2026-11-30T04:00:44.703329+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "midsole",
+        "sole"
+      ],
+      "relevance_score": 8,
+      "summary": "With cooler weather moving in, Nike is drenching its most popular model in a material befitting of the season. Here we have a hairy suede... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Hairy Suede Covers The Midsole Of This Upcoming Nike Air Force 1 appeared first on Sneaker News . The post Hairy Suede Covers The Midsole Of This Upcoming Nike Air Force 1 appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "88739c3be55d",
       "title": "Thanks to Y-3, the Sleekest Stan Smith Dress Shoes Exist",
@@ -2087,25 +2128,6 @@
       ],
       "relevance_score": 3,
       "summary": "Summary Tennis star Carlos Alcaraz was recently seen wearing a new Concrete Boys x Nike Air Force 1 MidThe unexpected sighting occurred shortly after the athlete advanced to the ATP FinalsThe unreleased sneaker features a vibrant yellow colorway tied to Lil Yachty's collective Tennis standout Carlos Alcaraz recently broke out the unreleased Concrete Boys x Nike Air Force 1 Mid 'Yellow'. The unexpected footwear sighting occurred shortly after the athlete successfully advanced to the ATP Finals, providing fans with a fresh look at a highly anticipated collaboration from Lil Yachty's creative collective.Based on the recent on-foot appearance at the tournament, the silhouette appears to retain the classic structural elements of the iconic Air Force 1 Mid while introducing a striking yellow pal",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "993968e3802f",
-      "title": "Disney is Developing a 'Home Alone' Reboot With Macaulay Culkin, Seth Rogen, and Evan Goldberg",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/11/disney-developing-home-alone-reboot-macaulay-culkin-seth-rogen-evan-goldberg",
-      "original_publish_time": "2026-11-23T01:40:11+00:00",
-      "scraped_time": "2026-11-23T03:35:11.685972+00:00",
-      "time_delta_mins": 0,
-      "category": "Trade Data",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "boot"
-      ],
-      "relevance_score": 3,
-      "summary": "Summary Disney is currently in early development on a new sequel to the beloved holiday classic 'Home Alone'Original star Macaulay Culkin is collaborating with Seth Rogen and Evan Goldberg to shape the scriptRogen and Goldberg will also produce the highly anticipated project through their Point Grey banner Disney is officially in early development on a new Home Alone reboot. Shaping the script alongside original franchise star Macaulay Culkin, comedy heavyweights Seth Rogen and Evan Goldberg are spearheading the project and will produce the upcoming film through their Point Grey banner.While official plot details and casting decisions remain strictly under wraps, the announcement arrives following recent reports that Culkin was eyeing a return to the historic franchise. The nostalgic rumor",
       "ren_take": "",
       "image_url": ""
     }
