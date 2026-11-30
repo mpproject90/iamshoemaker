@@ -1,8 +1,230 @@
 {
-  "last_updated": "2026-11-30T04:11:27.467550+00:00",
-  "total_articles": 103,
-  "sources_checked": 61,
+  "last_updated": "2026-11-30T16:27:49.933060+00:00",
+  "total_articles": 107,
+  "sources_checked": 54,
   "articles": [
+    {
+      "id": "54fadfbd7e65",
+      "title": "BIRKENSTOCK Adds Five Stores in India, Extends Reach Beyond Metros",
+      "source_name": "Apparel Resources",
+      "source_domain": "apparelresources.com",
+      "source_url": "https://apparelresources.com/business-news/retail/birkenstock-adds-five-stores-in-india-extends-reach-beyond-metros/",
+      "original_publish_time": "2026-11-30T11:34:55+00:00",
+      "scraped_time": "2026-11-30T16:21:47.995616+00:00",
+      "time_delta_mins": 0,
+      "category": "Sustainability",
+      "brands_mentioned": [
+        "Birkenstock"
+      ],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "German footwear brand BIRKENSTOCK opened five new stores across New Delhi, Kolkata, Rajkot and Mohali, expanding its retail network in India. The new outlets include two stores in Delhi, at World St. in Worldmark, Aerocity, and Dwarka, along with one each in Kolkata, Rajkot and Mohali. With these additions, Kolkata gets its second BIRKENSTOCK store, […] The post BIRKENSTOCK Adds Five Stores in India, Extends Reach Beyond Metros appeared first on Apparel Resources .",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "58c57b7ce1fc",
+      "title": "Good Leather Is Always Worth Giving",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/dr-martens-gift-guide/",
+      "original_publish_time": "2026-11-30T11:00:00+00:00",
+      "scraped_time": "2026-11-30T16:21:36.234955+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Dr. Martens"
+      ],
+      "keywords_matched": [
+        "boot",
+        "shoes"
+      ],
+      "relevance_score": 3,
+      "summary": "Discover the best Dr. Martens gifts, from iconic boots and everyday shoes to leather bags and accessories worth wrapping this season.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "7e6b4f03b4d0",
+      "title": "Puma forms new Emerging Markets unit led by former Adidas, Lego exec",
+      "source_name": "Just Style",
+      "source_domain": "just-style.com",
+      "source_url": "https://www.just-style.com/news/puma-emerging-markets-will-newton/",
+      "original_publish_time": "2026-11-30T10:45:02+00:00",
+      "scraped_time": "2026-11-30T16:17:46.825168+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Adidas",
+        "Puma"
+      ],
+      "keywords_matched": [],
+      "relevance_score": 4,
+      "summary": "Puma is reorganising its international operations by creating an Emerging Markets region covering Southeast Asia and Oceania, South Africa, Turkey, and the GCC.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "269b9c950958",
+      "title": "Official Images of the Nike Book 2 \"Christmas\" Place Devin Booker on the Naughty List",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/11/nike-book-2-christmas-io7943-600-release-info",
+      "original_publish_time": "2026-11-30T10:27:24+00:00",
+      "scraped_time": "2026-11-30T16:17:57.173723+00:00",
+      "time_delta_mins": 0,
+      "category": "Sustainability",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "shoes"
+      ],
+      "relevance_score": 3,
+      "summary": "Summary Nike Basketball has unveiled official images of the Nike Book 2 \"Christmas,\" placing Devin Booker on the \"Naughty\" side of its 2026 holiday collectionThe silhouette features a glossy, translucent zippered shroud in a blurred mix of Black and Bright Crimson over a traditional lacing systemAvailable in men's sizing, the festive release drops in December 2026 via Nike.com and select Nike Basketball retailers for $155 USD Name: Nike Book 2 \"Christmas\"Colorway: Bright Crimson/Black-Electric GreenSKU: IO7943-600MSRP: $155 USDRelease Date: December 2026Where to Buy: NikeNike has officially unveiled the Nike Book 2 \"Christmas,\" placing Devin Booker on the \"Naughty\" list as Nike Basketball splits its 2026 holiday collection into two distinct groups of signature shoes. Official imagery revea",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "05f88fa0dda3",
+      "title": "Caitlin Clark Joins Nike Basketball's \"Nice\" List With the Nike Caitlin 1 \"Christmas\"",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/11/nike-caitlin-1-christmas-ja4289-300-official-look-release-info",
+      "original_publish_time": "2026-11-30T10:16:23+00:00",
+      "scraped_time": "2026-11-30T16:17:57.174765+00:00",
+      "time_delta_mins": 0,
+      "category": "Sustainability",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "midsole",
+        "outsole",
+        "sole",
+        "upper"
+      ],
+      "relevance_score": 6,
+      "summary": "Summary Nike Basketball is dividing its 2026 holiday collection into red \"Naughty\" and green \"Nice\" rosters, placing Caitlin Clark on the green side alongside LeBron James, Kevin Durant, and Ja MorantMarking Clark's first Christmas release with her signature shoe, the Caitlin 1 features an all-Electric Green upper paired with a silver midsole and translucent green outsoleThe unisex silhouette comes packaged with a miniature ornament hangtag and a red dustbag, dropping in December 2026 for $140 USD Name: Nike Caitlin 1 \"Christmas\"Colorway: Electric Green/Bright Crimson-Black-Metallic SilverSKU: JA4289-300MSRP: $140 USDRelease Date: December 2026Where to Buy: NikeNike is bringing Caitlin Clark into its 2026 holiday lineup with the Nike Caitlin 1 \"Christmas.\" Rather than giving each athlete a",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "c9e260d87c7c",
+      "title": "Heavy Metal Meets British Heritage in the New Dr. Martens x Slipknot Collection",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/11/dr-martens-x-slipknot-collaboration-release-info",
+      "original_publish_time": "2026-11-30T10:04:34+00:00",
+      "scraped_time": "2026-11-30T16:17:57.176009+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Dr. Martens"
+      ],
+      "keywords_matched": [
+        "boot",
+        "footwear",
+        "welt"
+      ],
+      "relevance_score": 5,
+      "summary": "Summary Dr. Martens and Slipknot present a nine-piece footwear and accessories capsule.Four silhouettes feature custom hardware, debossed graphics, and signature red welt stitching.Priced from $16 to $250 USD, the collection is available now. Dr. Martens and Slipknot have officially unveiled a nine-piece collection translating the band’s dark visual identity onto the British label’s signature silhouettes. Following its Metallica partnership earlier this year, Dr. Martens continues its music-driven run and channels Slipknot’s iconography through custom hardware, debossed graphics, and contrasting red welt stitching replacing its traditional yellow thread.Leading the footwear lineup are three core styles. The 1460 Jungle Zip Slipknot boot pairs smooth black leather with a debossed “S” and re",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "138ce930b584",
+      "title": "Nike Dresses Kevin Durant's KD 19 in a Dark \"Lightning Bolt\" Colorway",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/11/nike-kd-19-lightning-bolt-iz9936-001-first-look-release-info",
+      "original_publish_time": "2026-11-30T09:54:52+00:00",
+      "scraped_time": "2026-11-30T16:17:57.176947+00:00",
+      "time_delta_mins": 0,
+      "category": "Sustainability",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "outsole",
+        "sole",
+        "upper"
+      ],
+      "relevance_score": 5,
+      "summary": "Summary Nike Basketball is expanding Kevin Durant's 19th signature line with a darker \"Lightning Bolt\" colorwayThe silhouette pairs an Off-Noir upper covered in green and white lightning strikes with Volt accents and a semi-translucent outsoleAvailable in men's sizing, the sneaker is expected to drop in December 2026 for $155 USD Name: Nike KD 19 \"Lightning Bolt\"Colorway: Off-Noir/Treeline-Stadium Green-Life LimeSKU: IZ9936-001MSRP: $155 USDRelease Date: December 2026Where to Buy: NikeNike is set to expand Kevin Durant’s 19th signature lineup with the KD 19 \"Lightning Bolt.\" Following the white \"Lightning\" edition that dropped on Black Friday, this darker holiday iteration delivers a bolder take on the same electrifying theme.Across the Off-Noir upper, green and white lightning strikes str",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "be97951b5f96",
+      "title": "Tokyo Takes Center Stage on the New atmos and ASICS GEL-TOKYO",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/11/atmos-asics-gel-tokyo-from-harajuku-to-the-world-release-info",
+      "original_publish_time": "2026-11-30T09:38:42+00:00",
+      "scraped_time": "2026-11-30T16:17:57.178474+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "ASICS"
+      ],
+      "keywords_matched": [
+        "footwear",
+        "upper"
+      ],
+      "relevance_score": 4,
+      "summary": "Name: atmos x ASICS GEL-TOKYO “From Harajuku to the World”Colorway: Black, Brown, Beige, Grey, BlueSKU: TBCMSRP: TBCRelease Date: December 2026atmos and ASICS are joining forces once again, this time to debut an all-new footwear silhouette. Dubbed the GEL-TOKYO in tribute to Tokyo, the model launches under the banner “From Harajuku to the World,” honoring the boutique’s Harajuku roots and its ongoing influence across global street culture.Built with suede uppers, the debut lineup spans five colorways: Black, Brown, Beige, Grey, and Blue. Inside, the footbeds are stamped with “From Harajuku to the World” text, nodding directly to atmos’s origins, while full visuals of the shoe remain under wraps ahead of an official unveiling.The atmos x ASICS GEL-TOKYO “From Harajuku to the World” collecti",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "17e7c73c3c17",
+      "title": "Nike Air Force 1 Low \"Cream Hairy Suede\" Goes Fuzzy From Toe to Midsole",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/11/nike-air-force-1-low-cream-hairy-suede-jf0682-200-official-images",
+      "original_publish_time": "2026-11-30T08:49:36+00:00",
+      "scraped_time": "2026-11-30T16:17:57.180670+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "midsole",
+        "outsole",
+        "sole",
+        "upper"
+      ],
+      "relevance_score": 10,
+      "summary": "Name: Nike Air Force 1 Low “Cream Hairy Suede”Colorway: Cream II/Dark Smoke Grey-TawnySKU: JF0682-200MSRP: TBCRelease Date: Holiday 2026The Nike Air Force 1 Low \"Cream Hairy Suede\" gives the classic court silhouette a fuzzy winter coat. The upcoming pair uses one shaggy material across almost the whole shoe, so the AF1's familiar leather layout becomes a soft, tonal study in texture.Most AF1 makeovers stop at the upper, but this one doesn't. The hairy suede extends past the paneling and wraps the midsole too, so the shoe reads as a single plush piece from the collar down. The dark rubber outsole is the only part with a different surface, and it gives the soft build a solid base.The colorway uses that one material to divide up the shoe. Dark Smoke Grey frames the cream toe box, runs along t",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "0bbcdc707cc3",
+      "title": "atmos x Merrell Camouflage the Moab 3 Synthetic GTX in \"Foxtail Camo\"",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/11/atmos-merrell-moab-3-synthetic-gore-tex-foxtail-camo-collaboration-release-info",
+      "original_publish_time": "2026-11-30T07:54:13+00:00",
+      "scraped_time": "2026-11-30T16:17:57.182537+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Merrell"
+      ],
+      "keywords_matched": [
+        "sole",
+        "upper"
+      ],
+      "relevance_score": 5,
+      "summary": "Name: atmos x Merrell Moab 3 SYNTHETIC GTX® “Foxtail Camo”Colorway: TBCSKU: TBCMSRP: ¥26,400 JPY (approx. $165 USD)Release Date: December 12Where to Buy: atmos Tokyoatmos and Merrell have teamed up for the first time, reworking the hiking staple Moab 3 Synthetic GTX in a limited \"Foxtail Camo\" edition.Guided by the theme of blending into nature while standing out on the streets, the design wraps the sneaker’s synthetic upper in an earthy, muted palette overlaid with Merrell’s original botanical “Foxtail Camo” pattern. This immersive, woodland-inspired print creates a rich textural effect across the upper, seamlessly transitioning from rugged trail environments to urban settings.Grounding the subdued earth tones, the sole unit introduces striking, high-visibility orange accents that inject ",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "7649fb125eb0",
       "title": "Reintroducing BASF Infinergy: From a Single E-TPU Innovation to a Broader TPU Platform - World Footwear",
@@ -2007,127 +2229,6 @@
       ],
       "relevance_score": 5,
       "summary": "One of the last major Air Jordan brand collabs of 2026 has been confirmed.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "1edaeaea65fa",
-      "title": "People Have Been Lacing Up These Kris Van Assche Sneakers Since 2009",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/sneaker-news/kris-van-assche-sneaker-multi-lace-comeback-1239462014/",
-      "original_publish_time": "2026-11-23T16:11:46+00:00",
-      "scraped_time": "2026-11-23T22:28:03.357145+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "boot",
-        "sneakers"
-      ],
-      "relevance_score": 4,
-      "summary": "The designer is relaunching his popular hightop \"multilace\" style in late November as part of a reboot of his signature brand.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "b10bf497906a",
-      "title": "India’s Textile and Apparel Exports Need 20% Annual Growth to Reach US $100 Billion by FY ’31: Report",
-      "source_name": "Apparel Resources",
-      "source_domain": "apparelresources.com",
-      "source_url": "https://apparelresources.com/business-news/trade-business-news/indias-textile-apparel-exports-need-20-annual-growth-reach-us-100-billion-fy-31-report/",
-      "original_publish_time": "2026-11-23T12:45:58+00:00",
-      "scraped_time": "2026-11-23T15:32:17.442225+00:00",
-      "time_delta_mins": 0,
-      "category": "Manufacturing",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "apparel exports"
-      ],
-      "relevance_score": 3,
-      "summary": "India will need to grow textile and apparel exports by more than 20% annually to achieve its US $100 billion export target by FY ’31, with manufacturing integration, product diversification, workforce productivity and stronger global buyer relationships emerging as key priorities, according to a report by Boston Consulting Group (BCG) and the Confederation of Indian […] The post India’s Textile and Apparel Exports Need 20% Annual Growth to Reach US $100 Billion by FY ’31: Report appeared first on Apparel Resources .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "53ee83a3e884",
-      "title": "Global Leather Alliance takes over Leather Naturally brand and assets - World Footwear",
-      "source_name": "Google News - Footwear Industry",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNemdLc2FaZHB3U2lXRUVWTjUyMHpXYm1fLVZNMHNNOVNNRlprM1o0Z0QtU2dZYmpJQlBIUjgwcGxYNU1fcFBObXNwYUo1MFNvY2Vzb3hOVllWdHVYRFJqN3RfNGhCczA3NHJha1R5cGk1UnBqQTI3TnNkSDlzcUFaOW1YY2VPZmVPaUNUT3QyYXhZN09MN3g5OHREWm1OeWNjWV82dVZtOXgwNVV4Z3lTMzdpbkRvdw?oc=5",
-      "original_publish_time": "2026-11-23T10:54:33+00:00",
-      "scraped_time": "2026-11-23T15:28:26.610889+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "Global Leather Alliance takes over Leather Naturally brand and assets World Footwear",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "b60f720d7399",
-      "title": "SOMEWHERE and ASICS Honor D.C. Heritage With the GEL Stratus MC “Chocolate City”",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/11/somewhere-asics-gel-stratus-mc-chocolate-city-1203b382-020-release-info",
-      "original_publish_time": "2026-11-23T10:06:57+00:00",
-      "scraped_time": "2026-11-23T15:28:15.975480+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [
-        "ASICS"
-      ],
-      "keywords_matched": [],
-      "relevance_score": 3,
-      "summary": "Summary Washington, D.C. boutique SOMEWHERE reunites with ASICS for a “Chocolate City” GEL-Stratus MC honoring the capital's heritage.The hybrid runner features white mesh, blue overlays, neon hits, and chocolate-wrapper brown-trimmed silver panels.Launches November 28 for $110 USD. Name: SOMEWHERE x ASICS GEL-Stratus MC “Chocolate City”Colorway: Quiet Grey/Neon BlueSKU: 1203B382-020MSRP: $110 USDRelease Date: November 28Where to Buy: SOMEWHEREWashington, D.C. boutique and café SOMEWHERE is reuniting with ASICS to honor its hometown heritage with the GEL-Stratus MC “Chocolate City”. Following up on their initial 2025 collaboration, the upcoming project celebrates D.C.’s cultural identity and iconic moniker, a nickname rooted to 1957 when Washington became the first major U.S. city with a m",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "1fade4e4e62a",
-      "title": "Chevy x Nike Book 2 \"Light Chocolate\" IO9841-200 Release Info",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/11/chevy-nike-book-2-light-chocolate-io9841-200-release-info",
-      "original_publish_time": "2026-11-23T07:23:06+00:00",
-      "scraped_time": "2026-11-23T15:28:15.983239+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "footwear",
-        "sneakers",
-        "upper"
-      ],
-      "relevance_score": 5,
-      "summary": "Summary Devin Booker expands his signature footwear lineage with a new Chevy-inspired iteration of the Nike Book 2The upcoming 'Light Chocolate' colorway features a glossy patent leather upper to mimic a classic candy paint jobThe collaborative basketball sneaker is scheduled to officially release on December 1 for $155 USD Name: Chevy x Nike Book 2 \"Light Chocolate\"Colorway: Light Chocolate/Sail-Metallic Silver-BlackSKU: IO9841-200MSRP: $155 USDRelease Date: December 1, 2026Where to Buy: NikeNike and Chevy have officially teamed up once again for the release of the Nike Book 2 \"Light Chocolate.\" Expanding on a collaborative series that dates back to the Impala editions of his first signature silhouette, the latest colorway joins a growing lineup of sneakers directly modeled after the clas",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "b3c95e0e5295",
-      "title": "Carlos Alcaraz Spotted in Lil Yachty's Concrete Boys x Nike Air Force 1 Mid 'Yellow'",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/11/carlos-alcaraz-wears-lil-yachty-concrete-boys-nike-air-force-1-mid-yellow-atp-tour",
-      "original_publish_time": "2026-11-23T06:24:19+00:00",
-      "scraped_time": "2026-11-23T15:28:15.984814+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "Summary Tennis star Carlos Alcaraz was recently seen wearing a new Concrete Boys x Nike Air Force 1 MidThe unexpected sighting occurred shortly after the athlete advanced to the ATP FinalsThe unreleased sneaker features a vibrant yellow colorway tied to Lil Yachty's collective Tennis standout Carlos Alcaraz recently broke out the unreleased Concrete Boys x Nike Air Force 1 Mid 'Yellow'. The unexpected footwear sighting occurred shortly after the athlete successfully advanced to the ATP Finals, providing fans with a fresh look at a highly anticipated collaboration from Lil Yachty's creative collective.Based on the recent on-foot appearance at the tournament, the silhouette appears to retain the classic structural elements of the iconic Air Force 1 Mid while introducing a striking yellow pal",
       "ren_take": "",
       "image_url": ""
     }
