@@ -1,8 +1,140 @@
 {
-  "last_updated": "2026-11-30T16:27:49.933060+00:00",
-  "total_articles": 107,
-  "sources_checked": 54,
+  "last_updated": "2026-12-01T00:06:53.843991+00:00",
+  "total_articles": 108,
+  "sources_checked": 60,
   "articles": [
+    {
+      "id": "2e5227d3894b",
+      "title": "Fashion for Good Launches Project Footprints Unpacked Platform for the Shoe Sector",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/project-footprints-new-balance-on-shoe-brands-decarbonize-1239470568/",
+      "original_publish_time": "2026-11-30T22:08:42+00:00",
+      "scraped_time": "2026-11-30T23:56:01.012269+00:00",
+      "time_delta_mins": 0,
+      "category": "Sustainability",
+      "brands_mentioned": [
+        "New Balance",
+        "On Running"
+      ],
+      "keywords_matched": [
+        "shoe brand"
+      ],
+      "relevance_score": 3,
+      "summary": "Launched by a consortium that includes New Balance and On Running, its aimed at helping shoe brands scale their decarbonization efforts.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "a7f0e68a7e11",
+      "title": "The Nike LeBron NXXT Gen By JuJu Pours “Mint Foam”",
+      "source_name": "Sneaker News",
+      "source_domain": "sneakernews.com",
+      "source_url": "https://sneakernews.com/2026/11/30/nike-lebron-nxxt-gen-by-juju-mint-foam-light-cream-green-glow-iq8495-301/",
+      "original_publish_time": "2026-11-30T22:00:23+00:00",
+      "scraped_time": "2026-11-30T23:56:11.729492+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "sneakers"
+      ],
+      "relevance_score": 3,
+      "summary": "Due in no small part to the tastes of Jalen Brunson and Sabrina Ionescu, turquoise basketball sneakers have never been cooler. And it’s not just... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post The Nike LeBron NXXT Gen By JuJu Pours \"Mint Foam\" appeared first on Sneaker News . The post The Nike LeBron NXXT Gen By JuJu Pours “Mint Foam” appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "6dca7c8c8c66",
+      "title": "Consumers Hunted for Value: These Shoe Brands Gave Them Ramped Up Black Friday Promos",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/nike-new-balance-adidas-black-friday-promotions-lifestyle-1239469344/",
+      "original_publish_time": "2026-11-30T21:57:48+00:00",
+      "scraped_time": "2026-11-30T23:56:01.014079+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [
+        "Nike",
+        "Adidas",
+        "New Balance",
+        "ASICS"
+      ],
+      "keywords_matched": [
+        "footwear",
+        "shoe brand"
+      ],
+      "relevance_score": 8,
+      "summary": "Nike, New Balance, Asics and Adidas were among the footwear labels increasing their Black Friday promotions this year.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "887f2b703a31",
+      "title": "Caitlin Clark’s Nike Christmas Sneakers Pay Homage to One of Kobe Bryant’s Most Popular Shoes",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/sneaker-news/nike-caitlin-1-christmas-release-date-ja4289-300-1239470157/",
+      "original_publish_time": "2026-11-30T18:40:37+00:00",
+      "scraped_time": "2026-11-30T23:56:01.014746+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "shoes",
+        "sneakers"
+      ],
+      "relevance_score": 8,
+      "summary": "The WNBA star made the \"nice\" list for Nike's upcoming holiday collection.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "ef7adbedcb45",
+      "title": "Timberland’s Waterproof 6-Inch Boot Just Got a New Limited-Edition Embossed Leather Update",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/sneaker-news/aime-leon-dore-timberland-premium-6-inch-waterproof-boot-1239469600/",
+      "original_publish_time": "2026-11-30T16:43:55+00:00",
+      "scraped_time": "2026-11-30T23:56:01.015242+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Timberland"
+      ],
+      "keywords_matched": [
+        "boot"
+      ],
+      "relevance_score": 5,
+      "summary": "A new collaboration with Aimé Leon Dore texturizes the boot's waterproof leather.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "29aa8249ded1",
+      "title": "Cirql® rTPU50™ Propel™ Offers Footwear Brands a Performance Midsole Innovation Made from Recycled Content - Business Wire",
+      "source_name": "Google News - Footwear Industry",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTWxnUmZwZm5hbVVkTUdFRWZBT0Fvb0ozNWlsaVA1cllEa0oxRVNGRzZiMFVRTVNNM0RHcm14LVlzMGEwcUVhM3E0aTZZX1lTNk1YNFo5S1NyUk9MS3UwWG1jSzdsUnlJY0d6Vy13aEl6SGpMWDFJRGVJaU93WXJHZTFsazRnY2VNNkFRbExWRTFMblBMaFdPWUFER0hsZW9ERk1WYU9fMVgzeEdzSU5XYzUwbWJPaUJTaHlfZnk0bGNJR0xBMWRKQWQwY3RXWk5CdERUVGRMMHBzZlhINjU1eHo3WFFucnBKSURmbnZsNWE?oc=5",
+      "original_publish_time": "2026-11-30T16:21:00+00:00",
+      "scraped_time": "2026-11-30T23:56:22.600058+00:00",
+      "time_delta_mins": 0,
+      "category": "Sustainability",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear",
+        "midsole",
+        "sole"
+      ],
+      "relevance_score": 9,
+      "summary": "Cirql® rTPU50™ Propel™ Offers Footwear Brands a Performance Midsole Innovation Made from Recycled Content Business Wire",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "54fadfbd7e65",
       "title": "BIRKENSTOCK Adds Five Stores in India, Extends Reach Beyond Metros",
@@ -2120,115 +2252,6 @@
       ],
       "relevance_score": 3,
       "summary": "Summary Dyenamik marks 25 years of XBOX with three heritage jerseys, each one built around a different era of the consoleHardware details like the original X-shaped chassis, the 360's Ring of Light and the see-through shells of later consoles become tonal graphicsA 200-piece Collector's Box modeled on the original 2001 console holds the full set Dyenamik is celebrating a quarter-century of gaming history with the XBOX Anniversary Collection, a set of three heritage jerseys paired with a strictly limited Collector's Box. The designs skip oversized logos and take their graphics straight from the hardware, so each jersey stands for one generation of the platform. All three use heavyweight fabric and sublimation printing, which sets the color into the material so the artwork won't fade or wear",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "6c3e17ac90ca",
-      "title": "All the Best Shoes Look Like Your Grandma’s Couch",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/clarks-kith-grandma-shoes/",
-      "original_publish_time": "2026-11-23T22:22:00+00:00",
-      "scraped_time": "2026-11-23T22:31:53.549280+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "ASICS",
-        "Vans",
-        "Dr. Martens",
-        "Clarks"
-      ],
-      "keywords_matched": [
-        "footwear",
-        "shoes"
-      ],
-      "relevance_score": 8,
-      "summary": "Kith and Proleta Re Art's artisanal spin on Clarks fits a trend at ASICS, Vans, and Dr. Martens towards textural footwear that looks made from an old couch.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "97a1e4a9aee7",
-      "title": "This Ain’t Your Normal Nike Sneaker-Boot — It’s Better",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/nike-air-max-goadome-low-foam-black/",
-      "original_publish_time": "2026-11-23T20:22:02+00:00",
-      "scraped_time": "2026-11-23T22:31:53.550112+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "boot"
-      ],
-      "relevance_score": 5,
-      "summary": "Nike's Air Max Goadome Low Foam sneaker-boot gets a stealthy all-black makeover. It's easily the cleanest release yet.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "4a34be81b290",
-      "title": "Foot Locker Is a Focus for Analysts When Dick’s Reports Q3 Results on Tuesday",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/dicks-q3-report-wall-street-foot-locker-nike-jordan-brand-1239462436/",
-      "original_publish_time": "2026-11-23T20:01:02+00:00",
-      "scraped_time": "2026-11-23T22:28:03.354240+00:00",
-      "time_delta_mins": 0,
-      "category": "Supply Chain",
-      "brands_mentioned": [
-        "Nike",
-        "Jordan"
-      ],
-      "keywords_matched": [
-        "shoes"
-      ],
-      "relevance_score": 3,
-      "summary": "The Q3 report will see Wall Street focus on Foot Locker due to softer lifestyle shoe sales and pullback on Nike sportswear and Jordan Brand shoes.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "7312f1a6d6c3",
-      "title": "Will Gen Z Finally Come Around to a Millennial Footwear Staple?",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-trends/socks-heels-sneakers-footwear-trend-millennials-gen-z-1239412512/",
-      "original_publish_time": "2026-11-23T19:51:45+00:00",
-      "scraped_time": "2026-11-23T22:28:03.356163+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear",
-        "sneakers"
-      ],
-      "relevance_score": 4,
-      "summary": "With the rise of peekaboo socks and foot covers, can the no-show socks and sneakers look of the 2000s make a comeback?",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "454c7bc0bed1",
-      "title": "Solefly’s Aqua-tinged Air Jordan 5 Is Dropping in Just Over a Week",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/sneaker-news/solfly-air-jordan-5-release-date-december-iu0734-001-1239462301/",
-      "original_publish_time": "2026-11-23T17:08:59+00:00",
-      "scraped_time": "2026-11-23T22:28:03.356684+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [
-        "Jordan"
-      ],
-      "keywords_matched": [
-        "sole"
-      ],
-      "relevance_score": 5,
-      "summary": "One of the last major Air Jordan brand collabs of 2026 has been confirmed.",
       "ren_take": "",
       "image_url": ""
     }
