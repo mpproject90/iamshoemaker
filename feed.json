@@ -1,8 +1,131 @@
 {
-  "last_updated": "2026-12-01T11:46:14.625547+00:00",
-  "total_articles": 112,
+  "last_updated": "2026-12-01T23:27:10.094654+00:00",
+  "total_articles": 106,
   "sources_checked": 60,
   "articles": [
+    {
+      "id": "842215350af6",
+      "title": "adidas Is Keeping the Cyber Week Party Going",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/adidas-cyber-monday-tk/",
+      "original_publish_time": "2026-12-01T19:45:01+00:00",
+      "scraped_time": "2026-12-01T23:19:59.695896+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Adidas"
+      ],
+      "keywords_matched": [
+        "sneakers"
+      ],
+      "relevance_score": 3,
+      "summary": "Shop the adidas Cyber Week sale, featuring sneakers, clothing, and everyday essentials with an extra 40% off selected styles.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "7976885b8edf",
+      "title": "Shoe Brand Leaders on Their Winning Relationships With Bloomingdale’s",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-features/bloomingdales-shoe-brand-executive-remarks-fnaas-2026-1239473922/",
+      "original_publish_time": "2026-12-01T19:15:00+00:00",
+      "scraped_time": "2026-12-01T23:16:21.296706+00:00",
+      "time_delta_mins": 0,
+      "category": "Supply Chain",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear",
+        "shoe brand"
+      ],
+      "relevance_score": 4,
+      "summary": "Six footwear executives show support to the company ahead of its Retailer of the Year honor at the 2026 FNAAs.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "5390036808e5",
+      "title": "Kith Gets Its Own Moon Boot Collab for Annual ‘Kithmas’ Launch",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/kith-moon-boot-icon-low-release-date-kithmas-1239474040/",
+      "original_publish_time": "2026-12-01T18:59:22+00:00",
+      "scraped_time": "2026-12-01T23:16:21.298554+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "boot"
+      ],
+      "relevance_score": 3,
+      "summary": "The limited-edition shoe is an update to Moon Boot’s signature Icon Low silhouette.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "4dbbd87f5576",
+      "title": "Christian Louboutin’s Holiday Gift Guide: Luxury Essentials & Standout Statements",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/christian-louboutins-holiday-gift-guide-2026-luxury-essentials",
+      "original_publish_time": "2026-12-01T18:00:35+00:00",
+      "scraped_time": "2026-12-01T23:16:31.927083+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Louboutin"
+      ],
+      "keywords_matched": [
+        "leather goods",
+        "shoes"
+      ],
+      "relevance_score": 4,
+      "summary": "Holiday gift shopping is an annual dilemma for many, especially when shopping for people of different walks of life, styles, and generations. Under Men's Creative Director Jaden Smith, Christian Louboutin’s recently refreshed collection offers a versatile range of shoes, leather goods, and accessories for everyone on your list — from the creative types to those committed to classics.Since joining the brand in 2025, Smith’s collections have taken a multi-generational approach, developing a versatile visual language, ranging from modern minimalist staples like the Jaden One Sunglasses to standout statements like the Patent Dégradé Corteo shoe. Whether you’re gift shopping for family or friends, what this curation offers is universal: trusted craftsmanship and timeless style.Knock out your Ho",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "31256ecc328d",
+      "title": "The Top Sneaker Boots That Will Get You Through Winter",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/sneaker-news/best-sneaker-boots-winter-2026-1239470406/",
+      "original_publish_time": "2026-12-01T15:49:59+00:00",
+      "scraped_time": "2026-12-01T23:16:21.299344+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "boot"
+      ],
+      "relevance_score": 3,
+      "summary": "Why settle for just one when you can get a shoe that will do both?",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "c2c8ac3229ee",
+      "title": "Hed Mayner’s Deconstructed Reebok NPC Boot and Insignia Sneaker Are Finally Here",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/sneaker-news/hed-mayner-reebok-npc-boot-insignia-sneaker-release-date-1239472128/",
+      "original_publish_time": "2026-12-01T15:00:00+00:00",
+      "scraped_time": "2026-12-01T23:16:21.299782+00:00",
+      "time_delta_mins": 0,
+      "category": "Sustainability",
+      "brands_mentioned": [
+        "Reebok"
+      ],
+      "keywords_matched": [
+        "boot",
+        "shoes"
+      ],
+      "relevance_score": 6,
+      "summary": "The shoes were first revealed at the designer's fall/winter 2026 runway show at Pitti Uomo in June.",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "23928bef3fd4",
       "title": "Schott and NANGA Fuse Cowhide Leather With Technical Down for FW26",
@@ -19,6 +142,26 @@
       ],
       "relevance_score": 4,
       "summary": "Summary NANGA’s waterproof AURORA-TEX® shell pairs with Schott’s durable cowhide leather panels.Recycled 650-fill down delivers dependable warmth for everyday or active wear.The jacket is available now on mix.tokyo for approx. $688 USD. Schott and NANGA have teamed up for a Fall/Winter 2026 outerwear collaboration. Bringing together Schott’s legacy of American-made leather craftsmanship and NANGA’s technical cold-weather expertise, the “Leather Comb. Hooded Down Jacket” infuses rugged Americana with Japanese flair.Anchoring the jacket’s construction is a material pairing that spotlights each brand’s signature DNA. The outer shell uses NANGA’s iconic AURORA-TEX®, a breathable, waterproof fabric built to shield against harsh winter conditions, while cowhide leather paneling channels Schott’s",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "6f725cdbd390",
+      "title": "Barratts Shoes makes high street return with shop-in-shop strategy",
+      "source_name": "Retail Gazette",
+      "source_domain": "retailgazette.co.uk",
+      "source_url": "https://www.retailgazette.co.uk/blog/2026/12/barratts-shoes-high-street-return/",
+      "original_publish_time": "2026-12-01T08:50:26+00:00",
+      "scraped_time": "2026-12-01T23:19:28.193371+00:00",
+      "time_delta_mins": 0,
+      "category": "Sustainability",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear",
+        "shoes"
+      ],
+      "relevance_score": 4,
+      "summary": "Barratts Shoes is returning to the UK high street more than a decade after its collapse, through a shop-in-shop concept designed to re-establish its physical retail presence. The move marks the next stage in the revival of the heritage footwear brand, which returned in June 2025 under new ownership with an ecommerce offering. Barratts disappeared...",
       "ren_take": "",
       "image_url": ""
     },
@@ -252,6 +395,44 @@
       ],
       "relevance_score": 9,
       "summary": "Cirql® rTPU50™ Propel™ Offers Footwear Brands a Performance Midsole Innovation Made from Recycled Content Business Wire",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "e6681028f6a2",
+      "title": "Comet Blends Ballet-Inspired Design with Lace in New Astra Sneakers - Indian Retailer",
+      "source_name": "Google News - Sneaker Brand",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ3BkVlR1Nkk4QzJMeGJJT3FmZHVpcExmcEd4Qmx6b25mX19MV1dnVC02REkxTWJPa1lHcUtxY3FyZU9nM0dIYjVSbVA2UGw0a3MyUFRlaHZWR0ZUM0FsWDdXSDZabi1CMUtPYUZwT1JuTVpCa1RxOXozTkFMNEc5enZCOTlpOXBBeTZTNUl4ZGFhdmdmZWJnWktxTkg0cmlGYjV5aEFXZjZqOUxNMTZrbGR4YXJQb2ZIcE15Wi1MRlo?oc=5",
+      "original_publish_time": "2026-11-30T13:44:16+00:00",
+      "scraped_time": "2026-12-01T23:16:43.815926+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "sneakers"
+      ],
+      "relevance_score": 3,
+      "summary": "Comet Blends Ballet-Inspired Design with Lace in New Astra Sneakers Indian Retailer",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "74f9121576ec",
+      "title": "Balkh Shoe Factories Say Afghanistan Self-Sufficient in Footwear Production - TOLOnews",
+      "source_name": "Google News - Shoe Manufacturing",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yM0JSOW01eHJrcFVfQnl4UnVNTFYzaUMyNFVWY2FUbFcxLTdIQUthVmIxcG9zWEY3UWNYVWt2UWlyZzRrMUVOZWktZWFpSXFJNWc?oc=5",
+      "original_publish_time": "2026-11-30T13:28:18+00:00",
+      "scraped_time": "2026-12-01T23:16:44.650386+00:00",
+      "time_delta_mins": 0,
+      "category": "Manufacturing",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "Balkh Shoe Factories Say Afghanistan Self-Sufficient in Footwear Production TOLOnews",
       "ren_take": "",
       "image_url": ""
     },
@@ -2024,313 +2205,6 @@
       ],
       "relevance_score": 5,
       "summary": "Sneaker-heels are being pushed by brands as big as Nike and Converse. Who's to thank (or blame)? And why are they so everywhere right now?",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "33edfbdb7240",
-      "title": "Nike’s Green “Mid” Air Jordan Shoe Has a Heart of Gold",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/jordan-1-mid-faded-spruce/",
-      "original_publish_time": "2026-11-24T21:10:07+00:00",
-      "scraped_time": "2026-11-25T01:17:57.528880+00:00",
-      "time_delta_mins": 0,
-      "category": "Sustainability",
-      "brands_mentioned": [
-        "Nike",
-        "Jordan"
-      ],
-      "keywords_matched": [],
-      "relevance_score": 4,
-      "summary": "The Air Jordan 1 Mid gets an impressive \"Faded Spruce\" makeover, complete with smooth textures & gold Swooshes.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "04666dcb6580",
-      "title": "Dick’s Chairman Says Nike ‘Made the Right Decision’ on Jordan Even Though It Will Be ‘Painful’ in the Near-term",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/dicks-foot-locker-jordan-brand-nike-earnings-takeaways-q3-1239464926/",
-      "original_publish_time": "2026-11-24T21:00:57+00:00",
-      "scraped_time": "2026-11-25T01:13:57.310538+00:00",
-      "time_delta_mins": 0,
-      "category": "Trade Data",
-      "brands_mentioned": [
-        "Nike",
-        "Jordan"
-      ],
-      "keywords_matched": [],
-      "relevance_score": 4,
-      "summary": "Ed Stack also mentioned that Nike's Caitlin 1 shoe launch was \"important\" for the retailer.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "d86035539f25",
-      "title": "A Ma Maniére Made Clean Nike Air Forces That’ll (Sorta) Never Drop",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/a-ma-maniere-nike-air-force-1-shoes-2026/",
-      "original_publish_time": "2026-11-24T20:23:18+00:00",
-      "scraped_time": "2026-11-24T21:03:48.396797+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "sneakers"
-      ],
-      "relevance_score": 3,
-      "summary": "A Ma Maniére releases six exclusive Nike Air Force 1 sneakers that'll \"never launch,\" according to brand. But here's how to make them yours.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "85d02de07a52",
-      "title": "Jacquemus and Moon Boot Are Back Together on Two Après Ski Shoe Styles",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/jacquemus-moon-boot-icon-low-felt-release-date-1239464764/",
-      "original_publish_time": "2026-11-24T19:51:06+00:00",
-      "scraped_time": "2026-11-24T20:59:55.269503+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "boot"
-      ],
-      "relevance_score": 3,
-      "summary": "The capsule features two versions of Moon Boot’s classic Icon Low model in a soft felt material.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "54a00ac587f2",
-      "title": "Nike And Victor Solomon Made A Vaporposite In The “Trophies” Colorway",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/11/24/victor-solomon-nike-vaporposite-pro-jf1874-100/",
-      "original_publish_time": "2026-11-24T19:00:54+00:00",
-      "scraped_time": "2026-11-24T21:00:05.943480+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Nike",
-        "Jordan"
-      ],
-      "keywords_matched": [
-        "shoes"
-      ],
-      "relevance_score": 4,
-      "summary": "Certain sneaker traditions can’t be beat. Nike Basketball shoes around each year’s All-Star, a big Jordan coming on Black Friday. If we’re reading the tea... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Nike And Victor Solomon Made A Vaporposite In The \"Trophies\" Colorway appeared first on Sneaker News . The post Nike And Victor Solomon Made A Vaporposite In The “Trophies” Colorway appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "121d3f1a3a94",
-      "title": "The Best Everyday Sneakers, According to Vogue Editors - Vogue",
-      "source_name": "Google News - Sneaker Brand",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wZ3ZkSEhzU0ZTdnFoMFEzNFhDTUtvUHJzV2phMEtMSmE2bVBUQVFuRmZxYlFqNlgxU01nNDE5NFFNTFpjdk54cGc0YkdscU9yTmxhVUlGcDZpYXhVUDVZUmNhNHhNZkJEZmk4Z1V3?oc=5",
-      "original_publish_time": "2026-11-24T18:48:08+00:00",
-      "scraped_time": "2026-11-27T00:55:50.427617+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "sneakers"
-      ],
-      "relevance_score": 3,
-      "summary": "The Best Everyday Sneakers, According to Vogue Editors Vogue",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "c4bae975eaec",
-      "title": "Flight Club Introduced a New Digital Mystery Shopping Experience With Some of the Rarest Sneakers Around",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/sneaker-news/flight-club-packs-available-now-1239464498/",
-      "original_publish_time": "2026-11-24T18:34:11+00:00",
-      "scraped_time": "2026-11-24T20:59:55.272392+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "sneakers"
-      ],
-      "relevance_score": 3,
-      "summary": "The store's just-launched Flight Packs feature is available now.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "75dab8dd93f9",
-      "title": "Shai Gilgeous-Alexander Reveals The Nike SHAI 002",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/11/24/nike-shai-002-hot-curry-ju1175-800/",
-      "original_publish_time": "2026-11-24T17:17:22+00:00",
-      "scraped_time": "2026-11-24T21:00:05.947070+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Nike",
-        "Converse"
-      ],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 4,
-      "summary": "A new chapter in Shai Gilgeous-Alexander’s signature footwear journey is officially underway. After making the crossover from Converse to Nike earlier this year, SGA has... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Shai Gilgeous-Alexander Reveals The Nike SHAI 002 appeared first on Sneaker News . The post Shai Gilgeous-Alexander Reveals The Nike SHAI 002 appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "9eb3f2c75331",
-      "title": "Carbitex’s Technology is Now in Climbing Footwear",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/carbitex-so-ill-lever-flexible-carbon-midsole-climbing-shoe-1239463996/",
-      "original_publish_time": "2026-11-24T17:03:27+00:00",
-      "scraped_time": "2026-11-24T20:59:55.273035+00:00",
-      "time_delta_mins": 0,
-      "category": "Sustainability",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "Carbitex has partnered with So iLL Lever for use of its flexible carbon fiber plate in the climbing footwear market.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "03673a0c7a6f",
-      "title": "Joe Freshgoods Teases The New Balance 990v3 “Uniform Clothes”",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/11/24/joe-freshgoods-new-balance-990v3-uniform-clothes/",
-      "original_publish_time": "2026-11-24T16:30:21+00:00",
-      "scraped_time": "2026-11-24T21:00:05.949488+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [
-        "New Balance"
-      ],
-      "keywords_matched": [
-        "footwear",
-        "sneakers"
-      ],
-      "relevance_score": 4,
-      "summary": "Joe Freshgoods has been suspiciously quiet in 2026, at least when it comes to his footwear collaborations. Outside of the realm of sneakers, the Chicago... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Joe Freshgoods Teases The New Balance 990v3 \"Uniform Clothes\" appeared first on Sneaker News . The post Joe Freshgoods Teases The New Balance 990v3 “Uniform Clothes” appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "308e0e173d5c",
-      "title": "From Converse to Salomon, the Seven Best Sneakers to Cop This Week",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/the-seven-best-sneakers-to-cop-this-week-november-week-4/",
-      "original_publish_time": "2026-11-24T15:34:47+00:00",
-      "scraped_time": "2026-11-24T21:03:48.397526+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [
-        "Hoka",
-        "Salomon",
-        "Converse"
-      ],
-      "keywords_matched": [
-        "sneakers"
-      ],
-      "relevance_score": 8,
-      "summary": "From an ivy-inspired Noah x Converse collaboration to a HOKA runner given a tactical upgrade— the cream of the sneaker crop awaits.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "efb99988dc4e",
-      "title": "Bearpaw Parent Establishes Presence in EVA Footwear Via Joybees",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/bearpaw-romeo-juliette-joybees-molded-footwear-acquisition-1239428503/",
-      "original_publish_time": "2026-11-24T14:00:00+00:00",
-      "scraped_time": "2026-11-24T15:22:04.971741+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear",
-        "shoe brand"
-      ],
-      "relevance_score": 4,
-      "summary": "The company acquired the Denver-based shoe brand Joybees last month.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "f8987aa236f5",
-      "title": "KEEN is trying to solve one of the footwear industry's biggest problems, but its sustainability chief says \"we're not there yet\" when it comes to fully recyclable shoes - T3",
-      "source_name": "Google News - Footwear Industry",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSFpjMEJuZzZ5WGpScThmNm1UdWV2YmNRVGJ3TXN3MWNFbWxoTmFUNUxIcXdjV2ZERFdCOHduZEJZMFRySVpxaTctOE1SZzVRY1R2WGQtaGNCQ3RhTXJTLW5NVHBDSWVXV2lWTDRIeTZrRFZSeFJ6YjRvVWVXZGhqM1VnR2lsZ0ZsUjRDbWd3?oc=5",
-      "original_publish_time": "2026-11-24T13:15:00+00:00",
-      "scraped_time": "2026-11-24T15:22:25.989812+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Keen"
-      ],
-      "keywords_matched": [
-        "footwear",
-        "footwear industry",
-        "shoes"
-      ],
-      "relevance_score": 11,
-      "summary": "KEEN is trying to solve one of the footwear industry's biggest problems, but its sustainability chief says \"we're not there yet\" when it comes to fully recyclable shoes T3",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "61b41878e55f",
-      "title": "Onalaja debuts in footwear sector with 'wearable art' - FashionNetwork France",
-      "source_name": "Google News - Footwear Industry",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONzNZbmJpc0RGazVWSkx5M014YktKM01pckI3X1ZmQjNzcUJTRmJKai1ocEJRY1NuVGJlS1U4RDdYUmd2N3AwNE5GRS1pb3h0UWFjOVVzVU5KbUNzU0lkYm1tUndKSENvS2M1Y3IzQ3psUjZ1czlIRkxwcVZXU2F2bldzR0xJMWxtUDdRRkl5LTdVV3Rzdnk5U3Y4VEx1MTVhcUE?oc=5",
-      "original_publish_time": "2026-11-24T12:56:18+00:00",
-      "scraped_time": "2026-11-24T15:22:25.992457+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "Onalaja debuts in footwear sector with 'wearable art' FashionNetwork France",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "1158f5b983ed",
-      "title": "Footwear destocking still a pain for Coats as trading update reflects market toughness - FashionNetwork Canada",
-      "source_name": "Google News - Footwear Industry",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNmVwakUxVlNHRmpLNGpyZkd3aE8zc3RDNGlzUW1OZHhndDh4N0JYdWdCcmUxR3l5b2liNTJzY1g4Y2ZLQ3k3WEg1VWl1bndKTEMySXI4a1R3cy1yLWlRUVY1UWtPcU1tUnQtNWRGaFJtN2hLdHNQa091blNfWEgzSkQ4Y0o5VW5UYTNvWWM3ZGFiOFpXODFmbmpZa1c2OVdCR3hvRXk1LUhTbVkxdjh0ZHlqaWZVWDF2dWpMRHFpNEJ1M09YeFhGTW9MYk5sNEE?oc=5",
-      "original_publish_time": "2026-11-24T12:32:25+00:00",
-      "scraped_time": "2026-11-24T15:22:25.990701+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "Footwear destocking still a pain for Coats as trading update reflects market toughness FashionNetwork Canada",
       "ren_take": "",
       "image_url": ""
     }
