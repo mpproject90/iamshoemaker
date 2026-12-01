@@ -1,8 +1,47 @@
 {
-  "last_updated": "2026-12-01T07:39:52.116978+00:00",
-  "total_articles": 111,
+  "last_updated": "2026-12-01T11:46:14.625547+00:00",
+  "total_articles": 112,
   "sources_checked": 60,
   "articles": [
+    {
+      "id": "23928bef3fd4",
+      "title": "Schott and NANGA Fuse Cowhide Leather With Technical Down for FW26",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/schott-nanga-2026-fw-leather-comb-hooded-down-jacket-collab-release-info",
+      "original_publish_time": "2026-12-01T08:50:32+00:00",
+      "scraped_time": "2026-12-01T11:35:33.309128+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "hide"
+      ],
+      "relevance_score": 4,
+      "summary": "Summary NANGA’s waterproof AURORA-TEX® shell pairs with Schott’s durable cowhide leather panels.Recycled 650-fill down delivers dependable warmth for everyday or active wear.The jacket is available now on mix.tokyo for approx. $688 USD. Schott and NANGA have teamed up for a Fall/Winter 2026 outerwear collaboration. Bringing together Schott’s legacy of American-made leather craftsmanship and NANGA’s technical cold-weather expertise, the “Leather Comb. Hooded Down Jacket” infuses rugged Americana with Japanese flair.Anchoring the jacket’s construction is a material pairing that spotlights each brand’s signature DNA. The outer shell uses NANGA’s iconic AURORA-TEX®, a breathable, waterproof fabric built to shield against harsh winter conditions, while cowhide leather paneling channels Schott’s",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "87e70952d0b0",
+      "title": "ReBound, Soles4Souls to give unsellable returns second life",
+      "source_name": "Just Style",
+      "source_domain": "just-style.com",
+      "source_url": "https://www.just-style.com/news/rebound-returns-soles4souls-partner/",
+      "original_publish_time": "2026-12-01T08:46:02+00:00",
+      "scraped_time": "2026-12-01T11:35:16.279085+00:00",
+      "time_delta_mins": 0,
+      "category": "Sustainability",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear",
+        "sole"
+      ],
+      "relevance_score": 4,
+      "summary": "ReBound Returns has joined forces with Soles4Souls to offer retailers an alternative route for footwear and clothing that cannot be resold.",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "d06bdd1d21e5",
       "title": "Jacquemus Teams Up With Moon Boot to Reimagine the Iconic Snow Boot in Soft Felt",
@@ -2292,28 +2331,6 @@
       ],
       "relevance_score": 3,
       "summary": "Footwear destocking still a pain for Coats as trading update reflects market toughness FashionNetwork Canada",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "a9a896deefc8",
-      "title": "Ronnie Fieg and ASICS Channel Darth Vader in New Star Wars Collaboration",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/11/star-wars-ronnie-fieg-asics-gel-lyte-iii-remastered-darth-vader-1203b520-020-release-info",
-      "original_publish_time": "2026-11-24T09:40:24+00:00",
-      "scraped_time": "2026-11-24T15:22:15.297017+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "ASICS"
-      ],
-      "keywords_matched": [
-        "insole",
-        "sole"
-      ],
-      "relevance_score": 4,
-      "summary": "Summary Ronnie Fieg and ASICS revisit their 2008 “Black Patent” release with an official Darth Vader-inspired GEL-LYTE III Remastered.The “Castlerock” colorway features perforated nubuck, leather overlays, red accents, and character insoles in a commemorative case.Retailing for $220 USD, the pair releases globally via Kith on November 25. Name: STAR WARS x Ronnie Fieg for ASICS GEL-LYTE III Remastered “Darth Vader”Colorway: CastlerockSKU: 1203B520-020MSRP: $220 USDRelease Date: November 20 (Kith London Early Release), November 25 (Global)Where to Buy: KithRonnie Fieg and ASICS have reunited for the GEL-LYTE III Remastered in “Castlerock,” an official Star Wars collaboration drawing from Darth Vader’s depiction throughout the franchise. The pair looks back to the 2008 “Black Patent” GEL-LYT",
       "ren_take": "",
       "image_url": ""
     }
