@@ -1,8 +1,154 @@
 {
-  "last_updated": "2026-12-02T08:44:39.658527+00:00",
-  "total_articles": 99,
+  "last_updated": "2026-12-02T14:27:36.049691+00:00",
+  "total_articles": 105,
   "sources_checked": 60,
   "articles": [
+    {
+      "id": "7ebd4f651e9f",
+      "title": "Lainey Wilson Is Wrangler’s New Footwear Brand Ambassador",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/lainey-wilson-wrangler-footwear-brand-ambassador-details-1239475029/",
+      "original_publish_time": "2026-12-02T13:38:37+00:00",
+      "scraped_time": "2026-12-02T14:16:32.324895+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "Her first Wrangler footwear campaign and shoe collection will debut next fall.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "2ff9e9562f12",
+      "title": "Nike’s Newest Silhouette With Martine Rose Merges Two Track Shoes From the Early 2000s",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/sneaker-news/martine-rose-nike-mr-trax-sp-release-date-1239471363/",
+      "original_publish_time": "2026-12-02T13:10:22+00:00",
+      "scraped_time": "2026-12-02T14:16:32.327758+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "shoes"
+      ],
+      "relevance_score": 5,
+      "summary": "The sneaker combines elements from the Nike Bowerman Big Brother Track Pike from 2005 with the Nike Air Structure Triax 11 from 2008.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "d6916e323d27",
+      "title": "Why Did Kitex Shares Hit Upper Circuit? Company Cites US Tariffs, Bangladesh Order Shifts",
+      "source_name": "Apparel Resources",
+      "source_domain": "apparelresources.com",
+      "source_url": "https://apparelresources.com/business-news/manufacturing/kitex-shares-hit-upper-circuit-company-cites-us-tariffs-bangladesh-order-shifts/",
+      "original_publish_time": "2026-12-02T11:13:36+00:00",
+      "scraped_time": "2026-12-02T14:20:40.086949+00:00",
+      "time_delta_mins": 0,
+      "category": "Trade Data",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "upper"
+      ],
+      "relevance_score": 3,
+      "summary": "Kitex Garments Limited, a manufacturer and exporter of infant and children’s garments, has attributed the recent increase in trading volume of its shares to developments in US tariff policies and expectations of global apparel orders shifting from Bangladesh to India. On 30th November, Kitex Garments shares led gains among textile and apparel stocks, rising 20% […] The post Why Did Kitex Shares Hit Upper Circuit? Company Cites US Tariffs, Bangladesh Order Shifts appeared first on Apparel Resources .",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "25ee0ef6ccd1",
+      "title": "Dr. Martens and NEIGHBORHOOD Rework the Archive-Inspired Lowell Moc Toe Shoe",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/dr-martens-neighborhood-lowell-moc-toe-shoe-collaboration-release-info",
+      "original_publish_time": "2026-12-02T09:50:09+00:00",
+      "scraped_time": "2026-12-02T14:16:42.779454+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Dr. Martens"
+      ],
+      "keywords_matched": [
+        "outsole",
+        "sole",
+        "upper"
+      ],
+      "relevance_score": 6,
+      "summary": "Summary Dr. Martens and NEIGHBORHOOD have reunited to present a new collaborative chapter centered on the archive-inspired Lowell Moc Toe shoeThe four-eye silhouette is elevated with premium suede uppers, weave-effect vamps, brushed silver top eyelets, and rugged smoke BEN outsolesOffered in black and savannah tan colorways with dual-branded sock liners, the collection launches globally via Dr. Martens and NEIGHBORHOOD channels Dr. Martens and NEIGHBORHOOD have joined forces once again to introduce a new collaborative chapter centered on the Lowell Moc Toe shoe. Rooted in craftsmanship, subcultural authenticity, and detail-obsessed design, the partnership brings Shinsuke Takizawa’s Tokyo-based label back to Dr. Martens' archives to elevate the classic four-eye silhouette.ounded in 1994 on ",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "bfe6cb9cf23f",
+      "title": "Kith Unveils Its Sixth Annual Kithmas 2026 Collection Featuring Braun, Birkenstock, and Disney's 'The Muppets'",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/kith-sixth-annual-kithmas-2026-collection-featuring-asics-yeti-swarovski-monopoly-braun-birkenstock-disney-the-muppets-tumi",
+      "original_publish_time": "2026-12-02T09:33:17+00:00",
+      "scraped_time": "2026-12-02T14:16:42.781243+00:00",
+      "time_delta_mins": 0,
+      "category": "Trade Data",
+      "brands_mentioned": [
+        "Birkenstock"
+      ],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "Summary Kith has officially announced its sixth annual Kithmas 2026 collection spanning men's, women's, and kids sizing alongside home goods and collectiblesHighlights include a 15-Year Anniversary Monopoly board, Braun Swiss watches, Fellow coffee equipment, Birkenstock shearling footwear, and debut partnerships with Disney's 'The Muppets' and Fleur du MalThe collection releases globally on Friday, December 4, in-store, online, and via the Kith App at 11 a.m. across New York, London, Paris, and Tokyo time zones Kith has officially unveiled Kithmas 2026, marking the New York label’s sixth annual holiday collection. Designed around full-family moments across men’s, women’s, and kids sizing, the expansive drop pairs festive apparel with home goods, collectibles, and a sweeping roster of glob",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "fb885d2efd03",
+      "title": "Studio Nicholson and ASICS Reunite for a Pared-Back Take on the HYPERSYNC Sneaker",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/studio-nicholson-asics-hypersync-collaboration-black-brown-cream-cream-release-info",
+      "original_publish_time": "2026-12-02T08:34:17+00:00",
+      "scraped_time": "2026-12-02T14:16:42.784379+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "ASICS"
+      ],
+      "keywords_matched": [
+        "upper"
+      ],
+      "relevance_score": 3,
+      "summary": "Name: Studio Nicholson x ASICS HYPERSYNCColorway: Black/Brown, Cream/CreamSKU: TBCMSRP: £195 GBP (approx. $254 USD)Release Date: December 4Where to Buy: Studio NicholsonStudio Nicholson reunites with ASICS for their third collaborative effort, unveiling a pared-back, artisan-driven reinterpretation of the low-profile HYPERSYNC silhouette. Grounded in Studio Nicholson’s fabric-first philosophy and a shared appreciation for restraint, the sneaker arrives in two understated, tonal colorways: “Black/Brown” and “Cream/Cream”.Drawing visual cues from archival ASICS athletics spikes, the streamlined upper pairs supple genuine leather, a clean leather tongue and sleek tonal overlays with functional stitching and breathable Closed Russell mesh underlays. The standout detail is the leather appliqué ",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "2b3bf7a2917a",
+      "title": "Slam Jam and Dr. Martens Revisit the OUTLIER 1490 and 1461 Silhouettes in Burgundy",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/slam-jam-dr-martens-outlier-1490-1461-silhouettes-burgundy-collaboration-release-info",
+      "original_publish_time": "2026-12-02T08:24:01+00:00",
+      "scraped_time": "2026-12-02T14:16:42.786075+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [
+        "Dr. Martens"
+      ],
+      "keywords_matched": [
+        "boot",
+        "shoes"
+      ],
+      "relevance_score": 4,
+      "summary": "Summary Slam Jam and Dr. Martens are expanding their OUTLIER partnership with Burgundy editions of the 1490 Steel Toe boot and 1461 Steel Toe shoeInspired by a vintage Highlander Steel Toe boot from Luca Benini's personal archive, the models feature silver side lettering and a hidden \"HI MOM\" message revealed through wearShot at the Biennale Musica in Venice with Mechatok and Armature Globale, the collection launches on December 4 via Slam Jam and select global retailers Slam Jam and Dr. Martens are bringing back their OUTLIER 1490 Steel Toe boots and 1461 Steel Toe shoes in a new Burgundy colorway. Following their initial black-only release last year, the duo revisits a hue deeply rooted in Dr. Martens’ working-class and subcultural heritage through Slam Jam’s distinct lens.Originally spa",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "0a3147396216",
       "title": "Vivobarefoot Unveils Its New ‘Dune: Part Three’ Footwear Edit Built for the Sands of Arrakis",
@@ -496,6 +642,27 @@
       ],
       "relevance_score": 3,
       "summary": "Balkh Shoe Factories Say Afghanistan Self-Sufficient in Footwear Production TOLOnews",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "67a020258916",
+      "title": "ASICS sets up Chennai centre to strengthen footwear manufacturing in India - Indian Television Dot Com",
+      "source_name": "Google News - Footwear Industry",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSXp3alBWMHZsSm53YXlNX29jLXI2TVh3QVR4Nld5TzB6NGgxb1FrbUtnMTJfQ1pxbEhCVDdSVmt4b1lzVUhVdUI5UjB3YUY4d0o1UHoweUQ5WnZuWmtRbzh5MmRFbDZ4VnlDcjNnUURjeHRNVFVGaC1CR3pHaTFldFZJbXBieDRCMWRKemxaZGx1eldVQ2E3V0FaVTFsNkdpVGxjb1lFRzdqMTUtenhDX0RHVXRIRnRnQzF4MTEyMVlheE0?oc=5",
+      "original_publish_time": "2026-11-30T13:10:21+00:00",
+      "scraped_time": "2026-12-02T14:16:53.548521+00:00",
+      "time_delta_mins": 0,
+      "category": "Manufacturing",
+      "brands_mentioned": [
+        "ASICS"
+      ],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 5,
+      "summary": "ASICS sets up Chennai centre to strengthen footwear manufacturing in India Indian Television Dot Com",
       "ren_take": "",
       "image_url": ""
     },
@@ -2019,45 +2186,6 @@
       ],
       "relevance_score": 6,
       "summary": "OrthoLite Lift is the brand's new insole collection made with supercritical foaming in two formulations.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "f0e4d0aa5e53",
-      "title": "Nike ‘absolutely making the right decision with Jordan’: Dick’s Sporting Goods",
-      "source_name": "Retail Dive",
-      "source_domain": "retaildive.com",
-      "source_url": "https://www.retaildive.com/news/nike-jordan-dicks-sporting-goods-foot-locker-q3/875628/",
-      "original_publish_time": "2026-11-25T14:18:00+00:00",
-      "scraped_time": "2026-11-25T15:06:27.729077+00:00",
-      "time_delta_mins": 0,
-      "category": "Supply Chain",
-      "brands_mentioned": [
-        "Nike",
-        "Jordan"
-      ],
-      "keywords_matched": [],
-      "relevance_score": 4,
-      "summary": "Executive Chairman Edward Stack applauded Nike for its long-term approach with the brand, as Foot Locker sees some signs of progress.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "242b74cfd286",
-      "title": "AAPE x BABY MILO® FW26 Turns Signature Camo Into a Game of Hide-and-Seek",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/11/aape-baby-baby-milo-fw26-collection-release-info",
-      "original_publish_time": "2026-11-25T08:45:03+00:00",
-      "scraped_time": "2026-11-25T15:03:44.722527+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "hide"
-      ],
-      "relevance_score": 3,
-      "summary": "AAPE BY *A BATHING APE® has teamed up with BABY MILO® once again for Fall/Winter 2026. The campaign was shot at a real Tokyo arcade and stars Japanese gyaru model Yukipoyo alongside twin influencers Aqua & Akuto. The crew filled the crane machines with BABY MILO® plushies, and the cast moves between the neon lights and stacked toys for a playful, street-ready feel.Graphics lead the way this season. BABY MILO® and his animal friends appear as hidden Easter eggs throughout AAPE’s signature camo, so fans have a reason to look closely. The hoodie, long AAPE’s most recognizable piece, keeps the brand’s asymmetric hood with different embroidery on each side. This time the hood also splices half of AAPE’s MOONFACE logo with half of BABY MILO®’s face. The resulting split face shows both brands at ",
       "ren_take": "",
       "image_url": ""
     }
