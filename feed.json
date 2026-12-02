@@ -1,8 +1,128 @@
 {
-  "last_updated": "2026-12-02T14:27:36.049691+00:00",
-  "total_articles": 105,
+  "last_updated": "2026-12-02T18:13:02.299923+00:00",
+  "total_articles": 108,
   "sources_checked": 60,
   "articles": [
+    {
+      "id": "959092b96b9b",
+      "title": "IShowSpeed Just Launched His Own Footwear Brand Called Balun",
+      "source_name": "Sneaker News",
+      "source_domain": "sneakernews.com",
+      "source_url": "https://sneakernews.com/2026/12/02/ishowspeed-balun-footwear-brand/",
+      "original_publish_time": "2026-12-02T16:56:45+00:00",
+      "scraped_time": "2026-12-02T18:02:11.883481+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "The streamer to fashion entrepreneur pipeline is real. While Kai Cenat continues building up his fashion line, Vivet, IShowSpeed, winner of three consecutive Streamer of... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post IShowSpeed Just Launched His Own Footwear Brand Called Balun appeared first on Sneaker News . The post IShowSpeed Just Launched His Own Footwear Brand Called Balun appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "a0cb1fabbb17",
+      "title": "Clarks’ Iconic Wallabee Transforms Into a Knee-High Boot in New OpéraSport Collab",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/clarks-operasport-wallabee-godney-release-date-1239475646/",
+      "original_publish_time": "2026-12-02T16:54:53+00:00",
+      "scraped_time": "2026-12-02T18:02:01.431189+00:00",
+      "time_delta_mins": 0,
+      "category": "Supply Chain",
+      "brands_mentioned": [
+        "Clarks"
+      ],
+      "keywords_matched": [
+        "boot"
+      ],
+      "relevance_score": 5,
+      "summary": "The collection also offers a reworked version of the classic Godney boat shoe.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "fd01a1a43748",
+      "title": "Brooks Nader Opens Up About Her Humble Upbringing and Finally Making a Name for Herself in Fashion",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-trends/brooks-nader-fnaas-2026-style-influencer-award-1239474543/",
+      "original_publish_time": "2026-12-02T16:54:08+00:00",
+      "scraped_time": "2026-12-02T18:02:01.434036+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Brooks"
+      ],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "The model will receive the Style Influencer of the Year award at the 2026 Footwear News Achievement Awards on Dec. 2.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "01b8ca596e53",
+      "title": "How Jamie Haller’s Everyday Shoes Earned a Cult Following Among Celebrities and Fashion Insiders",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-trends/jamie-haller-shoes-celebrity-style-1239474484/",
+      "original_publish_time": "2026-12-02T16:24:23+00:00",
+      "scraped_time": "2026-12-02T18:02:01.434744+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "shoes"
+      ],
+      "relevance_score": 3,
+      "summary": "From Emily Ratajkowski’s well-worn penny loafers to Rashida Jones’ early adaptation of the label’s heels, the 2066 FNAA Emerging Talent honoree counts Kelly Rutherford, Mindy Kaling and more among her fans.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "665dfa145e6b",
+      "title": "How Tory Burch’s Freaky Shoes Owned the Zeitgeist in 2026",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-features/tory-burch-designer-of-the-year-fnaas-2026-1239474930/",
+      "original_publish_time": "2026-12-02T15:30:00+00:00",
+      "scraped_time": "2026-12-02T18:02:01.435475+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "shoes"
+      ],
+      "relevance_score": 3,
+      "summary": "The FNAA Designer of the Year dominated American fashion and disrupted the shoe market at a pivotal moment.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "b829a07c6246",
+      "title": "Spike Lee Reflects on His Iconic Role for Jordan Brand and Lifelong Knicks Fandom Ahead of the 2026 FNAAs",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-features/spike-lee-lifetime-achievement-fnaas-2026-1239468609/",
+      "original_publish_time": "2026-12-02T14:45:00+00:00",
+      "scraped_time": "2026-12-02T18:02:01.436134+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [
+        "Jordan"
+      ],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "The filmmaker will receive the Lifetime Achievement Award at the 2026 Footwear News Achievement Awards on Dec. 2.",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "7ebd4f651e9f",
       "title": "Lainey Wilson Is Wrangler’s New Footwear Brand Ambassador",
@@ -332,6 +452,27 @@
       ],
       "relevance_score": 6,
       "summary": "The shoes were first revealed at the designer's fall/winter 2026 runway show at Pitti Uomo in June.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "b4fa665bc008",
+      "title": "Dr. Doom Is Getting Yet Another Adidas Shoe — Here's an Exclusive First Look at the Upcoming Sole Play Drop - IGN",
+      "source_name": "Google News - Sneaker Brand",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZmNzV2NEMENNSzFob1Q3S3QwNHBEVWJJaHFTLWVUT1dOZEpUSW5rV0hvaW1YZ2NYcEVPM0JpY290eGdsQnh2LW1LdkZSYWJyZDVXeXU3Z1JMZkxZXzRlOVZ5NDI5V1ZYaHI2T3FZbVVvRU5HVUw1ajlmTmpTaGFETDAxVkdjWWlYc0VDV1lFYUczMnRWZXhfSFZ4MmRoSUF0QmJZcEtfYjhoVU5xb1E?oc=5",
+      "original_publish_time": "2026-12-01T13:00:00+00:00",
+      "scraped_time": "2026-12-02T18:02:22.844276+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Adidas"
+      ],
+      "keywords_matched": [
+        "sole"
+      ],
+      "relevance_score": 5,
+      "summary": "Dr. Doom Is Getting Yet Another Adidas Shoe — Here's an Exclusive First Look at the Upcoming Sole Play Drop IGN",
       "ren_take": "",
       "image_url": ""
     },
@@ -2107,85 +2248,6 @@
       ],
       "relevance_score": 5,
       "summary": "Denim Tears has reached a level of ubiquity that few streetwear brands ever do. Despite widening their collaborative roster in recent years, adding partners like... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Denim Tears Brings Its Cotton Wreath To The Timberland 6” Boot appeared first on Sneaker News . The post Denim Tears Brings Its Cotton Wreath To The Timberland 6” Boot appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "32c7a69c6a2f",
-      "title": "Portuguese clothing and footwear manufacturers join forces to win over the North American market - FashionNetwork - The World's Fashion Business News",
-      "source_name": "Google News - Footwear Industry",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVlFiYlZpN21LS01qTVlHVFgwc0JVN2hab2FESWVmdGhadFlZbkdxV0tpeG9zYlNtM05EVHdKVG4xRnBJa0pMR1Q1OGdpbGRDVEZWRU1hZEZzamFDVk1ZZDBGRDdrdHVIUDhJN2xyaWVVa3JIMk5MZFNOY2xudE5POXRoT2Z4Rnlxamx6RGkxcDF6RWZhTkk4UUFWQ1RPRHROWW0yWUZ6R3pqN1NWTUlBdGdXV254X0JvWXZsczFkYUdBbUdIc2VVVVlZWWVFY1A0NUZIZnlheDZsb0Qw?oc=5",
-      "original_publish_time": "2026-11-25T17:49:03+00:00",
-      "scraped_time": "2026-11-25T20:23:43.099512+00:00",
-      "time_delta_mins": 0,
-      "category": "Supply Chain",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "Portuguese clothing and footwear manufacturers join forces to win over the North American market FashionNetwork - The World's Fashion Business News",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "8a328aafe0e9",
-      "title": "Rick Owens Updates Moncler’s Trailgrip Boot in Newest Collab",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/rick-owens-moncler-trailgrip-pentalace-boot-release-date-1239465848/",
-      "original_publish_time": "2026-11-25T15:41:04+00:00",
-      "scraped_time": "2026-11-25T20:23:17.015844+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "boot"
-      ],
-      "relevance_score": 3,
-      "summary": "The shoe was previewed in June at an event at Moncler’s new global headquarters in Milan.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "8a8ffbcfa8a9",
-      "title": "Nike’s Gyakusou Running Line Was Ahead of Its Time — Now It Will Release Its First Shoes in Five Years",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/sneaker-news/nike-gyakusou-alphafly-4-vomero-plus-release-date-1239463981/",
-      "original_publish_time": "2026-11-25T15:24:00+00:00",
-      "scraped_time": "2026-11-25T20:23:17.016345+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "shoes"
-      ],
-      "relevance_score": 5,
-      "summary": "Undercover founder Jun Takahashi brings his touch to the Alphafly 4 and Vomero Plus.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "ff4f1981151c",
-      "title": "OrthoLite Lift Insoles Have Supercritical Foaming Technology",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/ortholite-lift-insole-collection-supercritical-foam-1239464318/",
-      "original_publish_time": "2026-11-25T15:02:27+00:00",
-      "scraped_time": "2026-11-25T15:03:34.368994+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "insole",
-        "sole"
-      ],
-      "relevance_score": 6,
-      "summary": "OrthoLite Lift is the brand's new insole collection made with supercritical foaming in two formulations.",
       "ren_take": "",
       "image_url": ""
     }
