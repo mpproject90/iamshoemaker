@@ -1,8 +1,171 @@
 {
-  "last_updated": "2026-12-02T18:13:02.299923+00:00",
-  "total_articles": 108,
+  "last_updated": "2026-12-03T04:35:40.491015+00:00",
+  "total_articles": 109,
   "sources_checked": 60,
   "articles": [
+    {
+      "id": "2541b91539ff",
+      "title": "OTW by Vans x Nettspend Patch Together the Half Cab 33 Decon",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/otw-by-vans-nettspend-half-cab-33-decon-vn00114cblk-collaboration-release-info",
+      "original_publish_time": "2026-12-03T02:00:39+00:00",
+      "scraped_time": "2026-12-03T04:24:49.219880+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Vans"
+      ],
+      "keywords_matched": [
+        "upper"
+      ],
+      "relevance_score": 3,
+      "summary": "Name: OTW by Vans x Nettspend Half Cab 33 DeconColorway: VN00114CBLKSKU: TBCMSRP: $160 USDRelease Date: December 3Where to Buy: VansOTW by Vans has teamed up with Virginia-born artist Nettspend on his own version of the Half Cab 33 Decon, turning the deconstructed skate mid-top into a patched-together piece that reflects the textures and attitude of his creative world.The collaborative shoe uses a mix of materials, layering a canvas toe cap with distressed embroidery, a pebble-grain leather overlay at the toe, ballistic nylon quarter panels and a grey camo ripstop that shows through on the sides. Black suede frames the build, while a faded, olive-toned camo canvas wraps the eyestay and collar, giving the upper a worn, sun-bleached contrast.Branding is layered across the shoe. A frayed, emb",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "e6807ab320f0",
+      "title": "Jaden Smith and Christian Louboutin Reunite on the 2026 FNAAs Red Carpet",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-trends/jaden-smith-christian-louboutin-fnaa-2026-red-carpet-1239477208/",
+      "original_publish_time": "2026-12-03T01:45:32+00:00",
+      "scraped_time": "2026-12-03T04:24:38.800832+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Louboutin"
+      ],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "Smith's men's collection for Christian Louboutin was awarded the Men's Collection of the Year award at the 40th annual Footwear News Achievement Awards.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "b3eafb0514d0",
+      "title": "Ronnie Fieg Just Debuted Never-Before-Seen Nike Air Max 95s at the Footwear News Achievement Awards",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/sneaker-news/ronnie-fieg-nike-air-max-95-neon-fnaa-2026-1239477127/",
+      "original_publish_time": "2026-12-03T01:40:42+00:00",
+      "scraped_time": "2026-12-03T04:24:38.803420+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 5,
+      "summary": "Pony hair appears on the classic sneaker's original colorway.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "97ec7d99e92e",
+      "title": "IShowSpeed Launches Independent Footwear Brand Balun With the Speedy 01",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/ishowspeed-launches-independent-footwear-brand-balun-speedy-01-launch-release-info",
+      "original_publish_time": "2026-12-03T01:18:07+00:00",
+      "scraped_time": "2026-12-03T04:24:49.221542+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear",
+        "sole"
+      ],
+      "relevance_score": 5,
+      "summary": "Summary Three-time Streamer of the Year winner IShowSpeed has officially launched his independent footwear brand Balun alongside its debut silhouette, the Speedy 01Crafted from EVA foam, the laceless slip-on features multiple rows of forefoot ventilation and a sculpted sole unit with a rugged traction patternListed in dozens of monochrome colorways on the Balun website, the model will retail for $60 USD with an official release date still to be announced Balun, the newly launched independent footwear label founded by IShowSpeed, has officially unveiled its inaugural silhouette, the Speedy 01. Following the debut of the brand’s webpage and social channels, the three-time Streamer of the Year winner—who commands over 180 million combined followers—is stepping into the footwear space with a s",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "17ee955f196d",
+      "title": "Will Smith Shows off Shearling-trimmed Leather Boots to Support Son Jaden at the 2026 FNAAs",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-trends/will-smith-shearling-boots-jaden-louboutin-2026-fnaas-1239477134/",
+      "original_publish_time": "2026-12-03T01:11:52+00:00",
+      "scraped_time": "2026-12-03T04:24:38.803976+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Louboutin"
+      ],
+      "keywords_matched": [
+        "boot"
+      ],
+      "relevance_score": 4,
+      "summary": "Jaden is being honored with the Men’s Collection of the Year for his work with Christian Louboutin.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "b49537f31e55",
+      "title": "Mandy Moore Dresses Head-to-Toe in Jamie Haller for the Footwear News Achievement Awards",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-trends/mandy-moore-jamie-haller-shoes-2026-fnaa-red-carpet-1239477058/",
+      "original_publish_time": "2026-12-03T00:30:58+00:00",
+      "scraped_time": "2026-12-03T04:24:38.804679+00:00",
+      "time_delta_mins": 0,
+      "category": "Supply Chain",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "The actress sported an all black look for the evening, which included heels from the 2026 FNAA Emerging Talent Award winner's collection.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "32ebf982cfef",
+      "title": "New Balance's Weirdest Winter Boot Is Also Its Most Versatile",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/new-balance-tds-niobium-c1/",
+      "original_publish_time": "2026-12-02T19:40:01+00:00",
+      "scraped_time": "2026-12-03T04:28:34.603619+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "New Balance"
+      ],
+      "keywords_matched": [
+        "boot"
+      ],
+      "relevance_score": 5,
+      "summary": "New Balance Tokyo Design Studio's TDS Niobium C1 is a winter boot, outdoor mule, and indoor slipper rolled into one seriously gorpy shoe.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "6b3c4f80cf34",
+      "title": "Brand Management Firms Keep Scooping Up Shoe Brands — Here’s Why - WWD",
+      "source_name": "Google News - Footwear Industry",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWkwxTHlaZkdzMkN1NEhuTEtibDdaaGtHUFByOHc4WjBKSlJGNW9ock1wMmNmYjBJNU4teDN3eklxaXZCVDNPQjFIWEdkdjFSUVM0Q3Uyc09KTGJORVE1WHBCSUV0YXNqNVBUbV9Wdlg4NmhLMG1HMjktSkVTdTQyOXg4d2dDcl9xUkJvTmxuZzBKZF9kNE1KZkFuNHpSVW44QVd5QkRyWQ?oc=5",
+      "original_publish_time": "2026-12-02T19:01:39+00:00",
+      "scraped_time": "2026-12-03T04:25:00.354971+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "shoe brand"
+      ],
+      "relevance_score": 3,
+      "summary": "Brand Management Firms Keep Scooping Up Shoe Brands — Here’s Why WWD",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "959092b96b9b",
       "title": "IShowSpeed Just Launched His Own Footwear Brand Called Balun",
@@ -2105,149 +2268,6 @@
       ],
       "relevance_score": 6,
       "summary": "The Nike Air Max 95 Big Bubble Premium is set to arrive in a new \"Black/Dark Smoke Grey\" colorway.This model stays true to its original design, which was famously inspired by human anatomy. The upper combines synthetic leather with highly breathable mesh, creating a gradient layered style through its signature undulating, overlapping panels. For cushioning, it features large visible Max Air units in the heel and forefoot, delivering lightweight, exceptional comfort. Flex grooves in the midsole and outsole also support the foot's natural movement. The anatomy-inspired details remain a standout, with the sole representing the spine, the upper panels mimicking muscles, and the laces evoking ribs.The new \"Black / Dark Smoke Grey\" colorway features a black base overlaid with varying shades of g",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "98737272336a",
-      "title": "INVINCIBLE x MADNESS x ASICS SportStyle Team Up for the Second Collaborative GEL-KAYANO 12.1",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/11/invincible-madness-asics-2nd-collabo-gel-kayano-12-release-info",
-      "original_publish_time": "2026-11-26T03:11:02+00:00",
-      "scraped_time": "2026-11-26T04:45:22.674733+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "ASICS"
-      ],
-      "keywords_matched": [
-        "midsole",
-        "sole",
-        "upper"
-      ],
-      "relevance_score": 5,
-      "summary": "As the second triple collaboration between Taiwanese select shop INVINCIBLE (established in 2007), independent label MADNESS (founded in 2014 by Hong Kong actor Shawn Yue), and ASICS SportStyle, the GEL-KAYANO 12.1 “Shadow Fragments” has arrived.For this second installment, the design is inspired by outdoor exploration and obsidian. The deep tones and textures unique to volcanic glass are expressed through an all-black color palette and a combination of contrasting materials. The upper features layered leather, nubuck, suede, and mesh, with each distinct texture and surface finish creating a multidimensional look.Furthermore, the shoe incorporates details like enlarged ASICS Tiger Stripes, a spiral that extends to the midsole, and TS stripes. Special design elements are applied to the fine",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "0ddfb005b74e",
-      "title": "WTAPS and HOKA Collaborate on New Collection Featuring Speedgoat Redesigned with a Unique Perspective",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/11/wtaps-hoka-speedgoat-collabo-collection-release-info",
-      "original_publish_time": "2026-11-26T03:08:10+00:00",
-      "scraped_time": "2026-11-26T04:45:22.678909+00:00",
-      "time_delta_mins": 0,
-      "category": "Sustainability",
-      "brands_mentioned": [
-        "Hoka"
-      ],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "WTAPS and HOKA have unveiled their second collaborative collection. Following up on their initial 2024 partnership, this release uses HOKA's signature trail running shoe, the Speedgoat, as a foundation, applying WTAPS's utility-focused design philosophy across a range of footwear and accessories.The centerpiece of the collection, the Speedgoat TS WTAPS, maintains the model's signature performance—exceptional grip, responsive cushioning, and stability—while reconstructing it through WTAPS's distinct lens. The result is a fusion of trail-ready functionality and a design easily incorporated into everyday styling. It arrives in two colorways inspired by urban landscapes: Galactic Grey / High Rise and Black / Volcanic Ash.Furthermore, this collaboration marks the first time accessories join the",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "b973af3f9bb3",
-      "title": "Vietnam seeks US trade deal as tariffs threaten clothing, footwear exports - Reuters",
-      "source_name": "Google News - Footwear Industry",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS0FSUjN0THdiZzJpSzctaWg1Vks2dVhSTlNVWTJuZElHcEQ5WGNUX3BVWUgxVmdESnJ5WHExUFloSUlWQTdtZ0g4UEtLTUwzczE4bHB1V3lEczBpcE9qeE5aZjZJZ1lXeGlGQTh0NDM1WnlFTjlONFRGd3ViTHJzMEQxOGhkMUZpUmxBd1A0WE1TdTFmTDhJdFVBQ05kY2dHNDZkWURzc2s2MXFnRTUyNTgwZllaTFhSdVpFQjl3?oc=5",
-      "original_publish_time": "2026-11-26T00:30:00+00:00",
-      "scraped_time": "2026-11-26T04:45:33.594680+00:00",
-      "time_delta_mins": 0,
-      "category": "Trade Data",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear",
-        "footwear exports"
-      ],
-      "relevance_score": 6,
-      "summary": "Vietnam seeks US trade deal as tariffs threaten clothing, footwear exports Reuters",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "3bacdc5210cf",
-      "title": "Here’s What The Converse SHAI 002 Would’ve Looked Like",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/11/25/converse-shai-002-sample/",
-      "original_publish_time": "2026-11-25T22:00:28+00:00",
-      "scraped_time": "2026-11-26T00:48:55.734115+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Nike",
-        "Converse"
-      ],
-      "keywords_matched": [],
-      "relevance_score": 3,
-      "summary": "To put it plainly, the swap of Shai Gilgeous-Alexander’s signature line from Converse to Nike has been a major point of intrigue for us since... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Here's What The Converse SHAI 002 Would've Looked Like appeared first on Sneaker News . The post Here’s What The Converse SHAI 002 Would’ve Looked Like appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "43b0b16712e8",
-      "title": "For Shoe Brands, More Tariffs Are on the Way",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/footwear-tariffs-section-301-china-vietnam-february-2027-1239466305/",
-      "original_publish_time": "2026-11-25T20:50:47+00:00",
-      "scraped_time": "2026-11-26T00:48:45.215924+00:00",
-      "time_delta_mins": 0,
-      "category": "Trade Data",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "shoe brand"
-      ],
-      "relevance_score": 3,
-      "summary": "The new Section 301 tariffs could go as high as 20 percent, and could see implementation in late February or March.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "59622ff08492",
-      "title": "Why Kohl’s Footwear Sales Grew in Q3 and Shoe Station’s Didn’t",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/kohls-value-shoe-station-rebanner-shoe-carnival-1239465927/",
-      "original_publish_time": "2026-11-25T20:08:44+00:00",
-      "scraped_time": "2026-11-25T20:23:17.013336+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "Kohl's focused on value, but Shoe Station's rebannering missed the needs of its value-focused Shoe Carnival customers.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "e94c48f97ec8",
-      "title": "Denim Tears Brings Its Cotton Wreath To The Timberland 6” Boot",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/11/25/denim-tears-timberland-6-inch-boot-cotton-wreath/",
-      "original_publish_time": "2026-11-25T19:00:54+00:00",
-      "scraped_time": "2026-11-25T20:23:32.335725+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [
-        "Timberland"
-      ],
-      "keywords_matched": [
-        "boot"
-      ],
-      "relevance_score": 5,
-      "summary": "Denim Tears has reached a level of ubiquity that few streetwear brands ever do. Despite widening their collaborative roster in recent years, adding partners like... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Denim Tears Brings Its Cotton Wreath To The Timberland 6” Boot appeared first on Sneaker News . The post Denim Tears Brings Its Cotton Wreath To The Timberland 6” Boot appeared first on Sneaker News .",
       "ren_take": "",
       "image_url": ""
     }
