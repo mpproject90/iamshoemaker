@@ -1,8 +1,113 @@
 {
-  "last_updated": "2026-12-03T13:18:17.054749+00:00",
-  "total_articles": 101,
-  "sources_checked": 60,
+  "last_updated": "2026-12-03T18:46:45.370563+00:00",
+  "total_articles": 103,
+  "sources_checked": 61,
   "articles": [
+    {
+      "id": "a53591b1d160",
+      "title": "Tokyo Gets Its Own Air Jordan 1 Low",
+      "source_name": "Sneaker News",
+      "source_domain": "sneakernews.com",
+      "source_url": "https://sneakernews.com/2026/12/03/air-jordan-1-low-tokyo-ir7339-298/",
+      "original_publish_time": "2026-12-03T16:30:34+00:00",
+      "scraped_time": "2026-12-03T18:35:45.614961+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike",
+        "Jordan"
+      ],
+      "keywords_matched": [],
+      "relevance_score": 3,
+      "summary": "Nike has said that they’re shifting focus in the coming years to make it easier to tap into specific moments and treat consumers to product... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Tokyo Gets Its Own Air Jordan 1 Low appeared first on Sneaker News . The post Tokyo Gets Its Own Air Jordan 1 Low appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "97a84d049af3",
+      "title": "Allbirds owner acquires Toms in joint venture with Iconix",
+      "source_name": "Retail Dive",
+      "source_domain": "retaildive.com",
+      "source_url": "https://www.retaildive.com/news/toms-footwear-brand-acquired-iconix-allbirds-owner-american-exchange-group/876268/",
+      "original_publish_time": "2026-12-03T15:56:00+00:00",
+      "scraped_time": "2026-12-03T18:38:25.893647+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [
+        "Allbirds"
+      ],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "American Exchange Group CEO Alen Mamrout said the brand management partnership would help expand the footwear company “into new categories and markets.”",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "880deb06430c",
+      "title": "The Full Story Behind The Nike Kobe Christmas “Coals” Collection",
+      "source_name": "Sneaker News",
+      "source_domain": "sneakernews.com",
+      "source_url": "https://sneakernews.com/2026/12/03/nike-kobe-christmas-coals-collection/",
+      "original_publish_time": "2026-12-03T15:42:37+00:00",
+      "scraped_time": "2026-12-03T18:35:45.616124+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "Kobe Brand is bringing coal to Christmas 2026. Nike is celebrating the holiday with a thoughtfully assembled “Coals” collection, spanning both performance and lifestyle footwear... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post The Full Story Behind The Nike Kobe Christmas “Coals” Collection appeared first on Sneaker News . The post The Full Story Behind The Nike Kobe Christmas “Coals” Collection appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "120986a2df74",
+      "title": "Spike Lee Thanks Michael Jordan and Talks Brooklyn Sneaker Culture at the 2026 FNAAs: ‘Sneakers Were Everything’",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-features/spike-lee-michael-jordan-lifetime-achievement-award-fnaa-1239475114/",
+      "original_publish_time": "2026-12-03T15:41:40+00:00",
+      "scraped_time": "2026-12-03T18:35:35.118409+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [
+        "Jordan"
+      ],
+      "keywords_matched": [
+        "footwear",
+        "sneakers"
+      ],
+      "relevance_score": 6,
+      "summary": "The filmmaker’s son and fellow Jordan Brand collaborator, Jackson Lee, presented him with the Lifetime Achievement Award at the 40th annual Footwear News Achievement Awards.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "f9b96808f102",
+      "title": "ECCO India Opens Three Stores in Mumbai, Gurugram and Jaipur, Targets 25 Outlets by 2027",
+      "source_name": "Apparel Resources",
+      "source_domain": "apparelresources.com",
+      "source_url": "https://apparelresources.com/business-news/retail/ecco-india-opens-three-stores-mumbai-gurugram-jaipur-targets-25-outlets-2027/",
+      "original_publish_time": "2026-12-03T13:16:10+00:00",
+      "scraped_time": "2026-12-03T18:39:40.060028+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [
+        "Ecco"
+      ],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "ECCO India, the Indian arm of Danish premium footwear brand ECCO, has opened three new stores across Mumbai, Gurugram and Jaipur, taking its retail network to 17 stores across the country. The three-store launch is part of ECCO’s broader retail expansion strategy, as the brand aims to increase its network to 25 stores by December […] The post ECCO India Opens Three Stores in Mumbai, Gurugram and Jaipur, Targets 25 Outlets by 2027 appeared first on Apparel Resources .",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "92dcb8c9ad53",
       "title": "Nike Strips the Side-Panel Swoosh From Devin Booker's Book 3 for \"WNBA ASW\"",
@@ -2043,69 +2148,6 @@
       ],
       "relevance_score": 4,
       "summary": "Nike, Inc. has already promised plenty of sneakers on their upcoming slate that will be hot choices to slide under the tree; the Jordan 4... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Nike Decks The Halls With A Glossy Leather \"Christmas\" Dunk Low appeared first on Sneaker News . The post Nike Decks The Halls With A Glossy Leather “Christmas” Dunk Low appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "ee541dedb663",
-      "title": "These Nike Kobe 5 ACG Customs Will Let You Hoop Anywhere",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/11/26/nike-kobe-5-acg-mowabb-customs/",
-      "original_publish_time": "2026-11-26T17:00:41+00:00",
-      "scraped_time": "2026-11-26T20:00:04.412375+00:00",
-      "time_delta_mins": 0,
-      "category": "Trade Data",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "footwear",
-        "shoes"
-      ],
-      "relevance_score": 4,
-      "summary": "The Devin Booker effect is real. The Phoenix Suns star’s affinity for Nike ACG outdoor footwear has translated into ACG-inspired takes on his signature shoes,... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post These Nike Kobe 5 ACG Customs Will Let You Hoop Anywhere appeared first on Sneaker News . The post These Nike Kobe 5 ACG Customs Will Let You Hoop Anywhere appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "616bc3f7dfc3",
-      "title": "The Seven Best adidas Sneakers to Cop This Black Friday",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/adidas-sneaker-releases-november-week-4/",
-      "original_publish_time": "2026-11-26T16:58:17+00:00",
-      "scraped_time": "2026-11-26T20:03:34.697181+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Adidas"
-      ],
-      "keywords_matched": [
-        "sneakers"
-      ],
-      "relevance_score": 5,
-      "summary": "This week was so chock-full of adidas standouts, we picked... seven of them.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "89a4a92353ae",
-      "title": "Puma Taps Adidas Alum Will Newton to Run New Emerging Markets Region",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/puma-emerging-markets-will-newton-managing-director-1239466893/",
-      "original_publish_time": "2026-11-26T14:50:39+00:00",
-      "scraped_time": "2026-11-26T19:59:53.613463+00:00",
-      "time_delta_mins": 0,
-      "category": "Supply Chain",
-      "brands_mentioned": [
-        "Adidas",
-        "Puma"
-      ],
-      "keywords_matched": [],
-      "relevance_score": 4,
-      "summary": "He will report to Arne Arens, the company's new chief commercial officer.",
       "ren_take": "",
       "image_url": ""
     }
