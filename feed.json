@@ -1,8 +1,70 @@
 {
-  "last_updated": "2026-12-03T04:35:40.491015+00:00",
-  "total_articles": 109,
+  "last_updated": "2026-12-03T13:18:17.054749+00:00",
+  "total_articles": 101,
   "sources_checked": 60,
   "articles": [
+    {
+      "id": "92dcb8c9ad53",
+      "title": "Nike Strips the Side-Panel Swoosh From Devin Booker's Book 3 for \"WNBA ASW\"",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/nike-book-3-wnba-asw-jv0522-900-first-look-swooshless-release-info",
+      "original_publish_time": "2026-12-03T09:00:01+00:00",
+      "scraped_time": "2026-12-03T13:07:31.867178+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "upper"
+      ],
+      "relevance_score": 3,
+      "summary": "Summary Nike Basketball has previewed a Swooshless version of Devin Booker's third signature shoe, the Nike Book 3, in New YorkPrepared for the 2027 WNBA All-Star Weekend, the White and Metallic Silver edition removes the large side-panel Swoosh to spotlight its sunburst upper designFinished with a small heel Swoosh and a raised tongue logo, the sneaker is scheduled to release on July 31, 2027 Name: Nike Book 3 “WNBA ASW”Colorway: White/Metallic SilverSKU: JV0522-900MSRP: TBDRelease Date: July 31, 2027Where to Buy: NikeNike has previewed a Swooshless version of Devin Booker’s third signature shoe, the Nike Book 3 \"WNBA ASW.\" Spotted during a Nike Basketball product preview in New York, the upcoming pair is currently being prepared for the 2027 WNBA All-Star Weekend and offers a cleaner loo",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "4ec0be914c78",
+      "title": "Westside Gunn Unveils Collaborative Saucony Grid Jazz 9 With Exotic Leathers and Griselda Details",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/westside-gunn-collaborative-saucony-grid-jazz-9-exotic-leathers-griselda-details-raffle-release-info",
+      "original_publish_time": "2026-12-03T06:40:55+00:00",
+      "scraped_time": "2026-12-03T13:07:31.871499+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "outsole",
+        "sole",
+        "upper"
+      ],
+      "relevance_score": 3,
+      "summary": "Summary Westside Gunn has introduced a collaborative Grid Jazz 9 crafted from snakeskin-embossed leather, hair-on leather, and quilted nubuckFinished with satin lining, a red translucent outsole, and an embroidered scorpion, the shoe includes a US-exclusive scorpion tagThe pair launches first through an exclusive EQL raffle running from December 2 to December 3, with winners selected on December 4 Westside Gunn has officially introduced the collaborative Saucony Grid Jazz 9. Blending exotic textures with signature label motifs, the upcoming release outfits the silhouette in an array of contrasting materials and custom co-branded details.Constructed with a striking combination of snakeskin-embossed and hair-on leathers, the upper is further accented by quilted nubuck panels. Inside, a smoot",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "73dc13749b41",
+      "title": "Adidas CEO Bjørn Gulden Calls Out Nike CFO Revenue Comments at 2026 FNAAs",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/adidas-ceo-bjorn-gulden-nike-cfo-response-fnaa-2026-1239477310/",
+      "original_publish_time": "2026-12-03T04:58:47+00:00",
+      "scraped_time": "2026-12-03T13:07:21.148647+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [
+        "Nike",
+        "Adidas"
+      ],
+      "keywords_matched": [],
+      "relevance_score": 4,
+      "summary": "Gulden took home the Shoe of the Year Award for the Adidas Adizero Adios Pro Evo 3.",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "2541b91539ff",
       "title": "OTW by Vans x Nettspend Patch Together the Half Cab 33 Decon",
@@ -636,6 +698,27 @@
       ],
       "relevance_score": 5,
       "summary": "Dr. Doom Is Getting Yet Another Adidas Shoe — Here's an Exclusive First Look at the Upcoming Sole Play Drop IGN",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "8c12a9048eba",
+      "title": "I Saw These Stylish Hoka Walking Shoes Everywhere in Italy—They’re Comfy Enough for Long Days of Exploring - EatingWell",
+      "source_name": "Google News - Sneaker Brand",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10VWRaaGpQYTBZcElsd1dWRHRnVi1Ka0ZFc1dvWGtYOWNwRkpLaGNKZjdrSXF0bmw2cDVqc1ZyaTlKbnVYRkktY2ZwajRIUHFaRk9BRlg3eEpLSmVwenNzcjFxenM3dGdUcDJNY0t1cS12WlU?oc=5",
+      "original_publish_time": "2026-12-01T09:00:00+00:00",
+      "scraped_time": "2026-12-03T13:07:43.593907+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Hoka"
+      ],
+      "keywords_matched": [
+        "shoes"
+      ],
+      "relevance_score": 5,
+      "summary": "I Saw These Stylish Hoka Walking Shoes Everywhere in Italy—They’re Comfy Enough for Long Days of Exploring EatingWell",
       "ren_take": "",
       "image_url": ""
     },
@@ -2023,251 +2106,6 @@
       "keywords_matched": [],
       "relevance_score": 4,
       "summary": "He will report to Arne Arens, the company's new chief commercial officer.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "2f9bd484ea6f",
-      "title": "adidas Gives Its Subtle Retro Runner a Whole New Stance",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/adidas-sl-72-pro/",
-      "original_publish_time": "2026-11-26T12:42:39+00:00",
-      "scraped_time": "2026-11-26T14:37:08.723989+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Adidas"
-      ],
-      "keywords_matched": [
-        "sole"
-      ],
-      "relevance_score": 3,
-      "summary": "adidas gives its retro SL 72 runner a little extra underfoot, with a beefed-up sole that makes for a very different silhouette from every angle.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "42ddc18f6c4f",
-      "title": "Footwear brands unite to fill data gaps",
-      "source_name": "Ecotextile News",
-      "source_domain": "ecotextile.com",
-      "source_url": "https://www.ecotextile.com/2026112667625/news/environment/footwear-brands-unite-to-fill-data-gaps/",
-      "original_publish_time": "2026-11-26T11:37:01+00:00",
-      "scraped_time": "2026-11-26T14:35:15.705887+00:00",
-      "time_delta_mins": 0,
-      "category": "Manufacturing",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "Fashion for Good and Carbonfact will gather factory-level data to build shared environmental datasets for the footwear sector AMSTERDAM — […] The post Footwear brands unite to fill data gaps appeared first on Ecotextile News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "c26a831eebd2",
-      "title": "Portuguese premium footwear and craftsmanship to be showcased in New York - World Footwear",
-      "source_name": "Google News - Footwear Industry",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcldnMm1Za0Q3UkhwQ3JkazVtQTJ6UnVUWEZzaDNHQXcyaGswdmpoNGU3SE9obDJfaE5vS2hCZ2wzN3ZyVEtCYjlZZncwN09reFpGajFRdV9SVmJZdmZJNUhHdVNybFNhQU5EcWFGZ3FkZGhicUZhWmc5VHFEbGVoUFFmMUxwa2xIaFFTMXZibVJHd081MWRPWHZGaFRsYmhWM3JHVTlFeGhiQVpOQzVUQzYzT1F0UVUtSU9J?oc=5",
-      "original_publish_time": "2026-11-26T11:20:08+00:00",
-      "scraped_time": "2026-11-26T14:33:28.665114+00:00",
-      "time_delta_mins": 0,
-      "category": "Supply Chain",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "Portuguese premium footwear and craftsmanship to be showcased in New York World Footwear",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "90b159831caf",
-      "title": "adidas’ Football-Inspired Dad Shoe Has a Futuristic Edge",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/adidas-formotion-f50-collegiate-royal/",
-      "original_publish_time": "2026-11-26T11:00:00+00:00",
-      "scraped_time": "2026-11-26T14:37:08.723434+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Adidas"
-      ],
-      "keywords_matched": [
-        "boot"
-      ],
-      "relevance_score": 3,
-      "summary": "adidas’ Formotion F50 combines football-boot influences with a futuristic, chunky silhouette, finished with metallic silver and royal blue accents.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "345e7e5d4648",
-      "title": "The Nike Mind 001 Sets Its Moving Nodes in Chocolate Brown for \"Palomino\"",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/11/nike-mind-001-palomino-hq4307-201-official-images",
-      "original_publish_time": "2026-11-26T09:45:31+00:00",
-      "scraped_time": "2026-11-26T14:33:17.981704+00:00",
-      "time_delta_mins": 0,
-      "category": "Sustainability",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "sole",
-        "upper"
-      ],
-      "relevance_score": 4,
-      "summary": "Name: Nike Mind 001 “Palomino”Colorway: Palomino/Tar-Metallic PlatinumSKU: HQ4307-201MSRP: $95 USDRelease Date: Spring 2027The Nike Mind 001 \"Palomino\" is set to give one of Nike's more experimental silhouettes an earthy update, with a palette built from olive, brown and flashes of metallic platinum. According to early details, the build is focused on how the shoe connects you to the ground, and Nike frames the design around feeling every surface and staying aware of each step.From the side, olive does most of the work. It covers much of the profile and continues down to the wavy edge of the sole, while brown tones take over higher on the upper. A perforated panel in light brown runs from the collar almost to the toe and carries a small metallic silver Swoosh in its center. A second Swoosh",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "f6c1b354752b",
-      "title": "Lil Uzi Vert Weaves a Rainbow of Thread Into the Vans Authentic 44 \"Pink Cosmos\"",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/11/lil-uzi-vert-vans-authentic-44-pink-cosmos-vn0010wy3td-official-images",
-      "original_publish_time": "2026-11-26T09:02:18+00:00",
-      "scraped_time": "2026-11-26T14:33:17.984571+00:00",
-      "time_delta_mins": 0,
-      "category": "Supply Chain",
-      "brands_mentioned": [
-        "Vans"
-      ],
-      "keywords_matched": [
-        "footwear",
-        "upper"
-      ],
-      "relevance_score": 4,
-      "summary": "Name: Lil Uzi Vert x Vans Authentic 44 “Pink Cosmos”Colorway: Pink/Multi-ColorSKU: VN0010WY3TDMSRP: TBCRelease Date: Holiday 2026Lil Uzi Vert's Vans Authentic 44 \"Pink Cosmos\" is reportedly set to close out the year, giving one of the label's most pared-back silhouettes a heavily textured finish. The pair arrives as the rapper steps back into the spotlight with new music, so his latest era comes with footwear to match.The upper is made from a dense weave of multicolored threads. So many shades are packed in that the surface reads as tactile rather than printed, and it changes depending on how close you look. Pink is the loudest of the bunch, and it doesn't stay in the weave. It runs onto the eyelets and wraps the ankle collar, so the colorway holds together from toe to heel.Branding is kep",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "e5eb600d96fb",
-      "title": "On Partners with Fashion for Good and Carbonfact to Tackle Footwear’s Environmental Data Gap - press.on-running.com",
-      "source_name": "Google News - Footwear Industry",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUlR5MGk0eDVCLWo2UG9Vd2M3elA3cnhzQnQ0YjBrY0ZVcFJmbG5IYVBSMFowOXVCTnFweWJEcF8ybnlqVWROak0zNm1xc0lPcWJwcFIwZFRkNHF2RkVNN0VYeVRCMmhIVzlXSDFmVUxVeTZLNTF1N3RKdVc0Q1VBY1ViRWlIelFpaVFwWk9TV0NfR1hua0N6TWJzT2FIUGp3dVN6clRLb25VTl84RHB3bkZCZUY5V1RDeVh5Ug?oc=5",
-      "original_publish_time": "2026-11-26T09:00:00+00:00",
-      "scraped_time": "2026-11-26T14:33:28.666069+00:00",
-      "time_delta_mins": 0,
-      "category": "Sustainability",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "On Partners with Fashion for Good and Carbonfact to Tackle Footwear’s Environmental Data Gap press.on-running.com",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "cac87f551bc7",
-      "title": "Maison Kitsuné and Paraboot Rework the Classic Chambord for Fall/Winter 2026",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/11/maison-kitsune-paraboot-collab-release-info",
-      "original_publish_time": "2026-11-26T08:54:50+00:00",
-      "scraped_time": "2026-11-26T14:33:17.986159+00:00",
-      "time_delta_mins": 0,
-      "category": "Quality",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "boot",
-        "footwear"
-      ],
-      "relevance_score": 4,
-      "summary": "Summary Maison Kitsuné and Paraboot reunite to reinterpret the classic Chambord derby.Glossy brown leather pairs with white contrast stitching and asymmetrical logo tabs.Priced at approx. $670 USD, it launches November 28 in limited quantities. Name: Maison Kitsuné x Paraboot “Chambord”Colorway: BrownSKU: TBCMSRP: ¥106,700 JPY (approx. $670 USD)Release Date: November 28Where to Buy: Maison KitsunéMaison Kitsuné and Paraboot have reunited for their second footwear collaboration. First previewed as part of Maison Kitsuné’s Fall/Winter 2026 collection, the release sees the duo reinterpret Paraboot’s signature Chambord derby, taking the French brand’s silhouette and reframing it through a casual preppy lens.Built around the Chambord’s rounded U-tip paneling, the shoe uses glossy brown leather ",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "2de45612acfe",
-      "title": "Bangladesh: wage increases for footwear and leather goods workers, textile workers still in revolt - La conceria.it",
-      "source_name": "Google News - Bangladesh Garment",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRVh4ak5QN2QyZEY4VHN3RzFPWGFTOVJGRGpJLWl5SVp1MGNfWU1ZVFlsdG9SQ2lBWFpsYTI5NW1SNk5nNkNGZ0ROQ0hXaXpneFpHV3JzNGd1a3hPN1ZZeTZ5ZDktRF9OVEFxSGhIcXpKR0k4Q3F3U1FPRy04a1luV3hidFJ4eVJVTFlRbEktekxHX0VzYlhldDBXWndwZGNPajlHcUFOU0pFdXVPcktnZUlrZmpWT3dNelkxMXg2SHNnYkJGTU8wdXBMTQ?oc=5",
-      "original_publish_time": "2026-11-26T08:28:22+00:00",
-      "scraped_time": "2026-11-27T14:37:53.495218+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear",
-        "leather goods"
-      ],
-      "relevance_score": 6,
-      "summary": "Bangladesh: wage increases for footwear and leather goods workers, textile workers still in revolt La conceria.it",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "719229802a96",
-      "title": "Bootcut Jeans Take the Lead in the A/W 26 Denim Edit",
-      "source_name": "Apparel Resources",
-      "source_domain": "apparelresources.com",
-      "source_url": "https://apparelresources.com/fashion-news/trends/bootcut-jeans-take-lead-w-26-denim-edit/",
-      "original_publish_time": "2026-11-26T07:19:26+00:00",
-      "scraped_time": "2026-11-26T14:37:20.280666+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "boot"
-      ],
-      "relevance_score": 3,
-      "summary": "The debate over whether skinny jeans are returning has run for several seasons, but for this winter the answer from designers, stylists and retailers is narrower and more practical. Bootcut is the silhouette driving the conversation. The 2026 version is not the dramatic flare of the early 2000s. It is fitted through the hip and […] The post Bootcut Jeans Take the Lead in the A/W 26 Denim Edit appeared first on Apparel Resources .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "dbd739943bd5",
-      "title": "Shoppers to spend 40 per cent of Christmas gift budgets on Black Friday, Boots finds",
-      "source_name": "Retail Gazette",
-      "source_domain": "retailgazette.co.uk",
-      "source_url": "https://www.retailgazette.co.uk/blog/2026/11/shoppers-to-spend-40-per-cent-of-christmas-gift-budgets-on-black-friday-boots-finds/",
-      "original_publish_time": "2026-11-26T05:17:07+00:00",
-      "scraped_time": "2026-11-26T20:03:02.555368+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "boot"
-      ],
-      "relevance_score": 3,
-      "summary": "UK shoppers are planning to spend around 40 per cent of their Christmas gift budgets during Black Friday, according to a recent study. New YouGov research commissioned by Boots found that 49 per cent of consumers intend to kick off their Christmas shopping during the sales, with households expecting to spend an average of more...",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "aaa2213a3ba9",
-      "title": "Nike Air Max 95 Big Bubble Premium Debuts New \"Black/Dark Smoke Grey\" Colorway",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/11/nike-air-max-95-big-bubble-premium-black-dark-smoke-grey-release-info",
-      "original_publish_time": "2026-11-26T05:14:09+00:00",
-      "scraped_time": "2026-11-26T14:33:17.988205+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "midsole",
-        "outsole",
-        "sole",
-        "upper"
-      ],
-      "relevance_score": 6,
-      "summary": "The Nike Air Max 95 Big Bubble Premium is set to arrive in a new \"Black/Dark Smoke Grey\" colorway.This model stays true to its original design, which was famously inspired by human anatomy. The upper combines synthetic leather with highly breathable mesh, creating a gradient layered style through its signature undulating, overlapping panels. For cushioning, it features large visible Max Air units in the heel and forefoot, delivering lightweight, exceptional comfort. Flex grooves in the midsole and outsole also support the foot's natural movement. The anatomy-inspired details remain a standout, with the sole representing the spine, the upper panels mimicking muscles, and the laces evoking ribs.The new \"Black / Dark Smoke Grey\" colorway features a black base overlaid with varying shades of g",
       "ren_take": "",
       "image_url": ""
     }
