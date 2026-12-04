@@ -1,8 +1,111 @@
 {
-  "last_updated": "2026-12-04T19:47:50.585407+00:00",
-  "total_articles": 116,
+  "last_updated": "2026-12-04T23:48:41.573964+00:00",
+  "total_articles": 120,
   "sources_checked": 60,
   "articles": [
+    {
+      "id": "018a8a8367ae",
+      "title": "The 15 Most Notable Shoes Revealed at The Running Event 2026",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/sneaker-news/the-running-event-2026-shoe-reveals-1239481044/",
+      "original_publish_time": "2026-12-04T22:09:52+00:00",
+      "scraped_time": "2026-12-04T23:37:58.013492+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "boot",
+        "shoes"
+      ],
+      "relevance_score": 4,
+      "summary": "Including Satisfy's viral cowboy boot running shoe.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "72050f19a8ed",
+      "title": "Chanel Métiers d’Art 2027 Shoes Feature Baroque Design, Animal Prints and More",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-trends/chanel-metiers-dart-2027-shoes-matthieu-blazy-1239479530/",
+      "original_publish_time": "2026-12-04T22:04:56+00:00",
+      "scraped_time": "2026-12-04T23:37:58.015686+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "shoes"
+      ],
+      "relevance_score": 3,
+      "summary": "Matthieu Blazy presented his latest Chanel collection in Rome.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "55ccf0e13d32",
+      "title": "Still Ahead Of Its Time: The Nike Air Foamposite One “Mummy”",
+      "source_name": "Sneaker News",
+      "source_domain": "sneakernews.com",
+      "source_url": "https://sneakernews.com/2026/12/04/nike-air-foamposite-one-mummy/",
+      "original_publish_time": "2026-12-04T22:00:16+00:00",
+      "scraped_time": "2026-12-04T23:38:08.561982+00:00",
+      "time_delta_mins": 0,
+      "category": "Sustainability",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "sneakers"
+      ],
+      "relevance_score": 3,
+      "summary": "Some sneakers become classics because they capture a particular moment in time. Others stay classics because they look like they belong in the future. Designed... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Still Ahead Of Its Time: The Nike Air Foamposite One \"Mummy\" appeared first on Sneaker News . The post Still Ahead Of Its Time: The Nike Air Foamposite One “Mummy” appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "e105abcf72cb",
+      "title": "McQueen Reveals New Creative Director & Prada Group Rebrands to 1913 Group in This Week's Top Fashion News",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/mcqueen-chanel-saint-lauren-levis-prada-ishowspeed-virgil-ablog-surpreme",
+      "original_publish_time": "2026-12-04T21:46:36+00:00",
+      "scraped_time": "2026-12-04T23:38:08.444515+00:00",
+      "time_delta_mins": 0,
+      "category": "Quality",
+      "brands_mentioned": [
+        "Alexander McQueen",
+        "Prada"
+      ],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 4,
+      "summary": "SummaryAlexander McQueen hired Virginia Burlina as its new Creative Director; Prada Group rebranded as the 1913 Group.Levi's confirmed its Saint Laurent 501s at the BoF Voices summit, while Supreme and the Virgil Abloh Foundation reissued the Pan-African Flag Box Logo design.Chanel's Matthieu Blazy won Designer of the Year at the Fashion Awards, and IShowSpeed launched his own footwear line Balun.Alexander McQueen Taps Virginia Burlina as Creative DirectorKering wasted little time filling the top job at Alexander McQueen, announcing Virginia Burlina less than two months after Seán McGirr's October exit. An Antwerp Royal Academy graduate, Burlina arrives from Maison Margiela, where she has led men's and women's design since October 2025, following stints at Loewe, Acne Studios, Burberry, an",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "d57aed7fd05d",
+      "title": "The Lore Behind ALD’s Surprisingly Sexy $400 Leather New Balances",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/ald-new-balance/",
+      "original_publish_time": "2026-12-04T20:38:52+00:00",
+      "scraped_time": "2026-12-04T23:41:34.162731+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "New Balance"
+      ],
+      "keywords_matched": [
+        "tannery"
+      ],
+      "relevance_score": 3,
+      "summary": "Aimé Leon Dore just teamed up with an American heritage leather tannery for the very first all-leather New Balance 993. And the shoe is, like, really good.",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "7cee157e386a",
       "title": "At 65, Cindy Gelber Launched a Luxury Shoe Brand With Her Family, Betting Big on the Wedge Sneaker",
@@ -792,6 +895,26 @@
       ],
       "relevance_score": 3,
       "summary": "Brand Management Firms Keep Scooping Up Shoe Brands — Here’s Why WWD",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "bfe31d6f4431",
+      "title": "IShowSpeed is Launching His Own Shoe Brand, Balun, With the Speedy 01 Slip-On - Sole Retriever",
+      "source_name": "Google News - Sneaker Brand",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdGhJZlVrNFZyMDFXbUtvcFplLXVzSWZiM2pJR203V3g5Y0hWR1lnakJKejN1WU42SEl1Z1FzS0NVd3R5a1QyUC1weW9ZSXRIcFJVMnFzeERnLXkzNTBGWVRTMDlSTTF3aDVjT3NjY1VjZ1ltcGFjMFFOTk9RalBTblVkdTI1QVFDWU9WbklrUmVuZk1kOXlFVU5LRUM?oc=5",
+      "original_publish_time": "2026-12-02T17:20:34+00:00",
+      "scraped_time": "2026-12-04T23:38:20.160543+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "shoe brand",
+        "sole"
+      ],
+      "relevance_score": 6,
+      "summary": "IShowSpeed is Launching His Own Shoe Brand, Balun, With the Speedy 01 Slip-On Sole Retriever",
       "ren_take": "",
       "image_url": ""
     },
@@ -2354,48 +2477,6 @@
       ],
       "relevance_score": 3,
       "summary": "With Marvel’s Avengers: Doomsday set to hit theaters this December, Doctor Doom is making his presence felt in the world of basketball footwear. Devin Booker... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Devin Booker Reveals A Nike Book 2 \"Doomsday\" PE appeared first on Sneaker News . The post Devin Booker Reveals A Nike Book 2 “Doomsday” PE appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "24396e551f08",
-      "title": "The Jordan Spiz’ike Low Fires Off “Gunsmoke”",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/11/27/jordan-spizike-low-gunsmoke-light-smoke-grey-fq1759-016/",
-      "original_publish_time": "2026-11-27T23:00:05+00:00",
-      "scraped_time": "2026-11-28T00:20:20.073822+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Jordan"
-      ],
-      "keywords_matched": [
-        "shoes"
-      ],
-      "relevance_score": 3,
-      "summary": "The hot retro drops and Travis Scott shoes are cool and all, but as far as day to day operations go, it’s often the unglamorous... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post The Jordan Spiz'ike Low Fires Off \"Gunsmoke\" appeared first on Sneaker News . The post The Jordan Spiz’ike Low Fires Off “Gunsmoke” appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "7d12673e4b7d",
-      "title": "Nike Adds An Inflation Valve To This Basketball-Inspired Air Force 1",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/11/27/nike-air-force-1-low-basketball-ir3534-600/",
-      "original_publish_time": "2026-11-27T20:00:57+00:00",
-      "scraped_time": "2026-11-28T00:20:20.080728+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "shoes"
-      ],
-      "relevance_score": 3,
-      "summary": "We’ve seen Nike drop lifestyle shoes inspired by literal basketballs before, but none that have dove this far into the theme. Unveiled via official Nike... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Nike Adds An Inflation Valve To This Basketball-Inspired Air Force 1 appeared first on Sneaker News . The post Nike Adds An Inflation Valve To This Basketball-Inspired Air Force 1 appeared first on Sneaker News .",
       "ren_take": "",
       "image_url": ""
     }
