@@ -1,8 +1,51 @@
 {
-  "last_updated": "2026-12-05T19:17:45.427951+00:00",
+  "last_updated": "2026-12-05T23:05:25.110006+00:00",
   "total_articles": 115,
   "sources_checked": 60,
   "articles": [
+    {
+      "id": "ed295042aa46",
+      "title": "adidas’ Leading Loafer Means \"Big\" Business Now",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/adidas-handball-spezial-loafer-bold/",
+      "original_publish_time": "2026-12-05T21:43:38+00:00",
+      "scraped_time": "2026-12-05T22:58:15.942529+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Adidas"
+      ],
+      "keywords_matched": [
+        "sole"
+      ],
+      "relevance_score": 3,
+      "summary": "adidas releases the Handball Spezial Loafer Bold, which sees the slick leather dress shoe reimagined with chunky platform soles.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "fbe35c5a00cb",
+      "title": "Nike’s Chanel-Coded Air Jordans Are Absurdly Chic",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/jordan-1-mid-quilted-red/",
+      "original_publish_time": "2026-12-05T20:14:08+00:00",
+      "scraped_time": "2026-12-05T22:58:15.943279+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Nike",
+        "Jordan"
+      ],
+      "keywords_matched": [
+        "upper"
+      ],
+      "relevance_score": 5,
+      "summary": "The Air Jordan 1 Mid gets a Chanel-ish makeover with red quilted leather uppers. It's like the iconic Flap Bag in Jumpman shoe form.",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "e44332339401",
       "title": "The Air Jordan 1 Element Low Goes Low-Key In “Dark Obsidian”",
@@ -2342,49 +2385,6 @@
       ],
       "relevance_score": 7,
       "summary": "Name: Nike Mind 001 \"Electric Green\"Colorway: Lemon Twist/Electric Green-Metallic PlatinumSKU: HQ4307-702MSRP: $90 USDRelease Date: Holiday 2026Nike is gearing up to release the Nike Mind 001 in a new \"Electric Green\" colorway, according to official images that recently surfaced. The pair works in Lemon Twist, Electric Green and Metallic Platinum, and the brightest of the three shades sits where most people will only spot it in motion.From the outside, the Mind 001 keeps things fairly calm with a soft Lemon Twist base across the exterior. The real punch comes from Electric Green, which lines the interior and runs through the outsole. The same green picks out each of the cushioning nodes on the underside, so the most vivid part of the shoe shows up mostly in a flash of sole. Metallic Platin",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "0ec8dbc0c713",
-      "title": "Paisaboys' Mega-Textural Nike Skate Shoes Are Wildly Good",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/paisaboys-nike-sb-paul-rodriguez-zoom-air-low/",
-      "original_publish_time": "2026-11-28T21:23:38+00:00",
-      "scraped_time": "2026-11-28T22:43:39.762798+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "shoes"
-      ],
-      "relevance_score": 5,
-      "summary": "Paisaboys redesigns the Nike SB Paul Rodriguez Zoom Air Low into a ultra-textural, western-inspired masterpiece. Here's everything on the wildly good release.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "ac19c2e94f50",
-      "title": "Nike Weaves Together Pretty Pink “Bottega” Jordans",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/jordan-1-low-mm-neo-pink/",
-      "original_publish_time": "2026-11-28T21:20:19+00:00",
-      "scraped_time": "2026-11-28T22:43:39.763429+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "Nike",
-        "Jordan"
-      ],
-      "keywords_matched": [
-        "upper"
-      ],
-      "relevance_score": 5,
-      "summary": "The Air Jordan 1 Low \"Neo Pink\" is a new Method of Make sneaker with woven leather uppers. It's basically a \"Bottega\" purse for your feet.",
       "ren_take": "",
       "image_url": ""
     }
