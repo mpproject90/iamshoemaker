@@ -1,8 +1,75 @@
 {
-  "last_updated": "2026-12-08T08:23:45.877746+00:00",
-  "total_articles": 113,
-  "sources_checked": 76,
+  "last_updated": "2026-12-08T16:13:21.525591+00:00",
+  "total_articles": 108,
+  "sources_checked": 61,
   "articles": [
+    {
+      "id": "f0264a93ce69",
+      "title": "Wolverine and Filson’s New Collab Takes Inspiration From Logging Boots",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/wolverine-filson-2256-collection-boots-release-date-1239484579/",
+      "original_publish_time": "2026-12-08T14:30:00+00:00",
+      "scraped_time": "2026-12-08T16:01:36.690025+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Wolverine"
+      ],
+      "keywords_matched": [
+        "boot"
+      ],
+      "relevance_score": 5,
+      "summary": "The line is named for the 2,256 miles of land between Wolverine’s headquarters in Rockford, Mich., and Filson’s in Seattle.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "86e24a57e17c",
+      "title": "This Air Force 1 Has a... Hairy Midsole",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/nike-air-force-1-pitch-blue-hairy-suede/",
+      "original_publish_time": "2026-12-08T11:33:00+00:00",
+      "scraped_time": "2026-12-08T16:06:00.109948+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "midsole",
+        "sole"
+      ],
+      "relevance_score": 7,
+      "summary": "The latest Air Force 1 is an ultra-tactile material overhaul. Following up on its lighter Cream II counterpart, the Nike Air Force 1 Low Pitch Blue Hairy Suede.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "a0c239c29f5f",
+      "title": "adidas and Rick Owens Celebrate 10 Years of the Mastodon With Limited-Edition Reissue",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/adidas-by-rick-owens-mstdn-pro-10y-lm9662-release-info",
+      "original_publish_time": "2026-12-08T10:07:43+00:00",
+      "scraped_time": "2026-12-08T16:01:46.975846+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Adidas"
+      ],
+      "keywords_matched": [
+        "boot",
+        "footwear",
+        "midsole",
+        "sole"
+      ],
+      "relevance_score": 6,
+      "summary": "Name: adidas by Rick Owens MSTDN PRO 10YColorway: Core Black/Cream White/Orbit GreySKU: LM9662MSRP: TBCRelease Date: December 10Where to Buy: adidas CONFIRMED, rickowens.euHaving officially restarted their creative partnership earlier this autumn with the introduction of the Springblade Runner and Boot, adidas and Rick Owens are once again revisiting their celebrated archive. This time, the duo is commemorating a full decade of the Mastodon, an avant-garde staple that first reshaped footwear proportions when it debuted in 2016.Originally conceived by taking the Three Stripes' iconic Pro Model and amplifying it with a thicker midsole and luxury leather, the silhouette quickly became a defining piece of the collaboration. Ten years later, the newly minted adidas by Rick Owens MSTDN PRO 10Y s",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "4254914581cf",
       "title": "Cactus Plant Flea Market and Nike Officially Launch the Air Flea 1 in Three Colorways",
@@ -2147,171 +2214,6 @@
       ],
       "relevance_score": 4,
       "summary": "Holiday gift shopping is an annual dilemma for many, especially when shopping for people of different walks of life, styles, and generations. Under Men's Creative Director Jaden Smith, Christian Louboutin’s recently refreshed collection offers a versatile range of shoes, leather goods, and accessories for everyone on your list — from the creative types to those committed to classics.Since joining the brand in 2025, Smith’s collections have taken a multi-generational approach, developing a versatile visual language, ranging from modern minimalist staples like the Jaden One Sunglasses to standout statements like the Patent Dégradé Corteo shoe. Whether you’re gift shopping for family or friends, what this curation offers is universal: trusted craftsmanship and timeless style.Knock out your Ho",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "fe482caa411a",
-      "title": "From ASICS to Nike, the Seven Best Sneakers to Cop This Week",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/sneaker-releases-2026-december-week-1/",
-      "original_publish_time": "2026-12-01T16:04:21+00:00",
-      "scraped_time": "2026-12-02T08:35:07.797674+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Nike",
-        "ASICS",
-        "Salomon"
-      ],
-      "keywords_matched": [
-        "sneakers"
-      ],
-      "relevance_score": 8,
-      "summary": "From an archival all-terrain Salomon collab, to On and Sky High Farm's technical gardening clog — the cream of the sneaker crop awaits.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "31256ecc328d",
-      "title": "The Top Sneaker Boots That Will Get You Through Winter",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/sneaker-news/best-sneaker-boots-winter-2026-1239470406/",
-      "original_publish_time": "2026-12-01T15:49:59+00:00",
-      "scraped_time": "2026-12-01T23:16:21.299344+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "boot"
-      ],
-      "relevance_score": 3,
-      "summary": "Why settle for just one when you can get a shoe that will do both?",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "c2c8ac3229ee",
-      "title": "Hed Mayner’s Deconstructed Reebok NPC Boot and Insignia Sneaker Are Finally Here",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/sneaker-news/hed-mayner-reebok-npc-boot-insignia-sneaker-release-date-1239472128/",
-      "original_publish_time": "2026-12-01T15:00:00+00:00",
-      "scraped_time": "2026-12-01T23:16:21.299782+00:00",
-      "time_delta_mins": 0,
-      "category": "Sustainability",
-      "brands_mentioned": [
-        "Reebok"
-      ],
-      "keywords_matched": [
-        "boot",
-        "shoes"
-      ],
-      "relevance_score": 6,
-      "summary": "The shoes were first revealed at the designer's fall/winter 2026 runway show at Pitti Uomo in June.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "b4fa665bc008",
-      "title": "Dr. Doom Is Getting Yet Another Adidas Shoe — Here's an Exclusive First Look at the Upcoming Sole Play Drop - IGN",
-      "source_name": "Google News - Sneaker Brand",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZmNzV2NEMENNSzFob1Q3S3QwNHBEVWJJaHFTLWVUT1dOZEpUSW5rV0hvaW1YZ2NYcEVPM0JpY290eGdsQnh2LW1LdkZSYWJyZDVXeXU3Z1JMZkxZXzRlOVZ5NDI5V1ZYaHI2T3FZbVVvRU5HVUw1ajlmTmpTaGFETDAxVkdjWWlYc0VDV1lFYUczMnRWZXhfSFZ4MmRoSUF0QmJZcEtfYjhoVU5xb1E?oc=5",
-      "original_publish_time": "2026-12-01T13:00:00+00:00",
-      "scraped_time": "2026-12-02T18:02:22.844276+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Adidas"
-      ],
-      "keywords_matched": [
-        "sole"
-      ],
-      "relevance_score": 5,
-      "summary": "Dr. Doom Is Getting Yet Another Adidas Shoe — Here's an Exclusive First Look at the Upcoming Sole Play Drop IGN",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "8c12a9048eba",
-      "title": "I Saw These Stylish Hoka Walking Shoes Everywhere in Italy—They’re Comfy Enough for Long Days of Exploring - EatingWell",
-      "source_name": "Google News - Sneaker Brand",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10VWRaaGpQYTBZcElsd1dWRHRnVi1Ka0ZFc1dvWGtYOWNwRkpLaGNKZjdrSXF0bmw2cDVqc1ZyaTlKbnVYRkktY2ZwajRIUHFaRk9BRlg3eEpLSmVwenNzcjFxenM3dGdUcDJNY0t1cS12WlU?oc=5",
-      "original_publish_time": "2026-12-01T09:00:00+00:00",
-      "scraped_time": "2026-12-03T13:07:43.593907+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Hoka"
-      ],
-      "keywords_matched": [
-        "shoes"
-      ],
-      "relevance_score": 5,
-      "summary": "I Saw These Stylish Hoka Walking Shoes Everywhere in Italy—They’re Comfy Enough for Long Days of Exploring EatingWell",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "23928bef3fd4",
-      "title": "Schott and NANGA Fuse Cowhide Leather With Technical Down for FW26",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/12/schott-nanga-2026-fw-leather-comb-hooded-down-jacket-collab-release-info",
-      "original_publish_time": "2026-12-01T08:50:32+00:00",
-      "scraped_time": "2026-12-01T11:35:33.309128+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "hide"
-      ],
-      "relevance_score": 4,
-      "summary": "Summary NANGA’s waterproof AURORA-TEX® shell pairs with Schott’s durable cowhide leather panels.Recycled 650-fill down delivers dependable warmth for everyday or active wear.The jacket is available now on mix.tokyo for approx. $688 USD. Schott and NANGA have teamed up for a Fall/Winter 2026 outerwear collaboration. Bringing together Schott’s legacy of American-made leather craftsmanship and NANGA’s technical cold-weather expertise, the “Leather Comb. Hooded Down Jacket” infuses rugged Americana with Japanese flair.Anchoring the jacket’s construction is a material pairing that spotlights each brand’s signature DNA. The outer shell uses NANGA’s iconic AURORA-TEX®, a breathable, waterproof fabric built to shield against harsh winter conditions, while cowhide leather paneling channels Schott’s",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "6f725cdbd390",
-      "title": "Barratts Shoes makes high street return with shop-in-shop strategy",
-      "source_name": "Retail Gazette",
-      "source_domain": "retailgazette.co.uk",
-      "source_url": "https://www.retailgazette.co.uk/blog/2026/12/barratts-shoes-high-street-return/",
-      "original_publish_time": "2026-12-01T08:50:26+00:00",
-      "scraped_time": "2026-12-01T23:19:28.193371+00:00",
-      "time_delta_mins": 0,
-      "category": "Sustainability",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear",
-        "shoes"
-      ],
-      "relevance_score": 4,
-      "summary": "Barratts Shoes is returning to the UK high street more than a decade after its collapse, through a shop-in-shop concept designed to re-establish its physical retail presence. The move marks the next stage in the revival of the heritage footwear brand, which returned in June 2025 under new ownership with an ecommerce offering. Barratts disappeared...",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "87e70952d0b0",
-      "title": "ReBound, Soles4Souls to give unsellable returns second life",
-      "source_name": "Just Style",
-      "source_domain": "just-style.com",
-      "source_url": "https://www.just-style.com/news/rebound-returns-soles4souls-partner/",
-      "original_publish_time": "2026-12-01T08:46:02+00:00",
-      "scraped_time": "2026-12-01T11:35:16.279085+00:00",
-      "time_delta_mins": 0,
-      "category": "Sustainability",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear",
-        "sole"
-      ],
-      "relevance_score": 4,
-      "summary": "ReBound Returns has joined forces with Soles4Souls to offer retailers an alternative route for footwear and clothing that cannot be resold.",
       "ren_take": "",
       "image_url": ""
     }
