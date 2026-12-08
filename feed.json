@@ -1,8 +1,250 @@
 {
-  "last_updated": "2026-12-08T16:13:21.525591+00:00",
-  "total_articles": 108,
-  "sources_checked": 61,
+  "last_updated": "2026-12-08T22:24:27.616391+00:00",
+  "total_articles": 116,
+  "sources_checked": 60,
   "articles": [
+    {
+      "id": "d0dc7b79993e",
+      "title": "Lululemon plots footwear exit as revenue plummets 9%",
+      "source_name": "Retail Dive",
+      "source_domain": "retaildive.com",
+      "source_url": "https://www.retaildive.com/news/lululemon-exits-footwear-q3-sales-plummet/876752/",
+      "original_publish_time": "2026-12-08T21:38:00+00:00",
+      "scraped_time": "2026-12-08T22:16:23.255939+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "The activewear retailer slashed its outlook for the year and now expects revenue to fall as much 17% in the critical holiday quarter.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "e6f9931e0095",
+      "title": "Timberland’s Most Iconic Boots Are Getting New Limited-Edition Collaborations Featuring Denim and Wreaths",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/sneaker-news/denim-tears-timberland-6-inch-boot-field-boot-release-date-1239486155/",
+      "original_publish_time": "2026-12-08T21:24:06+00:00",
+      "scraped_time": "2026-12-08T22:13:21.529990+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [
+        "Timberland"
+      ],
+      "keywords_matched": [
+        "boot"
+      ],
+      "relevance_score": 5,
+      "summary": "The brand's first collaboration with Denim Tears arrives this week.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "62b84c0162dc",
+      "title": "Nike’s Beautifully Rugged Air Force 1 Thinks It's a Winter Boot",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/nike-air-force-1-olive-flak/",
+      "original_publish_time": "2026-12-08T21:18:08+00:00",
+      "scraped_time": "2026-12-08T22:17:16.547605+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "boot",
+        "upper"
+      ],
+      "relevance_score": 8,
+      "summary": "Nike's Air Force 1 Low \"Olive Flak\" sneaker does its best winter boot impression with metal eyelets & shaggy uppers.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "4883a238e3d7",
+      "title": "All the Coolest Shoes Are Split Down the Middle",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/split-seam-shoe-new/",
+      "original_publish_time": "2026-12-08T21:04:01+00:00",
+      "scraped_time": "2026-12-08T22:17:16.548427+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "shoes"
+      ],
+      "relevance_score": 3,
+      "summary": "The centerseam loafer just might be the new penny loafer. Who knew an exposed seam was going to be such a prominent style element for this season’s shoes?",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "0736575e488a",
+      "title": "Nike’s Earthy Trail Sneaker-Boot Ain’t Afraid to Get Dirty",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/nike-acg-zegama-hike-college-grey/",
+      "original_publish_time": "2026-12-08T20:40:52+00:00",
+      "scraped_time": "2026-12-08T22:17:16.549063+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "boot"
+      ],
+      "relevance_score": 5,
+      "summary": "Nike's ACG Zegama Hike \"College Grey\" sneaker isn't what you'd expect out of a grey shoe. That's what makes it great.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "76d831978f19",
+      "title": "Luxury Shoes Are Back in the Spotlight for 2027, But Bain Warns That High Prices and Other Obstacles Could Impact Growth",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/bain-luxury-footwear-pressured-price-innovation-engagement-1239485412/",
+      "original_publish_time": "2026-12-08T20:28:26+00:00",
+      "scraped_time": "2026-12-08T22:13:21.532979+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear",
+        "shoes"
+      ],
+      "relevance_score": 4,
+      "summary": "Bain said luxury footwear is partly pressured by price elevation, but creative-led innovation through bolder shapes is one way to drive positive engagement.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "be30d68d9d2d",
+      "title": "Lululemon’s New CEO, A Nike Veteran, Is Scrapping Footwear",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/lululemon-shoes-exit-details-ceo-heidi-oneill-1239486022/",
+      "original_publish_time": "2026-12-08T20:24:08+00:00",
+      "scraped_time": "2026-12-08T22:13:21.533635+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 5,
+      "summary": "Lululemon first debuted footwear in March 2022.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "4eb8ba302694",
+      "title": "Non-Runners Are Buying the Majority of Running Shoes — So How Can Specialty Run Stores Court Them?",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/sneaker-news/specialty-run-stores-non-running-store-consumer-tre-panel-1239485255/",
+      "original_publish_time": "2026-12-08T18:52:27+00:00",
+      "scraped_time": "2026-12-08T22:13:21.534352+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Adidas",
+        "New Balance"
+      ],
+      "keywords_matched": [
+        "shoes"
+      ],
+      "relevance_score": 5,
+      "summary": "FN hosted a TRE panel discussing the topic with reps from Adidas, New Balance and Philadelphia Runner.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "4541e20d5bed",
+      "title": "This San Diego Shoe Cobbler Lives the “American Dream” From an Enduring Trade - The San Diego Voice & Viewpoint",
+      "source_name": "Google News - Footwear Industry",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ1haZzM2S084Z25wdUFBeUJBVDROZFJ6aGRjamFCa242ME9CdUJLSEVqdzJJbzcyWlpvX2FmaWh2SXV4UUlkX2VXRTJsSXdNU3E3OThla2dvTE94TzhsNE9vb2k5MDEtR2hsZUJRZV8tX3kxUlBCS29jVHBtb2FBdTFUem9BUTVwQnpBVzFtWUR5TE1XQ2Rmc0tQTl95Zw?oc=5",
+      "original_publish_time": "2026-12-08T18:43:18+00:00",
+      "scraped_time": "2026-12-08T22:13:43.283684+00:00",
+      "time_delta_mins": 0,
+      "category": "Trade Data",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "cobbler"
+      ],
+      "relevance_score": 3,
+      "summary": "This San Diego Shoe Cobbler Lives the “American Dream” From an Enduring Trade The San Diego Voice & Viewpoint",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "420cb8d2ce2d",
+      "title": "Nike Transforms The Air Max 90 Into Golf Wingtips",
+      "source_name": "Sneaker News",
+      "source_domain": "sneakernews.com",
+      "source_url": "https://sneakernews.com/2026/12/08/nike-transforms-the-air-max-90-into-golf-wingtips/",
+      "original_publish_time": "2026-12-08T18:00:42+00:00",
+      "scraped_time": "2026-12-08T22:13:32.390807+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike",
+        "Jordan"
+      ],
+      "keywords_matched": [],
+      "relevance_score": 3,
+      "summary": "We’ve seen transformations of Nike’s lifestyle icons throughout modern sneaker history; the Air Force 1 “Dress,” the Jordan 1 “Method of Make” series, countless iterations... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Nike Transforms The Air Max 90 Into Golf Wingtips appeared first on Sneaker News . The post Nike Transforms The Air Max 90 Into Golf Wingtips appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "62ff5e75d891",
+      "title": "Famous Footwear to close 50 stores by the end of the year",
+      "source_name": "Retail Dive",
+      "source_domain": "retaildive.com",
+      "source_url": "https://www.retaildive.com/news/famous-footwear-to-close-50-stores-caleres-q3/876680/",
+      "original_publish_time": "2026-12-08T17:11:00+00:00",
+      "scraped_time": "2026-12-08T22:16:23.257171+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "Parent company Caleres has been working with an external partner to improve the brand’s financial performance, executives said on an earnings call.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "869f875e6da2",
+      "title": "BFA champions key industry figures at Footwear50 ceremony - Drapers",
+      "source_name": "Google News - Footwear Industry",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLWVpRk81UEQzUVA3a3pKVjVINnBKT2JsbkFUbnBXYnl2VTdoZUc0WWFoOGRuYzRuMER0blBaZTFJUDZMTGdUQXJ1cGpKRHE5SUdRY2pYZGVXUk1xSGVJekpWNXhrRUdFY2pjbVk4S1hIeDRTNHZlalBQd1l2ckJuSUoyV2VPSEVjTHR4N3pGdnhMSkpHY3VV?oc=5",
+      "original_publish_time": "2026-12-08T15:54:46+00:00",
+      "scraped_time": "2026-12-08T22:13:43.285602+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "BFA champions key industry figures at Footwear50 ceremony Drapers",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "f0264a93ce69",
       "title": "Wolverine and Filson’s New Collab Takes Inspiration From Logging Boots",
@@ -2132,88 +2374,6 @@
       "keywords_matched": [],
       "relevance_score": 3,
       "summary": "Summary Alexander McQueen and parent company Kering have appointed Virginia Burlina as the London-based fashion house's new creative directorMost recently head of design at Maison Margiela, Burlina succeeds Seán McGirr and becomes the second female designer to lead the brandHer arrival marks Kering's latest major creative shakeup following Martine Rose's appointment at Balenciaga and Anthony Vaccarello's exit from Saint Laurent Alexander McQueen has officially appointed Virginia Burlina as its new creative director, succeeding Seán McGirr less than two months after his departure. Announced Tuesday by the London-based fashion house and parent company Kering, Burlina joins the company on Wednesday as part of a broader brand reset.An Italian graduate of the Royal Academy of Fine Arts in Antwe",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "842215350af6",
-      "title": "adidas Is Keeping the Cyber Week Party Going",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/adidas-cyber-monday-tk/",
-      "original_publish_time": "2026-12-01T19:45:01+00:00",
-      "scraped_time": "2026-12-01T23:19:59.695896+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Adidas"
-      ],
-      "keywords_matched": [
-        "sneakers"
-      ],
-      "relevance_score": 3,
-      "summary": "Shop the adidas Cyber Week sale, featuring sneakers, clothing, and everyday essentials with an extra 40% off selected styles.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "7976885b8edf",
-      "title": "Shoe Brand Leaders on Their Winning Relationships With Bloomingdale’s",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-features/bloomingdales-shoe-brand-executive-remarks-fnaas-2026-1239473922/",
-      "original_publish_time": "2026-12-01T19:15:00+00:00",
-      "scraped_time": "2026-12-01T23:16:21.296706+00:00",
-      "time_delta_mins": 0,
-      "category": "Supply Chain",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear",
-        "shoe brand"
-      ],
-      "relevance_score": 4,
-      "summary": "Six footwear executives show support to the company ahead of its Retailer of the Year honor at the 2026 FNAAs.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "5390036808e5",
-      "title": "Kith Gets Its Own Moon Boot Collab for Annual ‘Kithmas’ Launch",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/kith-moon-boot-icon-low-release-date-kithmas-1239474040/",
-      "original_publish_time": "2026-12-01T18:59:22+00:00",
-      "scraped_time": "2026-12-01T23:16:21.298554+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "boot"
-      ],
-      "relevance_score": 3,
-      "summary": "The limited-edition shoe is an update to Moon Boot’s signature Icon Low silhouette.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "4dbbd87f5576",
-      "title": "Christian Louboutin’s Holiday Gift Guide: Luxury Essentials & Standout Statements",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/12/christian-louboutins-holiday-gift-guide-2026-luxury-essentials",
-      "original_publish_time": "2026-12-01T18:00:35+00:00",
-      "scraped_time": "2026-12-01T23:16:31.927083+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "Louboutin"
-      ],
-      "keywords_matched": [
-        "leather goods",
-        "shoes"
-      ],
-      "relevance_score": 4,
-      "summary": "Holiday gift shopping is an annual dilemma for many, especially when shopping for people of different walks of life, styles, and generations. Under Men's Creative Director Jaden Smith, Christian Louboutin’s recently refreshed collection offers a versatile range of shoes, leather goods, and accessories for everyone on your list — from the creative types to those committed to classics.Since joining the brand in 2025, Smith’s collections have taken a multi-generational approach, developing a versatile visual language, ranging from modern minimalist staples like the Jaden One Sunglasses to standout statements like the Patent Dégradé Corteo shoe. Whether you’re gift shopping for family or friends, what this curation offers is universal: trusted craftsmanship and timeless style.Knock out your Ho",
       "ren_take": "",
       "image_url": ""
     }
