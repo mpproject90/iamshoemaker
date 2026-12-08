@@ -1,8 +1,232 @@
 {
-  "last_updated": "2026-12-07T16:38:35.687688+00:00",
-  "total_articles": 105,
+  "last_updated": "2026-12-08T00:31:50.538812+00:00",
+  "total_articles": 111,
   "sources_checked": 60,
   "articles": [
+    {
+      "id": "21782170f1e2",
+      "title": "Portuguese footwear industry advances decarbonisation efforts - World Footwear",
+      "source_name": "Google News - Footwear Industry",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONXkyWDdHV0JKVGlZYmhsNUM4VnRxMlJxMktPY2xKc0xCbVVhNVp1dzZPMVhvb28wdHBkQzAyLVBCZS01a0lQNUxhZ1h6Z1hxQkRiMjM3ZWpSLUpOa1ZTVzFadDBVSTlDRWhNYk80OHBBWjNpcWx6dEdMUnBFYzZwWWpCcnA5R3hmcmV5aGFtNHJUdTVVT0tQYjVzSGgtR3JWeEVEbllhcDlTVzA?oc=5",
+      "original_publish_time": "2026-12-08T00:01:33+00:00",
+      "scraped_time": "2026-12-08T00:21:05.964697+00:00",
+      "time_delta_mins": 0,
+      "category": "Supply Chain",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear",
+        "footwear industry"
+      ],
+      "relevance_score": 6,
+      "summary": "Portuguese footwear industry advances decarbonisation efforts World Footwear",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "11acaf15705c",
+      "title": "adidas’ All-Black Dadcore Loafer Passes the Office Vibe Check",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/adidas-formotion-f50-loafer-black/",
+      "original_publish_time": "2026-12-07T23:01:17+00:00",
+      "scraped_time": "2026-12-08T00:24:39.118389+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Adidas",
+        "New Balance"
+      ],
+      "keywords_matched": [],
+      "relevance_score": 3,
+      "summary": "adidas' Formotion F50 Loafer era continues with a clean all-black release. Here's everything on the Three Stripes' New Balance-y sneaker-loafer.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "d0a16b070e61",
+      "title": "Fragment Design Brings Subtle Branding To Two Timberland Silhouettes",
+      "source_name": "Sneaker News",
+      "source_domain": "sneakernews.com",
+      "source_url": "https://sneakernews.com/2026/12/07/fragment-design-timberland-release-date/",
+      "original_publish_time": "2026-12-07T22:00:11+00:00",
+      "scraped_time": "2026-12-08T00:20:55.430751+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [
+        "Nike",
+        "Timberland"
+      ],
+      "keywords_matched": [],
+      "relevance_score": 3,
+      "summary": "It has been an extremely busy year for Hiroshi Fujiwara and Fragment Design. Beyond their always-sturdy relationship with Nike, Inc., fleshed out via the Liquid... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Fragment Design Brings Subtle Branding To Two Timberland Silhouettes appeared first on Sneaker News . The post Fragment Design Brings Subtle Branding To Two Timberland Silhouettes appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "2613ec7305a6",
+      "title": "Avirex Brings Graphic Uppers To The adidas BW Army",
+      "source_name": "Sneaker News",
+      "source_domain": "sneakernews.com",
+      "source_url": "https://sneakernews.com/2026/12/07/avirex-adidas-bw-army-lb0874/",
+      "original_publish_time": "2026-12-07T21:00:08+00:00",
+      "scraped_time": "2026-12-08T00:20:55.432436+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Adidas"
+      ],
+      "keywords_matched": [
+        "upper"
+      ],
+      "relevance_score": 5,
+      "summary": "The adidas BW Army aka “German Army Trainer” has routinely found itself in the world of luxury, due in no small part to names like... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Avirex Brings Graphic Uppers To The adidas BW Army appeared first on Sneaker News . The post Avirex Brings Graphic Uppers To The adidas BW Army appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "02522e3816c0",
+      "title": "The adidas Harden Vol. 11 “Triple Black” Is Hiding Reflective Siding",
+      "source_name": "Sneaker News",
+      "source_domain": "sneakernews.com",
+      "source_url": "https://sneakernews.com/2026/12/07/adidas-harden-vol-11-triple-black-hq3095/",
+      "original_publish_time": "2026-12-07T19:30:05+00:00",
+      "scraped_time": "2026-12-08T00:20:55.434600+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Adidas"
+      ],
+      "keywords_matched": [
+        "shoes"
+      ],
+      "relevance_score": 3,
+      "summary": "James Harden has officially crossed the double-digit threshold, just one of a select few adidas Basketball athletes to drop ten or more signature shoes with... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post The adidas Harden Vol. 11 \"Triple Black\" Is Hiding Reflective Siding appeared first on Sneaker News . The post The adidas Harden Vol. 11 “Triple Black” Is Hiding Reflective Siding appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "4682dd0e23b7",
+      "title": "Zendaya Gets Edgy in Berlin With Custom Christian Louboutin Thigh-high Boots",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-trends/zendaya-christian-louboutin-custom-boots-givenchy-dune-1239483892/",
+      "original_publish_time": "2026-12-07T18:39:55+00:00",
+      "scraped_time": "2026-12-08T00:20:44.946028+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Louboutin"
+      ],
+      "keywords_matched": [
+        "boot"
+      ],
+      "relevance_score": 5,
+      "summary": "The Louboutin boots matched a custom Givenchy biker look worn during \"Dune: Part Three\" press.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "f82bebbf7b7d",
+      "title": "Analysts on Academy’s Q3 Earnings: Gun Sales Poised to Overshadow Footwear and Apparel",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/assortment-mix-academy-sports-outdoors-growth-2027-q3-1239483336/",
+      "original_publish_time": "2026-12-07T18:24:48+00:00",
+      "scraped_time": "2026-12-08T00:20:44.947741+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "Can the assortment mix at the retailer continue to generate sustained growth into 2027.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "e493653205dc",
+      "title": "Toes Are Fashion’s ‘Body Part of the Year’ as Demand for Barely-There Shoes Surges",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-trends/lyst-year-in-fashion-2026-footwear-trend-toes-1239483517/",
+      "original_publish_time": "2026-12-07T18:16:06+00:00",
+      "scraped_time": "2026-12-08T00:20:44.948148+00:00",
+      "time_delta_mins": 0,
+      "category": "Supply Chain",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear",
+        "shoes"
+      ],
+      "relevance_score": 4,
+      "summary": "Lyst's 2026 Year in Fashion report quantifies fashion's growing fixation on feet, a trend fueled by Chanel's divisive cruise heels, jelly shoes and transparent footwear.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "8e52ef2fd655",
+      "title": "Give Your Footwear Game the Dr. Martens Treatment This Holiday Season",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/dr-martens-hypebeast-gift-guide-2026",
+      "original_publish_time": "2026-12-07T17:35:08+00:00",
+      "scraped_time": "2026-12-08T00:20:55.335204+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Dr. Martens"
+      ],
+      "keywords_matched": [
+        "boot",
+        "footwear",
+        "sneakers",
+        "sole"
+      ],
+      "relevance_score": 8,
+      "summary": "It goes without saying that dressing up during the holiday season requires an elevated approach. Whether you’re swapping sneakers for tassel loafers or furry boots for leather lace-ups, your footwear choice plays an important role as everyday kicks give way to something more put-together. To make the process easier, Dr. Martens presents a selection of essential silhouettes in the latest installment of Hypebeast’s 2026 Gift Guide. Drawn from its current collections, featured models span iconic heritage designs to durable, winter-ready builds, each perfectly adaptable for day-to-night wear. Empowering wearers to champion creativity, individuality, and self-expression this holiday season, the edit comes together to capture the brand’s tagline for 2026: With Bouncing Soles.Explore the full rou",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "5a333403559c",
+      "title": "The proper Northern footwear brand operating from the only shoe-making factory left in Lancashire - The Manc",
+      "source_name": "Google News - Shoe Manufacturing",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1CajJsbjJib1hCbTFhZEQ4cGg1Y1JxYUVodm9QMl9uTTE3TjBsQk1vdmZuTEVUcEhCYkNLSjl4RHZXcllCUkwxSXVvVDNCOVlmLV9FTWliY0J0RmQ5LTNvOVZlS2JVb1Vyc1NOdEw4anJzTUVfTEoweTVQajfSAYIBQVVfeXFMUHZSOHhUazlBamltS2tYbFBjSUltWkZ3YldZV1lBUG1YeFBVUlF6VWVEdy1aMHlpXy1VcGZjRHgtUE15T0JkQzVyUlhIeUhQeTBIUFk2SHJvWmpRdER4dnYwRWR1bktFeUpoVTRJR0tSbjNERnhsY0ljTElhZ2xuTHRYZw?oc=5",
+      "original_publish_time": "2026-12-07T17:19:59+00:00",
+      "scraped_time": "2026-12-08T00:21:17.629661+00:00",
+      "time_delta_mins": 0,
+      "category": "Manufacturing",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "The proper Northern footwear brand operating from the only shoe-making factory left in Lancashire The Manc",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "dd4ba64c7bc4",
+      "title": "Dragon Diffusion opens first global store ahead of footwear launch",
+      "source_name": "Drapers",
+      "source_domain": "drapersonline.com",
+      "source_url": "https://www.drapersonline.com/news/dragon-diffusion-opens-first-global-store-ahead-of-footwear-launch",
+      "original_publish_time": "2026-12-07T16:30:30+00:00",
+      "scraped_time": "2026-12-08T00:24:00.501352+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "Drapers Dragon Diffusion opens first global store ahead of footwear launch Belgian accessories brand Dragon Diffusion opened its first boutique in Paris on 3 December 2026. The post Dragon Diffusion opens first global store ahead of footwear launch appeared first on Drapers .",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "b40101bc330d",
       "title": "Nettspend Deconstructs a Deconstructed Vans Icon",
@@ -372,6 +596,25 @@
       ],
       "relevance_score": 6,
       "summary": "ReBound Returns has partnered with global footwear and clothing charity Soles4Souls to redirect unsellable returned products toward social programs. The partnership will give brands another option to...",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "f967cc2c434e",
+      "title": "Balkh Shoe Factories Say Afghanistan Self-Sufficient in Footwear Production - TOLOnews",
+      "source_name": "Google News - Shoe Manufacturing",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wU3FINV9HWi1QTXhXVFdsWFlQMWRpRGxnYU5TM1lIX2NoNGdkZGhOWGZ1aENkbnNJLWQ1V1VQUlhhWHZEYUY5Z29IZ3ZJVkd5LTBuMzhCdGJsY0x0aWdv?oc=5",
+      "original_publish_time": "2026-12-05T08:10:48+00:00",
+      "scraped_time": "2026-12-08T00:21:17.636236+00:00",
+      "time_delta_mins": 0,
+      "category": "Manufacturing",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "Balkh Shoe Factories Say Afghanistan Self-Sufficient in Footwear Production TOLOnews",
       "ren_take": "",
       "image_url": ""
     },
@@ -2020,138 +2263,6 @@
       ],
       "relevance_score": 5,
       "summary": "Hoka's Cyber Monday sale has new markdowns on sneakers starting at $99 Business Insider",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "d91466ca802b",
-      "title": "Air Jordan 11 “Space Jam,” SoleFly x Air Jordan 5, And More Releasing December 2026",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/11/30/jordan-release-dates-december-2026/",
-      "original_publish_time": "2026-12-01T00:00:00+00:00",
-      "scraped_time": "2026-12-01T07:29:11.418844+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [
-        "Jordan"
-      ],
-      "keywords_matched": [
-        "sole"
-      ],
-      "relevance_score": 5,
-      "summary": "That’s curtains, folks. Jordan Brand’s 2026 catalog comes to a close with a number of key pairs releasing in December, including some we’ve been counting... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Air Jordan 11 \"Space Jam,\" SoleFly x Air Jordan 5, And More Releasing December 2026 appeared first on Sneaker News . The post Air Jordan 11 “Space Jam,” SoleFly x Air Jordan 5, And More Releasing December 2026 appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "2e5227d3894b",
-      "title": "Fashion for Good Launches Project Footprints Unpacked Platform for the Shoe Sector",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/project-footprints-new-balance-on-shoe-brands-decarbonize-1239470568/",
-      "original_publish_time": "2026-11-30T22:08:42+00:00",
-      "scraped_time": "2026-11-30T23:56:01.012269+00:00",
-      "time_delta_mins": 0,
-      "category": "Sustainability",
-      "brands_mentioned": [
-        "New Balance",
-        "On Running"
-      ],
-      "keywords_matched": [
-        "shoe brand"
-      ],
-      "relevance_score": 3,
-      "summary": "Launched by a consortium that includes New Balance and On Running, its aimed at helping shoe brands scale their decarbonization efforts.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "a7f0e68a7e11",
-      "title": "The Nike LeBron NXXT Gen By JuJu Pours “Mint Foam”",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/11/30/nike-lebron-nxxt-gen-by-juju-mint-foam-light-cream-green-glow-iq8495-301/",
-      "original_publish_time": "2026-11-30T22:00:23+00:00",
-      "scraped_time": "2026-11-30T23:56:11.729492+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "sneakers"
-      ],
-      "relevance_score": 3,
-      "summary": "Due in no small part to the tastes of Jalen Brunson and Sabrina Ionescu, turquoise basketball sneakers have never been cooler. And it’s not just... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post The Nike LeBron NXXT Gen By JuJu Pours \"Mint Foam\" appeared first on Sneaker News . The post The Nike LeBron NXXT Gen By JuJu Pours “Mint Foam” appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "6dca7c8c8c66",
-      "title": "Consumers Hunted for Value: These Shoe Brands Gave Them Ramped Up Black Friday Promos",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/nike-new-balance-adidas-black-friday-promotions-lifestyle-1239469344/",
-      "original_publish_time": "2026-11-30T21:57:48+00:00",
-      "scraped_time": "2026-11-30T23:56:01.014079+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [
-        "Nike",
-        "Adidas",
-        "New Balance",
-        "ASICS"
-      ],
-      "keywords_matched": [
-        "footwear",
-        "shoe brand"
-      ],
-      "relevance_score": 8,
-      "summary": "Nike, New Balance, Asics and Adidas were among the footwear labels increasing their Black Friday promotions this year.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "887f2b703a31",
-      "title": "Caitlin Clark’s Nike Christmas Sneakers Pay Homage to One of Kobe Bryant’s Most Popular Shoes",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/sneaker-news/nike-caitlin-1-christmas-release-date-ja4289-300-1239470157/",
-      "original_publish_time": "2026-11-30T18:40:37+00:00",
-      "scraped_time": "2026-11-30T23:56:01.014746+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "shoes",
-        "sneakers"
-      ],
-      "relevance_score": 8,
-      "summary": "The WNBA star made the \"nice\" list for Nike's upcoming holiday collection.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "ef7adbedcb45",
-      "title": "Timberland’s Waterproof 6-Inch Boot Just Got a New Limited-Edition Embossed Leather Update",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/sneaker-news/aime-leon-dore-timberland-premium-6-inch-waterproof-boot-1239469600/",
-      "original_publish_time": "2026-11-30T16:43:55+00:00",
-      "scraped_time": "2026-11-30T23:56:01.015242+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "Timberland"
-      ],
-      "keywords_matched": [
-        "boot"
-      ],
-      "relevance_score": 5,
-      "summary": "A new collaboration with Aimé Leon Dore texturizes the boot's waterproof leather.",
       "ren_take": "",
       "image_url": ""
     }
