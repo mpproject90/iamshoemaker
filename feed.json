@@ -1,8 +1,29 @@
 {
-  "last_updated": "2026-12-08T00:31:50.538812+00:00",
-  "total_articles": 111,
-  "sources_checked": 60,
+  "last_updated": "2026-12-08T05:42:12.298892+00:00",
+  "total_articles": 110,
+  "sources_checked": 61,
   "articles": [
+    {
+      "id": "3c98b233fce5",
+      "title": "Official Look at the Nike CPFM Air Flea 1 \"Black\"",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/cactus-plant-flea-market-nike-cpfm-flea-1-black-iu5238-001-official-images-release-info",
+      "original_publish_time": "2026-12-08T02:21:03+00:00",
+      "scraped_time": "2026-12-08T05:31:10.316031+00:00",
+      "time_delta_mins": 0,
+      "category": "Manufacturing",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "sole"
+      ],
+      "relevance_score": 3,
+      "summary": "Summary Official images have surfaced for the upcoming CPFM x Nike Air Flea 1 \"Black\" ahead of its Holiday 2026 returnOpting for a monochromatic black finish, the silhouette spotlights its signature oversized, irregularly shaped solePriced at $180 USD, the sneaker is expected to release in December 2026 alongside \"Barley\" and \"Purple\" colorways Name: Cactus Plant Flea Market x Nike Flea 1 “Black”Colorway: Black/SailSKU: IU5238-001MSRP: $180 USDRelease Date: December 2026Where to Buy: NikeNike and Cactus Plant Flea Market have unveiled official imagery of the CPFM x Nike Air Flea 1 \"Black\", signaling the long-awaited return of the experimental silhouette for Holiday 2026. Originally held back from a wider launch four years ago due to sizing and production hurdles, the model is set to arrive",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "21782170f1e2",
       "title": "Portuguese footwear industry advances decarbonisation efforts - World Footwear",
@@ -2223,46 +2244,6 @@
       ],
       "relevance_score": 4,
       "summary": "Jacquemus and heritage footwear brand Moon Boot have launched their third collaboration, introducing two new après-ski boots. This season, the Jacquemus x Moon Boot collection reimagines Moon Boot's signature Icon Low snow boot in a soft felt material. The new release arrives in two winter-ready colorways—\"Cardinal\" red and \"Java\" brown—accented with beige felt laces and gold-tone metal hardware. Alongside the new felt styles, the launch also brings back highly sought-after classics from previous seasons, including the statement-making Icon Yeti and the striped felt Icon Low. These boots perfectly complement the Jacquemus winter capsule collection, effortlessly transitioning from city streets to mountain getaways.The collection is available now, having officially launched on the Jacquemus ",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "4cb8e33fce6c",
-      "title": "From Console to Course: Min Woo Lee and lululemon Bring “Chef Woozy” to Life in a New Gaming-Inspired Capsule",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/11/lululemon-min-woo-lee-let-him-cook-capsule-interview-release-info",
-      "original_publish_time": "2026-12-01T02:30:28+00:00",
-      "scraped_time": "2026-12-01T07:29:11.247824+00:00",
-      "time_delta_mins": 0,
-      "category": "Sustainability",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "sole"
-      ],
-      "relevance_score": 3,
-      "summary": "lululemon and Australian No. 1 golfer Min Woo Lee have teamed up for Let Him Cook, a four-piece golf-inspired capsule launching exclusively in Australia on December 1. Co-designed with the lululemon Ambassador, the collection draws from Lee’s love of video gaming—a pastime he treats as a mindful practice to sharpen his focus, reset, and keep the pressure light both on and off the course.At the core of the drop is a simple philosophy: It’s Just a Game. For Lee, peak performance starts with perspective, and removing unnecessary pressure unlocks a freer way to play. Translating that ethos into wearable pieces, the capsule features custom gaming-inspired graphics anchored by his fan-born catchphrases, \"Let Him Cook\" and \"Chef Woozy.\"The timing of the release marks a homecoming moment for the A",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "637a6ede3dbb",
-      "title": "Hoka's Cyber Monday sale has new markdowns on sneakers starting at $99 - Business Insider",
-      "source_name": "Google News - Sneaker Brand",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSV9FX3lPcldJUkc2d18taWx1cmJkNDBoczBmVUMtWEFWMUx1SEthRGJaejkwX01NQTNWekZiaWNTMEliNnZMRjVKWlRhcDRRVDNjOFo1LXNQYWNlTXJtR3NWS0tNUVVRWXdiRVM5bTNvZnFLYXJKSDJOX3VTVVltWkljQXVkUQ?oc=5",
-      "original_publish_time": "2026-12-01T00:50:00+00:00",
-      "scraped_time": "2026-12-01T07:29:22.849810+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Hoka"
-      ],
-      "keywords_matched": [
-        "sneakers"
-      ],
-      "relevance_score": 5,
-      "summary": "Hoka's Cyber Monday sale has new markdowns on sneakers starting at $99 Business Insider",
       "ren_take": "",
       "image_url": ""
     }
