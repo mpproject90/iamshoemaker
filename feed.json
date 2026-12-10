@@ -1,8 +1,68 @@
 {
-  "last_updated": "2026-12-09T18:43:04.316633+00:00",
-  "total_articles": 114,
+  "last_updated": "2026-12-10T01:28:45.390631+00:00",
+  "total_articles": 113,
   "sources_checked": 60,
   "articles": [
+    {
+      "id": "5866476538ac",
+      "title": "Nike Is Making Air Jordan Retros More Limited — Here’s When It’s Expected to Start and Which Styles Could Be Impacted",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/sneaker-news/nike-making-air-jordan-retros-more-limited-when-which-sneakers-1239488649/",
+      "original_publish_time": "2026-12-09T21:43:44+00:00",
+      "scraped_time": "2026-12-10T01:17:55.806404+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [
+        "Nike",
+        "Jordan"
+      ],
+      "keywords_matched": [],
+      "relevance_score": 4,
+      "summary": "Following president and CEO Elliott Hill's acknowledgment that the company had been \"oversupplying\" the line.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "f29c96f9ddc9",
+      "title": "Lululemon’s Footwear Exit: What Drove the Decision and Why Some Consumers Aren’t Happy",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/lululemon-shoes-exit-consumer-wall-street-reactions-1239488236/",
+      "original_publish_time": "2026-12-09T20:09:11+00:00",
+      "scraped_time": "2026-12-10T01:17:55.809272+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear",
+        "shoes"
+      ],
+      "relevance_score": 4,
+      "summary": "The company will stop selling its shoes in the first half of 2027.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "cc57cac5d7f4",
+      "title": "Perks And Mini’s ASICS GEL-STRATUS MC Features Japanese Denim",
+      "source_name": "Sneaker News",
+      "source_domain": "sneakernews.com",
+      "source_url": "https://sneakernews.com/2026/12/09/perks-and-mini-pam-asics-gel-stratus-mc-1203b168-002/",
+      "original_publish_time": "2026-12-09T20:00:43+00:00",
+      "scraped_time": "2026-12-10T01:18:06.632369+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "New Balance",
+        "ASICS"
+      ],
+      "keywords_matched": [],
+      "relevance_score": 3,
+      "summary": "While Joe Freshgoods returns to the New Balance 990v3 with his “Uniform Clothes” pack, there’s another denim sneaker collab worthy of your undivided attention. Tapping... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Perks And Mini's ASICS GEL-STRATUS MC Features Japanese Denim appeared first on Sneaker News . The post Perks And Mini’s ASICS GEL-STRATUS MC Features Japanese Denim appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "9847b7e00b1b",
       "title": "Ultra-Rare Apple Sneakers Are Up For Auction",
@@ -1012,6 +1072,25 @@
       ],
       "relevance_score": 3,
       "summary": "Name: Marvel x adidas Adizero Electric II “Dr. Doom”Colorway: Iron Metallic/Collegiate Green/Silver MetallicSKU: KH5536MSRP: $100 USDRelease Date: Available nowWhere to Buy: adidasThe Marvel x adidas Adizero Electric II takes a fast, field-ready football cleat and coats it in a metallic finish honoring Marvel's long legacy. The gray colorway draws on Doctor Doom's armor and arrives as part of adidas' Avengers: Doomsday lineup.The upper mixes synthetic and textile materials to stay light while holding up through a full season of play. A metallic surface does the heavy lifting visually, with bold accents breaking up the gray, while a soft textile lining sits inside for comfort during long practices and game days.Fit and lockdown stay simple. adidas gives the cleat a regular fit and a traditi",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "7c9a3e28aec8",
+      "title": "From the Austrian Alps to the Blue Ridge Mountains: A Legacy of Comfortable Footwear - Blue Ridge Outdoors Magazine",
+      "source_name": "Google News - Footwear Industry",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdlRTME0xbV9ycWV3UnUzUnRLME5QNnlBcUgyWEU1VFZGNjluRmFWajFpWHQ0VnVORFBIQm4xbzNqOXJFVEFYMm1OZ1gxNE5NZlZrNjlzWDQ5Rl9jWHBPa0o3eTNUU1hmN1M5NGpxSjZtVmJtblZsbFRLVXlIaHZDRUotUDY0dGg1T2lmS0dRV2VYaTNIWGNFb1JUdUp4UFY4VGFQdDFqVU9MRXJnaTNoRGFPSm1XLWpXU0pHa0F6V0prMlpUbHhkYUVtZkdZVDU1SkE?oc=5",
+      "original_publish_time": "2026-12-07T08:00:00+00:00",
+      "scraped_time": "2026-12-10T01:18:17.462911+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "From the Austrian Alps to the Blue Ridge Mountains: A Legacy of Comfortable Footwear Blue Ridge Outdoors Magazine",
       "ren_take": "",
       "image_url": ""
     },
@@ -2238,106 +2317,6 @@
       ],
       "relevance_score": 5,
       "summary": "Pony hair appears on the classic sneaker's original colorway.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "97ec7d99e92e",
-      "title": "IShowSpeed Launches Independent Footwear Brand Balun With the Speedy 01",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/12/ishowspeed-launches-independent-footwear-brand-balun-speedy-01-launch-release-info",
-      "original_publish_time": "2026-12-03T01:18:07+00:00",
-      "scraped_time": "2026-12-03T04:24:49.221542+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear",
-        "sole"
-      ],
-      "relevance_score": 5,
-      "summary": "Summary Three-time Streamer of the Year winner IShowSpeed has officially launched his independent footwear brand Balun alongside its debut silhouette, the Speedy 01Crafted from EVA foam, the laceless slip-on features multiple rows of forefoot ventilation and a sculpted sole unit with a rugged traction patternListed in dozens of monochrome colorways on the Balun website, the model will retail for $60 USD with an official release date still to be announced Balun, the newly launched independent footwear label founded by IShowSpeed, has officially unveiled its inaugural silhouette, the Speedy 01. Following the debut of the brand’s webpage and social channels, the three-time Streamer of the Year winner—who commands over 180 million combined followers—is stepping into the footwear space with a s",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "17ee955f196d",
-      "title": "Will Smith Shows off Shearling-trimmed Leather Boots to Support Son Jaden at the 2026 FNAAs",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-trends/will-smith-shearling-boots-jaden-louboutin-2026-fnaas-1239477134/",
-      "original_publish_time": "2026-12-03T01:11:52+00:00",
-      "scraped_time": "2026-12-03T04:24:38.803976+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "Louboutin"
-      ],
-      "keywords_matched": [
-        "boot"
-      ],
-      "relevance_score": 4,
-      "summary": "Jaden is being honored with the Men’s Collection of the Year for his work with Christian Louboutin.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "b49537f31e55",
-      "title": "Mandy Moore Dresses Head-to-Toe in Jamie Haller for the Footwear News Achievement Awards",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-trends/mandy-moore-jamie-haller-shoes-2026-fnaa-red-carpet-1239477058/",
-      "original_publish_time": "2026-12-03T00:30:58+00:00",
-      "scraped_time": "2026-12-03T04:24:38.804679+00:00",
-      "time_delta_mins": 0,
-      "category": "Supply Chain",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "The actress sported an all black look for the evening, which included heels from the 2026 FNAA Emerging Talent Award winner's collection.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "32ebf982cfef",
-      "title": "New Balance's Weirdest Winter Boot Is Also Its Most Versatile",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/new-balance-tds-niobium-c1/",
-      "original_publish_time": "2026-12-02T19:40:01+00:00",
-      "scraped_time": "2026-12-03T04:28:34.603619+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "New Balance"
-      ],
-      "keywords_matched": [
-        "boot"
-      ],
-      "relevance_score": 5,
-      "summary": "New Balance Tokyo Design Studio's TDS Niobium C1 is a winter boot, outdoor mule, and indoor slipper rolled into one seriously gorpy shoe.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "6b3c4f80cf34",
-      "title": "Brand Management Firms Keep Scooping Up Shoe Brands — Here’s Why - WWD",
-      "source_name": "Google News - Footwear Industry",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWkwxTHlaZkdzMkN1NEhuTEtibDdaaGtHUFByOHc4WjBKSlJGNW9ock1wMmNmYjBJNU4teDN3eklxaXZCVDNPQjFIWEdkdjFSUVM0Q3Uyc09KTGJORVE1WHBCSUV0YXNqNVBUbV9Wdlg4NmhLMG1HMjktSkVTdTQyOXg4d2dDcl9xUkJvTmxuZzBKZF9kNE1KZkFuNHpSVW44QVd5QkRyWQ?oc=5",
-      "original_publish_time": "2026-12-02T19:01:39+00:00",
-      "scraped_time": "2026-12-03T04:25:00.354971+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "shoe brand"
-      ],
-      "relevance_score": 3,
-      "summary": "Brand Management Firms Keep Scooping Up Shoe Brands — Here’s Why WWD",
       "ren_take": "",
       "image_url": ""
     }
