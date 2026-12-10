@@ -1,8 +1,72 @@
 {
-  "last_updated": "2026-12-10T06:43:21.641639+00:00",
-  "total_articles": 112,
-  "sources_checked": 62,
+  "last_updated": "2026-12-10T11:19:31.776044+00:00",
+  "total_articles": 113,
+  "sources_checked": 61,
   "articles": [
+    {
+      "id": "77016c4f59d5",
+      "title": "HOKA Taps Agilitas to Enter India’s Growing Sportswear Market",
+      "source_name": "Apparel Resources",
+      "source_domain": "apparelresources.com",
+      "source_url": "https://apparelresources.com/business-news/retail/hoka-taps-agilitas-enter-indias-growing-sportswear-market/",
+      "original_publish_time": "2026-12-10T11:01:12+00:00",
+      "scraped_time": "2026-12-10T11:12:35.481983+00:00",
+      "time_delta_mins": 0,
+      "category": "Supply Chain",
+      "brands_mentioned": [
+        "Hoka"
+      ],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "HOKA, the performance running footwear brand owned by US-based Deckers Brands, is preparing to enter the Indian market through a partnership with Agilitas Sports, marking the international brand’s move into India’s expanding sportswear and performance footwear segment. The brand’s India-specific website has gone live with a ‘Coming Soon’ page, while HOKA has also launched a […] The post HOKA Taps Agilitas to Enter India’s Growing Sportswear Market appeared first on Apparel Resources .",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "53e16e12571e",
+      "title": "66°North Reimagines HOKA’s Tor Ultra Lo in Three Icelandic-Inspired Colorways",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/66-north-hoka-tor-ultra-lo-1185593-dgry-dark-grey-1185593-earb-earth-brown-1185593-gcb-glacier-blue-collaboration-release-info",
+      "original_publish_time": "2026-12-10T07:00:07+00:00",
+      "scraped_time": "2026-12-10T11:08:40.124097+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Hoka"
+      ],
+      "keywords_matched": [
+        "footwear",
+        "upper"
+      ],
+      "relevance_score": 4,
+      "summary": "Summary Translating Iceland’s black sand, volcanic soil and glaciers into gradient leather and mesh uppers. Name: 66°North x HOKA Tor Ultra LoColorway: “Dark Grey,” “Earth Brown,” “Glacier Blue”SKU: 185593-DGRY, 1185593-EARB, 1185593-GCBMSRP: €240 EUR (approx. $260 USD)Release Date: December 11Where to Buy: HOKACelebrating its 100th anniversary with its first-ever footwear collaboration, 66°North partners with HOKA to reimagine the Tor Ultra Lo for extreme North Atlantic conditions.The collection arrives in three distinct colorways, spanning \"Dark Grey,\" \"Earth Brown\" and \"Glacier Blue\" -- each drawing directly from Iceland’s dramatic terrain, referencing black sand beaches, volcanic soil and glacial ice respectively. The defining visual element across the trio is a custom gradient finish ",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "cc4291b0ea69",
+      "title": "fragment design Stamps Its Lightning Bolt on Timberland's 6-Inch Boot and 3-Eye Boat Shoe",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/fragment-design-timberland-6-inch-boot-3-eye-boat-shoe-tb0a5rnweq4-tb0a5rnw07f-tb0a5n5uw02-collaboration-release-info",
+      "original_publish_time": "2026-12-10T06:42:40+00:00",
+      "scraped_time": "2026-12-10T11:08:40.125725+00:00",
+      "time_delta_mins": 0,
+      "category": "Sustainability",
+      "brands_mentioned": [
+        "Timberland"
+      ],
+      "keywords_matched": [
+        "boot"
+      ],
+      "relevance_score": 5,
+      "summary": "Name: fragment design x Timberland 6-Inch Boot “Black,” fragment design x Timberland 6-Inch Boot “Wheat,” fragment design x Timberland 3-Eye Boat ShoeColorway: Black/Black, Wheat/Wheat, Black/BlackSKU: TB0A5RNWEQ4, TB0A5RNW07F, TB0A5N5UW02MSRP: $250 USDRelease Date: December 14Where to Buy: TimberlandThe fragment design x Timberland collection pairs two takes on the 6-Inch Boot with an all-black 3-Eye Classic Lug Boat Shoe, and the changes are deliberately small. The construction, shape and materials stay as Timberland designed them. The one real change is a second piece of branding: fragment's lightning bolt circle placed next to Timberland's circled tree mark.The collection treats the 6-Inch Boot as a finished design that doesn't need reworking. Black/Black covers the boot in one shade f",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "2091bb904476",
       "title": "Legendary Aussie footwear designer Tony Bianco dies - The Daily Telegraph",
@@ -239,6 +303,25 @@
       ],
       "relevance_score": 3,
       "summary": "Lululemon has revealed that it is to stop selling footwear in the first half of 2027. The Canadian brand expects […] The post Lululemon to exit footwear category appeared first on Ecotextile News .",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "c1dae45196bf",
+      "title": "Lululemon Q3 sales, profits sink as footwear exit announced",
+      "source_name": "Just Style",
+      "source_domain": "just-style.com",
+      "source_url": "https://www.just-style.com/news/lululemon-q3-sales-profits-sink-as-footwear-exit-announced/",
+      "original_publish_time": "2026-12-09T10:47:28+00:00",
+      "scraped_time": "2026-12-10T11:08:29.856571+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "Lululemon will no longer sell footwear, ceasing operations in the first half of 2027 as it looks to focus on its core categories.",
       "ren_take": "",
       "image_url": ""
     },
@@ -2234,65 +2317,6 @@
       ],
       "relevance_score": 3,
       "summary": "ECCO India, the Indian arm of Danish premium footwear brand ECCO, has opened three new stores across Mumbai, Gurugram and Jaipur, taking its retail network to 17 stores across the country. The three-store launch is part of ECCO’s broader retail expansion strategy, as the brand aims to increase its network to 25 stores by December […] The post ECCO India Opens Three Stores in Mumbai, Gurugram and Jaipur, Targets 25 Outlets by 2027 appeared first on Apparel Resources .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "92dcb8c9ad53",
-      "title": "Nike Strips the Side-Panel Swoosh From Devin Booker's Book 3 for \"WNBA ASW\"",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/12/nike-book-3-wnba-asw-jv0522-900-first-look-swooshless-release-info",
-      "original_publish_time": "2026-12-03T09:00:01+00:00",
-      "scraped_time": "2026-12-03T13:07:31.867178+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "upper"
-      ],
-      "relevance_score": 3,
-      "summary": "Summary Nike Basketball has previewed a Swooshless version of Devin Booker's third signature shoe, the Nike Book 3, in New YorkPrepared for the 2027 WNBA All-Star Weekend, the White and Metallic Silver edition removes the large side-panel Swoosh to spotlight its sunburst upper designFinished with a small heel Swoosh and a raised tongue logo, the sneaker is scheduled to release on July 31, 2027 Name: Nike Book 3 “WNBA ASW”Colorway: White/Metallic SilverSKU: JV0522-900MSRP: TBDRelease Date: July 31, 2027Where to Buy: NikeNike has previewed a Swooshless version of Devin Booker’s third signature shoe, the Nike Book 3 \"WNBA ASW.\" Spotted during a Nike Basketball product preview in New York, the upcoming pair is currently being prepared for the 2027 WNBA All-Star Weekend and offers a cleaner loo",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "2f0103ad603f",
-      "title": "Boots adds 400 stores to Just Eat ahead of Christmas",
-      "source_name": "Retail Gazette",
-      "source_domain": "retailgazette.co.uk",
-      "source_url": "https://www.retailgazette.co.uk/blog/2026/12/boots-adds-400-stores-to-just-eat-ahead-of-christmas/",
-      "original_publish_time": "2026-12-03T07:55:05+00:00",
-      "scraped_time": "2026-12-03T22:03:35.808876+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "boot"
-      ],
-      "relevance_score": 3,
-      "summary": "Boots has just announced a drastically expanded Just Eat partnership, now covering 400 more stores. As part of the timely expansion in home-delivery options, Boots brought its Christmas three-for-two gift offer to Uber Eats for the first time, as it expects rapid delivery orders to peak on Christmas Eve. Boots said it averages 180,000 on-demand...",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "228f76c35280",
-      "title": "Mandy Moore Officially Sold Me on These Cool, Outfit-Making Winter Sneakers From a Jennifer Lawrence-Worn Brand - InStyle",
-      "source_name": "Google News - Sneaker Brand",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMF9sSFFkdFZadmU2Rjc1LWs1YUlDcG9pak55T2tHbGYtRnJJN3ljdTJrVHE4c0E0V2pxLVZveVNieEJZamdfdGxISFRkQm5zb1dsS1V0SmRHbV9KY01TLXFFYUJyd25qTmVpcnFfV1d5a211NFlrRDBEOXFoVlJfVklfcGI?oc=5",
-      "original_publish_time": "2026-12-03T07:30:00+00:00",
-      "scraped_time": "2026-12-03T22:00:52.526008+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "sneakers"
-      ],
-      "relevance_score": 3,
-      "summary": "Mandy Moore Officially Sold Me on These Cool, Outfit-Making Winter Sneakers From a Jennifer Lawrence-Worn Brand InStyle",
       "ren_take": "",
       "image_url": ""
     }
