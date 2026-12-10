@@ -1,8 +1,69 @@
 {
-  "last_updated": "2026-12-10T01:28:45.390631+00:00",
-  "total_articles": 113,
-  "sources_checked": 60,
+  "last_updated": "2026-12-10T06:43:21.641639+00:00",
+  "total_articles": 112,
+  "sources_checked": 62,
   "articles": [
+    {
+      "id": "2091bb904476",
+      "title": "Legendary Aussie footwear designer Tony Bianco dies - The Daily Telegraph",
+      "source_name": "Google News - Footwear Industry",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPVFdpMVh6X0RwUDE3OEw4dDZ5bW1BaWtmbUVfaGpoaDY5dnpGbE91LXMtdk5hdUYxc3lXV0JBYlpEMFNFME9DMTc3bExUdjRtN2wwc3JXZzlESmpVVGstREQyQmJXZ2psWXo2RGZ3Q01ZNUh3M0tEa1Y4VXRiV3l4LUdtZV81ZFhZdzM5Y2hlN0Fzalh0TllrVXhScHdLX1NfMWExZlZnT19uTl90cXBsNlBycmMteVN2ZE5wUVRfWTd1WFZzMHh2NDJvNS1pdnRCUDQ5b0V5RXFjMW1GWlc2VjBIeHRGT19WOGxTd1ZERU1LRmF3bURVZUtXVlgyMldnbkhHMTQta0JEYlNoMnZ5NnJ4TGFBMlhaTFRUdW1MTkwtMG8?oc=5",
+      "original_publish_time": "2026-12-10T05:45:25+00:00",
+      "scraped_time": "2026-12-10T06:32:00.600218+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "Legendary Aussie footwear designer Tony Bianco dies The Daily Telegraph",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "c46067277c3d",
+      "title": "Nike and TEKKEN Bring Their In-Game \"King\" Collection to Life",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/nike-tekken-king-collection-apparel-footwear-campaign-release-info",
+      "original_publish_time": "2026-12-10T02:45:09+00:00",
+      "scraped_time": "2026-12-10T06:31:49.685934+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "Summary Nike and TEKKEN are translating their in-game 'King' collaboration into a physical footwear and apparel collectionThe range is led by the TEKKEN 3 Air Max 1 Low Poly and the atmos-exclusive TEKKEN x Nike Air Max 1 'King PE', paired with grayscale leopard apparelRolling out in phases, the collection launches December 10 at select atmos locations before arriving on SNKRS on December 18 Nike and TEKKEN are officially bringing their teased in-game Nike x TEKKEN 'King' Collection into the real world with a physical footwear and apparel release. Paying homage to one of the fighting franchise's most legendary characters, King, the collaborative range draws directly from his signature moments across Tekken 3 and Tekken 8.Leading the footwear lineup are two distinct takes on the Air Max 1 s",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "d247f65386e9",
+      "title": "James Harden and adidas Basketball Introduce the Harden Vol. 11",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/james-harden-adidas-basketball-introduce-harden-vol-11-launch-info",
+      "original_publish_time": "2026-12-10T01:33:04+00:00",
+      "scraped_time": "2026-12-10T06:31:49.688213+00:00",
+      "time_delta_mins": 0,
+      "category": "Trade Data",
+      "brands_mentioned": [
+        "Adidas"
+      ],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "Summary adidas Basketball and James Harden have officially unveiled the Harden Vol 11, marking the next chapter of the 11-time All-Star's signature lineEngineered for on- and off-court versatility, the silhouette combines next-generation Hyperboost cushioning, a Lightstrike EVA carrier, an articulated TPU torsion plate, and dual-zone tractionPriced at $160 USD, the sneaker debuts globally on December 11, 2026 in the \"Royalty\" colorway via adidas and select global retailers adidas Basketball and James Harden have officially unveiled the Harden Vol. 11, ushering in the next chapter of the 11-time All-Star's signature footwear line. Built for versatility both on and off the court, the latest iteration debuts in the \"Royalty\" colorway as Harden enters his 18th NBA season.Engineered to support ",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "5866476538ac",
       "title": "Nike Is Making Air Jordan Retros More Limited — Here’s When It’s Expected to Start and Which Styles Could Be Impacted",
@@ -20,6 +81,25 @@
       "keywords_matched": [],
       "relevance_score": 4,
       "summary": "Following president and CEO Elliott Hill's acknowledgment that the company had been \"oversupplying\" the line.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "d5a3b84d771b",
+      "title": "Dubai leather, footwear expo: 40 Indian exhibitors participate - The Times of India",
+      "source_name": "Google News - India Leather",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMzQxV0RlNDZRT1JndzBYbXdvVmYwRXpnSjBzblMzZFhTZGpseUJJdEJIdUhJNWtFV3RqSm1fdTJLYkNaMzlKeGF4Wk00SkFjMkQ0Q0d1TjRsVnBXZTZHZ1JBVVRZYzAxa1RlTzdjbF9mY0Y4VWFQMDdnVDZfQXVXTEVjY2Nid0hxOC1sWlRQaU8yR2Jyem0tS0N0NmVpem1GdkdDT054Rlg5ODAwZmdTSkpack93ZEdSd0RXeHY4TjFBYzdFUUV3ZUpYX194ZmPSAdQBQVVfeXFMUEgwZVJXOVprSGxNYjUwVzBzRHgzM1NJT0NZM3NwdlhDRmpWV1FRYUZTOXplS3EwbzJvRHpkVkh6Vy0yc0JJSmJiVXRDNDMweFR1N21YZTA5T2E1elp2cVA0ZmtPbVA3Wjd1WWFTM2NwMmd4U2hYbkIzODAzMEJvZkJVS1dIZmtHT1oyV1ZoQjl4cHJ3eDY0VzRPTUliOVJWWnVuaE04RnZEc0p2bVByOHlwd3FKX29LcW5hT2RiT2s5aTM1eU5tZk12M3BsV3g0eGpuNEw?oc=5",
+      "original_publish_time": "2026-12-09T20:40:00+00:00",
+      "scraped_time": "2026-12-10T06:43:21.629363+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "Dubai leather, footwear expo: 40 Indian exhibitors participate The Times of India",
       "ren_take": "",
       "image_url": ""
     },
@@ -2213,110 +2293,6 @@
       ],
       "relevance_score": 3,
       "summary": "Mandy Moore Officially Sold Me on These Cool, Outfit-Making Winter Sneakers From a Jennifer Lawrence-Worn Brand InStyle",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "4ec0be914c78",
-      "title": "Westside Gunn Unveils Collaborative Saucony Grid Jazz 9 With Exotic Leathers and Griselda Details",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/12/westside-gunn-collaborative-saucony-grid-jazz-9-exotic-leathers-griselda-details-raffle-release-info",
-      "original_publish_time": "2026-12-03T06:40:55+00:00",
-      "scraped_time": "2026-12-03T13:07:31.871499+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "outsole",
-        "sole",
-        "upper"
-      ],
-      "relevance_score": 3,
-      "summary": "Summary Westside Gunn has introduced a collaborative Grid Jazz 9 crafted from snakeskin-embossed leather, hair-on leather, and quilted nubuckFinished with satin lining, a red translucent outsole, and an embroidered scorpion, the shoe includes a US-exclusive scorpion tagThe pair launches first through an exclusive EQL raffle running from December 2 to December 3, with winners selected on December 4 Westside Gunn has officially introduced the collaborative Saucony Grid Jazz 9. Blending exotic textures with signature label motifs, the upcoming release outfits the silhouette in an array of contrasting materials and custom co-branded details.Constructed with a striking combination of snakeskin-embossed and hair-on leathers, the upper is further accented by quilted nubuck panels. Inside, a smoot",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "73dc13749b41",
-      "title": "Adidas CEO Bjørn Gulden Calls Out Nike CFO Revenue Comments at 2026 FNAAs",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/adidas-ceo-bjorn-gulden-nike-cfo-response-fnaa-2026-1239477310/",
-      "original_publish_time": "2026-12-03T04:58:47+00:00",
-      "scraped_time": "2026-12-03T13:07:21.148647+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [
-        "Nike",
-        "Adidas"
-      ],
-      "keywords_matched": [],
-      "relevance_score": 4,
-      "summary": "Gulden took home the Shoe of the Year Award for the Adidas Adizero Adios Pro Evo 3.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "2541b91539ff",
-      "title": "OTW by Vans x Nettspend Patch Together the Half Cab 33 Decon",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/12/otw-by-vans-nettspend-half-cab-33-decon-vn00114cblk-collaboration-release-info",
-      "original_publish_time": "2026-12-03T02:00:39+00:00",
-      "scraped_time": "2026-12-03T04:24:49.219880+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "Vans"
-      ],
-      "keywords_matched": [
-        "upper"
-      ],
-      "relevance_score": 3,
-      "summary": "Name: OTW by Vans x Nettspend Half Cab 33 DeconColorway: VN00114CBLKSKU: TBCMSRP: $160 USDRelease Date: December 3Where to Buy: VansOTW by Vans has teamed up with Virginia-born artist Nettspend on his own version of the Half Cab 33 Decon, turning the deconstructed skate mid-top into a patched-together piece that reflects the textures and attitude of his creative world.The collaborative shoe uses a mix of materials, layering a canvas toe cap with distressed embroidery, a pebble-grain leather overlay at the toe, ballistic nylon quarter panels and a grey camo ripstop that shows through on the sides. Black suede frames the build, while a faded, olive-toned camo canvas wraps the eyestay and collar, giving the upper a worn, sun-bleached contrast.Branding is layered across the shoe. A frayed, emb",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "e6807ab320f0",
-      "title": "Jaden Smith and Christian Louboutin Reunite on the 2026 FNAAs Red Carpet",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-trends/jaden-smith-christian-louboutin-fnaa-2026-red-carpet-1239477208/",
-      "original_publish_time": "2026-12-03T01:45:32+00:00",
-      "scraped_time": "2026-12-03T04:24:38.800832+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Louboutin"
-      ],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "Smith's men's collection for Christian Louboutin was awarded the Men's Collection of the Year award at the 40th annual Footwear News Achievement Awards.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "b3eafb0514d0",
-      "title": "Ronnie Fieg Just Debuted Never-Before-Seen Nike Air Max 95s at the Footwear News Achievement Awards",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/sneaker-news/ronnie-fieg-nike-air-max-95-neon-fnaa-2026-1239477127/",
-      "original_publish_time": "2026-12-03T01:40:42+00:00",
-      "scraped_time": "2026-12-03T04:24:38.803420+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 5,
-      "summary": "Pony hair appears on the classic sneaker's original colorway.",
       "ren_take": "",
       "image_url": ""
     }
