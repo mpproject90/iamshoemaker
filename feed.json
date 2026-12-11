@@ -1,8 +1,187 @@
 {
-  "last_updated": "2026-12-11T12:08:16.385887+00:00",
-  "total_articles": 112,
-  "sources_checked": 62,
+  "last_updated": "2026-12-11T21:42:05.720491+00:00",
+  "total_articles": 114,
+  "sources_checked": 60,
   "articles": [
+    {
+      "id": "245ff8828813",
+      "title": "The Nike Air Force 1 Low Adds “Fiesta” Colors And Jewel Charms",
+      "source_name": "Sneaker News",
+      "source_domain": "sneakernews.com",
+      "source_url": "https://sneakernews.com/2026/12/11/nike-air-force-1-low-charms-fiesta-jf8006-645/",
+      "original_publish_time": "2026-12-11T20:00:51+00:00",
+      "scraped_time": "2026-12-11T21:31:22.309125+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "sneakers"
+      ],
+      "relevance_score": 3,
+      "summary": "It’s been some time since we’ve seen a paired release for the Nike Dunk Low and Air Force 1. Throughout those sneakers’ pandemic golden age,... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post The Nike Air Force 1 Low Adds \"Fiesta\" Colors And Jewel Charms appeared first on Sneaker News . The post The Nike Air Force 1 Low Adds “Fiesta” Colors And Jewel Charms appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "ba76ac3b34e6",
+      "title": "Footwear sector: a pay rise of 210 euros has been requested for the renewal of the expiring contract - Il Sole 24 ORE",
+      "source_name": "Google News - Footwear Industry",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS0dpMXdXaHhLSk5Wd2I5SEFYekpmeHFyV3VSQ1YzVEJPM3FyNV9aejYtUjFXLWFYOFNpamRlNXUtNFBuOU0weHpfTC1ZY0VqN2xhSGFnTEhRV3c5c2FvNHdpZXFGN0Yzd3MwbGs5MjQ4MWd2MVR0b2ctUU1JZ2ticHl3b0lITjVSc3Y2VktCSWZENWtnc29mT2xUaXpkSTFQaFljN2ptTUdlWTZ6?oc=5",
+      "original_publish_time": "2026-12-11T19:05:58+00:00",
+      "scraped_time": "2026-12-11T21:31:33.095696+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear",
+        "sole"
+      ],
+      "relevance_score": 6,
+      "summary": "Footwear sector: a pay rise of 210 euros has been requested for the renewal of the expiring contract Il Sole 24 ORE",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "8aceadcdcb17",
+      "title": "After Two Years of Tariff Upheaval, Shoe Brands Are Increasingly Concerned Over Speed-to-market",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/shoe-brands-speed-to-market-tariffs-concerns-1239491474/",
+      "original_publish_time": "2026-12-11T18:17:49+00:00",
+      "scraped_time": "2026-12-11T21:31:11.758871+00:00",
+      "time_delta_mins": 0,
+      "category": "Trade Data",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear",
+        "shoe brand"
+      ],
+      "relevance_score": 4,
+      "summary": "With tariff fatigue mounting, fashion and footwear companies are looking more holistically at their return on investment.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "b802174a3bcb",
+      "title": "The Most Hyped Sneakers Of 2026 Are On eBay Live",
+      "source_name": "Sneaker News",
+      "source_domain": "sneakernews.com",
+      "source_url": "https://sneakernews.com/2026/12/11/most-hyped-sneakers-of-2026-ebay-live/",
+      "original_publish_time": "2026-12-11T18:00:32+00:00",
+      "scraped_time": "2026-12-11T21:31:22.314653+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "sneakers"
+      ],
+      "relevance_score": 3,
+      "summary": "With 2026 quickly coming to a close, there’s plenty to reflect on when it comes to the year in sneakers. From long-awaited returns of... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post The Most Hyped Sneakers Of 2026 Are On eBay Live appeared first on Sneaker News . The post The Most Hyped Sneakers Of 2026 Are On eBay Live appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "9f6854495ba9",
+      "title": "Two of Timberland’s Most Iconic Shoes Get a Premium Upgrade in New Fragment Collab",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/timberland-fragment-6-inch-boot-boat-shoe-release-date-1239491769/",
+      "original_publish_time": "2026-12-11T17:14:58+00:00",
+      "scraped_time": "2026-12-11T21:31:11.761824+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Timberland"
+      ],
+      "keywords_matched": [
+        "shoes"
+      ],
+      "relevance_score": 5,
+      "summary": "The collection releases on Dec. 14.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "82babaa883fb",
+      "title": "Ja Morant’s Nike Sneaker Is Taking on a Pony Hair Upper for Lunar New Year",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/sneaker-news/nike-ja-4-year-goat-release-date-ir4074-200-1239491484/",
+      "original_publish_time": "2026-12-11T16:32:02+00:00",
+      "scraped_time": "2026-12-11T21:31:11.762346+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "upper"
+      ],
+      "relevance_score": 5,
+      "summary": "The shaggy sneaker features a roan pattern befitting of the Year of the Goat.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "c69e16a13845",
+      "title": "DECK vs. WWW: Which Footwear Stock Has the Stronger Growth Story? - TradingView",
+      "source_name": "Google News - Footwear Industry",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaWxPdzJzTzd3Q09ZOTM0MEhFTGNvcnpNakZxREhxNUQzV2NjRm1yaF9RTWtUWWM3YWNDOUREMlZEb3dsVGV4RHZ4VHc0a2xRS0JFSTJJeEh0dGhOSkd2R0MzSWVBNDhiVXhiVlVnN3NvWWxMSGhUb0ZHeEIwTC1lSHNTdzZwSTRhT2tJWjltTVpZc29GRGdvdDZfYkNkRHhLYW0zQ201NUZhTUQweFdkVW9JSm1OZjF1NlE?oc=5",
+      "original_publish_time": "2026-12-11T16:30:00+00:00",
+      "scraped_time": "2026-12-11T21:31:33.094367+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "DECK vs. WWW: Which Footwear Stock Has the Stronger Growth Story? TradingView",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "91fecc413a84",
+      "title": "Mirza International to Split Two Footwear Divisions into Separate Companies",
+      "source_name": "Apparel Resources",
+      "source_domain": "apparelresources.com",
+      "source_url": "https://apparelresources.com/business-news/manufacturing/mirza-international-split-two-footwear-divisions-separate-companies/",
+      "original_publish_time": "2026-12-11T14:50:33+00:00",
+      "scraped_time": "2026-12-11T21:35:11.412992+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "The Board of Directors of Mirza International Limited on 11th December approved a Composite Scheme of Arrangement to split two of its footwear divisions into separate companies. The leather footwear manufacturer and exporter, based in Noida, disclosed the decision to BSE and NSE under Regulation 30 of the SEBI Listing Regulations. The Board approved the […] The post Mirza International to Split Two Footwear Divisions into Separate Companies appeared first on Apparel Resources .",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "4767856d9779",
+      "title": "How Supplier Data may hide Future Failures",
+      "source_name": "Global Trade Magazine",
+      "source_domain": "globaltrademag.com",
+      "source_url": "https://www.globaltrademag.com/how-supplier-data-may-hide-future-failures/",
+      "original_publish_time": "2026-12-11T10:00:55+00:00",
+      "scraped_time": "2026-12-11T21:35:13.338305+00:00",
+      "time_delta_mins": 0,
+      "category": "Quality",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "hide"
+      ],
+      "relevance_score": 3,
+      "summary": "Critical supply failure is no longer rare. It’s now part of doing business. We used to go six or eight... Read More The post How Supplier Data may hide Future Failures appeared first on Global Trade Magazine .",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "397df5092f42",
       "title": "Volt Accents Highlight the Returning Nike Air VaporMax Plus \"Just Do It\"",
@@ -23,6 +202,27 @@
       ],
       "relevance_score": 5,
       "summary": "Summary Nike is bringing back the Air VaporMax Plus \"Just Do It\" in a Black, White, and Volt colorwayUpdating the silhouette's classic heel detail, the pair replaces the familiar Tuned Air badge with a \"JDI\" emblem alongside slogan hits on the tongues, insoles, and spare lacesPriced at $220 USD, the sneaker is set to launch soon via Nike.com and select retailers Name: Nike Air VaporMax Plus \"Just Do It\"Colorway: Black/White-VoltSKU: JA5336-010MSRP: $220 USDRelease Date: December 2026Where to Buy: NikeNike is set to bring back the Air VaporMax Plus \"Just Do It\", returning in a Black, White, and Volt colorway. Originally debuting in 2018—when Nike combined the instantly recognizable upper of the then-20-year-old Air Max Plus with VaporMax Air pods underneath—the altered profile has since bui",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "2afe949dd6fc",
+      "title": "Birkenstock revenues rise",
+      "source_name": "Drapers",
+      "source_domain": "drapersonline.com",
+      "source_url": "https://www.drapersonline.com/news/birkenstock-revenue-and-profits-rise",
+      "original_publish_time": "2026-12-11T08:34:07+00:00",
+      "scraped_time": "2026-12-11T21:34:27.068001+00:00",
+      "time_delta_mins": 0,
+      "category": "Supply Chain",
+      "brands_mentioned": [
+        "Birkenstock"
+      ],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "Drapers Birkenstock revenues rise German comfort-focused footwear company Birkenstock has reported an increase in revenue for the year to 30 September 2026, as it pledged to \"address the issues in the US market\". The post Birkenstock revenues rise appeared first on Drapers .",
       "ren_take": "",
       "image_url": ""
     },
@@ -2144,167 +2344,6 @@
       ],
       "relevance_score": 4,
       "summary": "SummaryAlexander McQueen hired Virginia Burlina as its new Creative Director; Prada Group rebranded as the 1913 Group.Levi's confirmed its Saint Laurent 501s at the BoF Voices summit, while Supreme and the Virgil Abloh Foundation reissued the Pan-African Flag Box Logo design.Chanel's Matthieu Blazy won Designer of the Year at the Fashion Awards, and IShowSpeed launched his own footwear line Balun.Alexander McQueen Taps Virginia Burlina as Creative DirectorKering wasted little time filling the top job at Alexander McQueen, announcing Virginia Burlina less than two months after Seán McGirr's October exit. An Antwerp Royal Academy graduate, Burlina arrives from Maison Margiela, where she has led men's and women's design since October 2025, following stints at Loewe, Acne Studios, Burberry, an",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "7abb4443d963",
-      "title": "This Legendary Japanese Running Shoe Brand Just Debuted the World’s Lightest Trainer - Gear Patrol",
-      "source_name": "Google News - Sneaker Brand",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5laUNGVU9IbGRMOC1CZDJkWmtIOFQ1a1k1WmFJOVI5TkpQNl91ZE1pcG9vbVJ0a0VlSGEwTUF1aUpiMFZ2aUtYeVgtRnNHeHo5VlBWRHNjS3QyZHZQWDV0SWtkem5XbDZtRHYtS1kyTjBBZnNVRm9YTQ?oc=5",
-      "original_publish_time": "2026-12-04T21:26:07+00:00",
-      "scraped_time": "2026-12-06T03:44:38.527413+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "shoe brand"
-      ],
-      "relevance_score": 3,
-      "summary": "This Legendary Japanese Running Shoe Brand Just Debuted the World’s Lightest Trainer Gear Patrol",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "d57aed7fd05d",
-      "title": "The Lore Behind ALD’s Surprisingly Sexy $400 Leather New Balances",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/ald-new-balance/",
-      "original_publish_time": "2026-12-04T20:38:52+00:00",
-      "scraped_time": "2026-12-04T23:41:34.162731+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "New Balance"
-      ],
-      "keywords_matched": [
-        "tannery"
-      ],
-      "relevance_score": 3,
-      "summary": "Aimé Leon Dore just teamed up with an American heritage leather tannery for the very first all-leather New Balance 993. And the shoe is, like, really good.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "7cee157e386a",
-      "title": "At 65, Cindy Gelber Launched a Luxury Shoe Brand With Her Family, Betting Big on the Wedge Sneaker",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-features/cindy-gelber-cynthia-richard-footwear-brand-interview-1239468740/",
-      "original_publish_time": "2026-12-04T19:36:01+00:00",
-      "scraped_time": "2026-12-04T19:36:56.554973+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear",
-        "shoe brand"
-      ],
-      "relevance_score": 4,
-      "summary": "The Cynthia Richard cofounder, her husband, veteran footwear designer Rick Gelber, and their daughters discuss turning decades of industry experience into a growing family business.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "235062380c7c",
-      "title": "Nike SB Dunk Low “United” Takes Inspiration From Old Soccer Balls",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/12/04/nike-sb-dunk-low-pro-united-2027/",
-      "original_publish_time": "2026-12-04T18:00:20+00:00",
-      "scraped_time": "2026-12-04T19:37:07.491559+00:00",
-      "time_delta_mins": 0,
-      "category": "Supply Chain",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "Nike SB celebrated the 2026 World Cup with a stellar lineup of jerseys and skate footwear, tying in with the biggest sporting event of the... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Nike SB Dunk Low \"United\" Takes Inspiration From Old Soccer Balls appeared first on Sneaker News . The post Nike SB Dunk Low “United” Takes Inspiration From Old Soccer Balls appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "d41e5053e79a",
-      "title": "Famous Footwear to Close 50 Underperforming Stores by Year-End",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/famous-footwear-stores-closures-2026-1239480716/",
-      "original_publish_time": "2026-12-04T17:37:40+00:00",
-      "scraped_time": "2026-12-04T19:36:56.558013+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "This comes as net sales at the retailer decreased 3.3 percent in the third quarter to $405.1 million",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "27525287da2e",
-      "title": "Free The Youth Lines Up A Second Air Jordan 3 Colorway",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/12/04/free-the-youth-air-jordan-3-iu0737-600/",
-      "original_publish_time": "2026-12-04T16:30:24+00:00",
-      "scraped_time": "2026-12-04T19:37:07.494956+00:00",
-      "time_delta_mins": 0,
-      "category": "Sustainability",
-      "brands_mentioned": [
-        "Nike",
-        "Jordan"
-      ],
-      "keywords_matched": [],
-      "relevance_score": 3,
-      "summary": "Nike’s recent ramp-up of collaborations with African streetwear brands and creative collectives has been exciting to watch, not only for the new territory being explored... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Free The Youth Lines Up A Second Air Jordan 3 Colorway appeared first on Sneaker News . The post Free The Youth Lines Up A Second Air Jordan 3 Colorway appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "e4b1a3195461",
-      "title": "Nike And Zellerfeld Return To Oat On The 3D-Printed Air Max 1000.3",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/12/04/zellerfeld-nike-air-max-1000-3-oat/",
-      "original_publish_time": "2026-12-04T16:00:58+00:00",
-      "scraped_time": "2026-12-04T19:37:07.496571+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "Clearly, Nike’s foray into 3D-printed footwear isn’t just a passing trend. The Swoosh has consistently kept up its effort to push towards the future of... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Nike And Zellerfeld Return To Oat On The 3D-Printed Air Max 1000.3 appeared first on Sneaker News . The post Nike And Zellerfeld Return To Oat On The 3D-Printed Air Max 1000.3 appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "0f7a147befa4",
-      "title": "An overview of City Walk, a footwear retail outlet specialising in quality and durable shoes. The company has opened its seventh branch in Nyali, Mombasa. The expansion comes amid calls by footwear retailers for the government to intensify the crackdown o - Facebook",
-      "source_name": "Google News - Footwear Industry",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbHhhU2tEQ2IwcmlrMUxMUXZBNlUwS3lZVzAwSEZrNnJBdmgyZXYyUTdWWXhpNXU1aXNrV3pFa2RFcy1YQVVpVVJPU2pwV0xGZUxNRWNBempDR01jalRLenZwRkp3Y3hxRm9LM2ZOOFE0T2MxRjhqa3h0OUxDZkZvRVVBdTRyYzR4bWhkLUlobkdCZkJ3M1lHMlJoMGgxOHZvX3NiVnEzTU9zaVdtSllCTUJLSTRuRWFSYThSM3h5SndWamI4Q3lHMlFfZVphOUUybjdPOC1OckhLTVBpMHc?oc=5",
-      "original_publish_time": "2026-12-04T15:01:59+00:00",
-      "scraped_time": "2026-12-04T19:37:18.310647+00:00",
-      "time_delta_mins": 0,
-      "category": "Quality",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear",
-        "shoes"
-      ],
-      "relevance_score": 6,
-      "summary": "An overview of City Walk, a footwear retail outlet specialising in quality and durable shoes. The company has opened its seventh branch in Nyali, Mombasa. The expansion comes amid calls by footwear retailers for the government to intensify the crackdown o Facebook",
       "ren_take": "",
       "image_url": ""
     }
