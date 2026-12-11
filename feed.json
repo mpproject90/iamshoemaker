@@ -1,8 +1,91 @@
 {
-  "last_updated": "2026-12-10T20:32:56.512048+00:00",
-  "total_articles": 115,
-  "sources_checked": 60,
+  "last_updated": "2026-12-11T04:21:51.838394+00:00",
+  "total_articles": 114,
+  "sources_checked": 61,
   "articles": [
+    {
+      "id": "2af4dbe814c3",
+      "title": "TCLF SkillBridge brings together European stakeholders to strengthen industry skills - World Footwear",
+      "source_name": "Google News - Footwear Industry",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMnZObEIzOU52Z2pnZXRxV3k0dWc0cjE2aGJnamxWeVlTbHI2YzNxNUlzMlZnbzM0emVYV0xkV09MenN5UTc0WjRRbTFXY0x3Y01NRG1DdnVUX2JHc1RvZzhtTEFhek1hRTNFTHpnWVZnZkItZ2tmaDR2ZUxucklFNjlJcDFpY3VyeWtOQVJqbWxkU3RiSDFjbU82SWxuX3dLbXBMQW9IeWtKMWIzSHpzLXlTZjRMdEZIOTE4cUttVFNiSGQ2cnRkT1Z3?oc=5",
+      "original_publish_time": "2026-12-11T00:04:19+00:00",
+      "scraped_time": "2026-12-11T04:11:08.456891+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "TCLF SkillBridge brings together European stakeholders to strengthen industry skills World Footwear",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "a9367ee907d9",
+      "title": "Caitlin Clark’s Nike Shoes Get A Stunning Gradient In 2027",
+      "source_name": "Sneaker News",
+      "source_domain": "sneakernews.com",
+      "source_url": "https://sneakernews.com/2026/12/10/nike-caitlin-1-sunrise-jj9579-600/",
+      "original_publish_time": "2026-12-11T00:00:18+00:00",
+      "scraped_time": "2026-12-11T04:10:57.592309+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "shoes"
+      ],
+      "relevance_score": 5,
+      "summary": "Nike is bringing a particularly vibrant assortment of colors to Caitlin Clark’s signature shoe in 2027, with a first look at one of the more... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Caitlin Clark's Nike Shoes Get A Stunning Gradient In 2027 appeared first on Sneaker News . The post Caitlin Clark’s Nike Shoes Get A Stunning Gradient In 2027 appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "300f208eb5d8",
+      "title": "Dr. Martens Can Actually Collab With Anybody",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/dr-martens-collabs/",
+      "original_publish_time": "2026-12-10T21:01:39+00:00",
+      "scraped_time": "2026-12-11T04:14:43.572864+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [
+        "Dr. Martens"
+      ],
+      "keywords_matched": [
+        "boot"
+      ],
+      "relevance_score": 3,
+      "summary": "The British boot brand is really on a generational run with its very curated collaborations. Everyone, from metal heads to fashion girls, is represented here.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "1e113acfb4f4",
+      "title": "The Jordan Spizike Low Cops A “Red October” Outfit",
+      "source_name": "Sneaker News",
+      "source_domain": "sneakernews.com",
+      "source_url": "https://sneakernews.com/2026/12/10/jordan-spizike-low-red-fq1759-601/",
+      "original_publish_time": "2026-12-10T21:00:00+00:00",
+      "scraped_time": "2026-12-11T04:10:57.597425+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike",
+        "Jordan"
+      ],
+      "keywords_matched": [
+        "sneakers"
+      ],
+      "relevance_score": 4,
+      "summary": "Never say never, but any reunion between Ye and Nike, Inc. would truly be one of the more shocking outcomes in the history of sneakers.... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post The Jordan Spizike Low Cops A “Red October” Outfit appeared first on Sneaker News . The post The Jordan Spizike Low Cops A “Red October” Outfit appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "9e56db8d721b",
       "title": "Gigi Hadid, Tamron Hall and More Share the Stories Behind Their Virgil Abloh Sneakers",
@@ -2253,108 +2336,6 @@
       ],
       "relevance_score": 6,
       "summary": "Customs procedures must be streamlined to boost footwear exports: Nasim Manzur The Financial Express",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "41d835f53ee5",
-      "title": "Nike Crafts Exclusive Caitlin 1 \"Arizona Wildcats\" PE for the University Program",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/12/nike-crafts-exclusive-caitlin-1-arizona-wildcats-pe-for-the-university-program",
-      "original_publish_time": "2026-12-04T01:39:55+00:00",
-      "scraped_time": "2026-12-04T05:37:52.538046+00:00",
-      "time_delta_mins": 0,
-      "category": "Trade Data",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "upper"
-      ],
-      "relevance_score": 3,
-      "summary": "Summary Nike has created an exclusive \"Arizona Wildcats\" Player Edition of Caitlin Clark's first signature shoe, the Nike Caitlin 1The red and navy design pairs an OptiCast upper patterned with tiny \"CC\" and \"22\" details alongside school and athlete tongue logosBuilt specifically for players in Arizona's basketball program, the PE colorway will not receive a public release Nike has unveiled a collegiate Player Exclusive colorway of Caitlin Clark’s debut signature sneaker, the Nike Caitlin 1 \"Arizona Wildcats\" PE. Designed specifically for Arizona’s basketball program, the silhouette highlights the university’s signature block \"A\" emblem front and center.On the left shoe, the school's block \"A\" logo sits directly above the red laces on the tongue, while Clark’s metallic navy logo occupies t",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "2754963d5476",
-      "title": "Heart and Sole: Celebrating Footwear, and Family, at the 40th Annual FNAAs",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/fnaas-2026-jaden-smith-spike-lee-tory-burch-best-moments-1239478877/",
-      "original_publish_time": "2026-12-04T01:13:46+00:00",
-      "scraped_time": "2026-12-04T05:37:42.157377+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear",
-        "sole"
-      ],
-      "relevance_score": 6,
-      "summary": "The milestone celebration saluted the year's standout companies, retailers, designers, brands and style stars.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "740f46cb185f",
-      "title": "Tip Top Shoes x adidas SL 72 “Gentleman’s Sneaker” Nods To The Shop’s Dress Shoe History",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/12/03/tip-top-shoes-adidas-sl-72-gentlemans-sneaker/",
-      "original_publish_time": "2026-12-03T22:30:00+00:00",
-      "scraped_time": "2026-12-04T05:37:52.665383+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [
-        "Adidas"
-      ],
-      "keywords_matched": [
-        "shoes",
-        "upper"
-      ],
-      "relevance_score": 6,
-      "summary": "On the heels of an 85th anniversary collaboration last year, Upper West Side institution Tip Top Shoes is back with another adidas project rooted in... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Tip Top Shoes x adidas SL 72 \"Gentleman's Sneaker\" Nods To The Shop's Dress Shoe History appeared first on Sneaker News . The post Tip Top Shoes x adidas SL 72 “Gentleman’s Sneaker” Nods To The Shop’s Dress Shoe History appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "514f4e2fdef0",
-      "title": "The Best Shoes on the 2026 FNAAs Red Carpet [PHOTOS] - WWD",
-      "source_name": "Google News - Footwear Industry",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZThJejRZbWFBT0JhbTNqZlFnRGJfVENpZzQwdEQ4bjMyZlJleWtfS2I0TkNJSXlaVl8weHoxNnAtUGdTWmRJYk9raE1RWURmWnlRUHg1UDZWSV9pWGlNT1YweVlqT2R2ck1ZdkNFcldHNFVsOXZjQzFBNHVYZ0RZeGhfODlPR05oX2FkczVvanpackx3VEI2MUdYVy0tbnZoY29z?oc=5",
-      "original_publish_time": "2026-12-03T22:17:25+00:00",
-      "scraped_time": "2026-12-04T19:37:18.312233+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "shoes"
-      ],
-      "relevance_score": 3,
-      "summary": "The Best Shoes on the 2026 FNAAs Red Carpet [PHOTOS] WWD",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "dafb139c6a3d",
-      "title": "Jordan Shifts Into Lifestyle With Brand New $100 Model",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/12/03/jordan-shift-ln-iron-grey-light-smoke-grey-barely-volt-iu7482-001/",
-      "original_publish_time": "2026-12-03T22:00:10+00:00",
-      "scraped_time": "2026-12-03T22:00:41.034020+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [
-        "Nike",
-        "Jordan"
-      ],
-      "keywords_matched": [],
-      "relevance_score": 3,
-      "summary": "As discussed during the Nike Investor Day 2026 summit, Jordan Brand’s new approach will see the brand focus more on exclusivity and making the Jumpman... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Jordan Shifts Into Lifestyle With Brand New $100 Model appeared first on Sneaker News . The post Jordan Shifts Into Lifestyle With Brand New $100 Model appeared first on Sneaker News .",
       "ren_take": "",
       "image_url": ""
     }
