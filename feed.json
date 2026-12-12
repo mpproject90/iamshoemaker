@@ -1,8 +1,27 @@
 {
-  "last_updated": "2026-12-12T08:44:29.333369+00:00",
-  "total_articles": 108,
+  "last_updated": "2026-12-12T12:23:36.689933+00:00",
+  "total_articles": 110,
   "sources_checked": 61,
   "articles": [
+    {
+      "id": "c71b38fa2086",
+      "title": "Engineered Garments and Paraboot’s \"William\" Silhouette Merges a Double Monk Strap and a Wingtip Derby",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/engineered-garments-paraboot-william-fall-winter-fw-2026-collaboration-release-info",
+      "original_publish_time": "2026-12-12T10:00:13+00:00",
+      "scraped_time": "2026-12-12T12:12:58.892426+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "boot"
+      ],
+      "relevance_score": 3,
+      "summary": "Name: Engineered Garments x Paraboot William “Bril Noir Leather,” Engineered Garments x Paraboot William “Vel Congo Suede”Colorway: Bril Noir Leather, Marron – Vel Congo SuedeSKU: TBCMSRP: $740 USDRelease Date: Available nowWhere to Buy: Nepenthes, ParabootParaboot and Engineered Garments have unveiled the \"William,\" an FW26 collaboration that combines two Paraboot classics, the double monk strap and the wingtip derby, into a single shoe. The design began with a simple question from the Engineered Garments side: what would it look like if they were designing from inside Paraboot?That question shaped the whole design. Instead of adding a few details to an existing Paraboot model, the William takes the twin buckled straps of the double monk and pairs them with the perforated brogue detailing",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "8aa999af3c46",
       "title": "adidas' Indoor Soccer Sneaker Is Ready for Its Close-Up",
@@ -786,6 +805,26 @@
       ],
       "relevance_score": 3,
       "summary": "Summary adidas Basketball and James Harden have officially unveiled the Harden Vol 11, marking the next chapter of the 11-time All-Star's signature lineEngineered for on- and off-court versatility, the silhouette combines next-generation Hyperboost cushioning, a Lightstrike EVA carrier, an articulated TPU torsion plate, and dual-zone tractionPriced at $160 USD, the sneaker debuts globally on December 11, 2026 in the \"Royalty\" colorway via adidas and select global retailers adidas Basketball and James Harden have officially unveiled the Harden Vol. 11, ushering in the next chapter of the 11-time All-Star's signature footwear line. Built for versatility both on and off the court, the latest iteration debuts in the \"Royalty\" colorway as Harden enters his 18th NBA season.Engineered to support ",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "265cbdbc5e0e",
+      "title": "Here's When Nike Is Expected to Make Air Jordan Retros More Limited - WWD",
+      "source_name": "Google News - Sneaker Brand",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT1hFUkE4aC1Fb1RRSXp2SndaOXJaRWNnUzltSmd2cERwclNKNkdsR0hzaV8wS091emF1OVFpbFhTYUV2OV96YXRIbU9yNDNXR1NsTHRmdjE5MTdESEdFMlQ2ekx5U1o1U0VIc0I2NW5DaHpmYk9YcUxXYWVvWEFvck9ybGN1bDAtTld2Qk1RV1B1QlJ5SlBaZnNiVC1icEhwUlFQNWlwOFFLZUZEbUViT1ZiNmtHTjF1?oc=5",
+      "original_publish_time": "2026-12-09T21:48:04+00:00",
+      "scraped_time": "2026-12-12T12:13:10.403001+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike",
+        "Jordan"
+      ],
+      "keywords_matched": [],
+      "relevance_score": 4,
+      "summary": "Here's When Nike Is Expected to Make Air Jordan Retros More Limited WWD",
       "ren_take": "",
       "image_url": ""
     },
@@ -1858,6 +1897,25 @@
       "image_url": ""
     },
     {
+      "id": "74f9121576ec",
+      "title": "Balkh Shoe Factories Say Afghanistan Self-Sufficient in Footwear Production - TOLOnews",
+      "source_name": "Google News - Shoe Manufacturing",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yM0JSOW01eHJrcFVfQnl4UnVNTFYzaUMyNFVWY2FUbFcxLTdIQUthVmIxcG9zWEY3UWNYVWt2UWlyZzRrMUVOZWktZWFpSXFJNWc?oc=5",
+      "original_publish_time": "2026-12-07T09:39:20+00:00",
+      "scraped_time": "2026-12-12T12:13:10.992731+00:00",
+      "time_delta_mins": 0,
+      "category": "Manufacturing",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "Balkh Shoe Factories Say Afghanistan Self-Sufficient in Footwear Production TOLOnews",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
       "id": "b40101bc330d",
       "title": "Nettspend Deconstructs a Deconstructed Vans Icon",
       "source_name": "Highsnobiety",
@@ -2201,30 +2259,6 @@
       ],
       "relevance_score": 4,
       "summary": "Relaxo Footwears Limited has appointed Ashish Arora as Vice President of Retail. He joins the company after nearly eight years at Bata India Limited. Arora brings over 15 years of experience across retail, distribution, institutional sales and business development. Before joining Relaxo, he served as Business Head – Distribution and Institution Vertical at Bata India. […] The post Relaxo Footwears appoints Ashish Arora as Vice President of Retail appeared first on Apparel Resources .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "e72ccca35ed6",
-      "title": "Free the Youth Reimagines the Air Jordan 3 Retro in Glossy Patent Leather and Iridescent Panels",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/12/free-the-youth-air-jordan-3-retro-iu0737-001-collaboration-release-info",
-      "original_publish_time": "2026-12-05T10:00:13+00:00",
-      "scraped_time": "2026-12-05T13:53:23.930206+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "Nike",
-        "Jordan"
-      ],
-      "keywords_matched": [
-        "midsole",
-        "sole",
-        "upper"
-      ],
-      "relevance_score": 6,
-      "summary": "Name: Free the Youth x Air Jordan 3 RetroColorway: Multi-colorSKU: IU0737-001MSRP: $225 USDRelease Date: January 22, 2027Where to Buy: Free the Youth, Nike SNKRS appFresh off its previous Air Jordan 16 collaboration, Ghanaian streetwear brand Free the Youth is reuniting with Nike to tackle Michael Jordan’s iconic Air Jordan 3 Retro. The sneaker comes fully coated in glossy black patent leather. Iridescent multicolor panels replace the Air Jordan 3’s signature elephant print overlays at the toe and heel, with matching iridescent portions at the eyelets. Crisp white contrast stitching runs throughout the upper, complementing a white tongue and two-tone black-and-white shoelaces.Bold color blocking continues across the midsole and interior. The midsole splits into pink, jade, and chlorophyll ",
       "ren_take": "",
       "image_url": ""
     }
