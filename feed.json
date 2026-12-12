@@ -1,8 +1,51 @@
 {
-  "last_updated": "2026-12-12T04:09:00.939734+00:00",
-  "total_articles": 111,
+  "last_updated": "2026-12-12T08:44:29.333369+00:00",
+  "total_articles": 108,
   "sources_checked": 61,
   "articles": [
+    {
+      "id": "8aa999af3c46",
+      "title": "adidas' Indoor Soccer Sneaker Is Ready for Its Close-Up",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/adidas-f50-sala/",
+      "original_publish_time": "2026-12-12T08:09:00+00:00",
+      "scraped_time": "2026-12-12T08:37:16.790945+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Adidas"
+      ],
+      "keywords_matched": [
+        "upper"
+      ],
+      "relevance_score": 3,
+      "summary": "Meet adidas' F50 Sala, an indoor soccer sneaker that brings a fresh dose of style to the court with its sleek leather upper and retro-inspired design.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "4487b95a8daa",
+      "title": "Nike Celebrates Lunar New Year 2027 With \"Year of the Goat\" Moon Shoe",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/nike-celebrates-lunar-new-year-2027-with-year-of-the-goat-moon-shoe",
+      "original_publish_time": "2026-12-12T06:00:10+00:00",
+      "scraped_time": "2026-12-12T08:33:48.917198+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "outsole",
+        "sole"
+      ],
+      "relevance_score": 4,
+      "summary": "Name: Nike Moon Shoe “Year of the Goat/Chinese New Year/CNY”Colorway: Multi-colorSKU: JF1981-112, JF1980-660MSRP: TBCRelease Date: February 2027Where to Buy: NikeNike is reaching back to its earliest archives for the 2027 Lunar New Year, prepping a two-piece Nike Moon Shoe collection for February 2027. Originally unveiled in 1972, the legendary silhouette stands as Nike's oldest sneaker and the first model in the brand's history to adopt the signature grid-patterned rubber Waffle outsole, a design that earned its moniker from the lunar crater-like footprints it left behind when running.Updated with modern technology for contemporary wear, the celebratory Chinese New Year pack arrives in two contrasting palettes. The first pair leans into festive heritage with a bold \"Campus Red/Tar Black/B",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "544c9f93b83f",
       "title": "Journeys Parent Genesco Gives Nearly 300 Nashville Elementary School Students New Shoes at Annual Event",
@@ -2182,108 +2225,6 @@
       ],
       "relevance_score": 6,
       "summary": "Name: Free the Youth x Air Jordan 3 RetroColorway: Multi-colorSKU: IU0737-001MSRP: $225 USDRelease Date: January 22, 2027Where to Buy: Free the Youth, Nike SNKRS appFresh off its previous Air Jordan 16 collaboration, Ghanaian streetwear brand Free the Youth is reuniting with Nike to tackle Michael Jordan’s iconic Air Jordan 3 Retro. The sneaker comes fully coated in glossy black patent leather. Iridescent multicolor panels replace the Air Jordan 3’s signature elephant print overlays at the toe and heel, with matching iridescent portions at the eyelets. Crisp white contrast stitching runs throughout the upper, complementing a white tongue and two-tone black-and-white shoelaces.Bold color blocking continues across the midsole and interior. The midsole splits into pink, jade, and chlorophyll ",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "4eea310a8c99",
-      "title": "ReBound partners with Soles4Souls to reuse unsellable clothing and footwear",
-      "source_name": "Textile Today",
-      "source_domain": "textiletoday.com.bd",
-      "source_url": "https://textiletoday.com.bd/rebound-partners-with-soles4souls-to-reuse-unsellable-clothing-and-footwear",
-      "original_publish_time": "2026-12-05T08:20:00+00:00",
-      "scraped_time": "2026-12-05T13:57:16.883458+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear",
-        "sole"
-      ],
-      "relevance_score": 6,
-      "summary": "ReBound Returns has partnered with global footwear and clothing charity Soles4Souls to redirect unsellable returned products toward social programs. The partnership will give brands another option to...",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "f967cc2c434e",
-      "title": "Balkh Shoe Factories Say Afghanistan Self-Sufficient in Footwear Production - TOLOnews",
-      "source_name": "Google News - Shoe Manufacturing",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wU3FINV9HWi1QTXhXVFdsWFlQMWRpRGxnYU5TM1lIX2NoNGdkZGhOWGZ1aENkbnNJLWQ1V1VQUlhhWHZEYUY5Z29IZ3ZJVkd5LTBuMzhCdGJsY0x0aWdv?oc=5",
-      "original_publish_time": "2026-12-05T08:10:48+00:00",
-      "scraped_time": "2026-12-08T00:21:17.636236+00:00",
-      "time_delta_mins": 0,
-      "category": "Manufacturing",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "Balkh Shoe Factories Say Afghanistan Self-Sufficient in Footwear Production TOLOnews",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "de32285320a2",
-      "title": "Nike Lights Up the Hypervenom Phantom RGN in \"Volt Glow\"",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/12/nike-hypervenom-phantom-rgn-volt-glow-ix0123-700-official-images",
-      "original_publish_time": "2026-12-05T06:00:24+00:00",
-      "scraped_time": "2026-12-05T13:53:23.931897+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "boot",
-        "upper"
-      ],
-      "relevance_score": 4,
-      "summary": "Name: Nike Hypervenom Phantom RGN “Volt Glow”Colorway: Volt Glow/BlackSKU: IX0123-700MSRP: $300 USDRelease Date: December 2026Nike is reportedly lining up a \"Volt Glow\" edition of the Hypervenom Phantom RGN. The boot pairs a loud green upper with black accents in a Volt Glow/Black colorway, keeping the high-visibility look the Hypervenom line has been known for since it first hit the pitch.The upper is the main link to the boot's roots. Nike reportedly kept the dimpled NikeSkin construction from the original Hypervenom Phantom, the boot Neymar Jr. wore in its \"Black/Citrus\" debut colorway in 2013. That same colorway kicked off the Hypervenom's comeback in 2025, and the \"Volt Glow\" pair applies the same textured skin to a much brighter base.Underfoot, the build moves forward a generation. I",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "dafa3b8a892e",
-      "title": "Brooks Nader on Christie Brinkley Discovering Her, Her Sisters’ Fashion Influence and the Importance of Shoes: ‘I Feel So Carrie Bradshaw’",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-features/brooks-nader-fnaas-2026-red-carpet-interview-1239480828/",
-      "original_publish_time": "2026-12-05T06:00:00+00:00",
-      "scraped_time": "2026-12-05T13:53:13.402086+00:00",
-      "time_delta_mins": 0,
-      "category": "Trade Data",
-      "brands_mentioned": [
-        "Brooks"
-      ],
-      "keywords_matched": [
-        "footwear",
-        "shoes"
-      ],
-      "relevance_score": 6,
-      "summary": "Nader took home the Style Influencer of the Year Award at the 40th annual Footwear News Achievement Awards. FN caught up with her on the red carpet.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "95d04ae51813",
-      "title": "35th Annual Footwear News Achievement Awards Step Out in Style - Times Square Chronicles",
-      "source_name": "Google News - Footwear Industry",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdUpDUmJrOHZubHpYbjZYUzlyeUozS2wyMjkyX2dJX2RRUFNPN3VHV2VTeDVOWVQ1ZEIwN0NiVzE5dTVSaExRNW5tcmlVb09MVmlLVDlSZjhMNG5tNm9CWTlVUlBaYXRXQWQ1QVhHczY2NlFsYTQyNjczRFVtUnVvNjAxa1pPQXJ3YUducjJB?oc=5",
-      "original_publish_time": "2026-12-05T05:21:19+00:00",
-      "scraped_time": "2026-12-06T19:04:16.800066+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "35th Annual Footwear News Achievement Awards Step Out in Style Times Square Chronicles",
       "ren_take": "",
       "image_url": ""
     }
