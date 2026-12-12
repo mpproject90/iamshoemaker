@@ -1,8 +1,30 @@
 {
-  "last_updated": "2026-12-11T21:42:05.720491+00:00",
-  "total_articles": 114,
-  "sources_checked": 60,
+  "last_updated": "2026-12-12T04:09:00.939734+00:00",
+  "total_articles": 111,
+  "sources_checked": 61,
   "articles": [
+    {
+      "id": "544c9f93b83f",
+      "title": "Journeys Parent Genesco Gives Nearly 300 Nashville Elementary School Students New Shoes at Annual Event",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/genesco-cold-feet-warm-shoes-charity-event-2026-details-1239492789/",
+      "original_publish_time": "2026-12-11T21:51:33+00:00",
+      "scraped_time": "2026-12-12T03:58:11.112443+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Adidas",
+        "New Balance"
+      ],
+      "keywords_matched": [
+        "shoes"
+      ],
+      "relevance_score": 5,
+      "summary": "Each student received a fresh pair of Adidas or New Balance shoes, socks and a backpack.",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "245ff8828813",
       "title": "The Nike Air Force 1 Low Adds “Fiesta” Colors And Jewel Charms",
@@ -2262,88 +2284,6 @@
       ],
       "relevance_score": 3,
       "summary": "35th Annual Footwear News Achievement Awards Step Out in Style Times Square Chronicles",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "018a8a8367ae",
-      "title": "The 15 Most Notable Shoes Revealed at The Running Event 2026",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/sneaker-news/the-running-event-2026-shoe-reveals-1239481044/",
-      "original_publish_time": "2026-12-04T22:09:52+00:00",
-      "scraped_time": "2026-12-04T23:37:58.013492+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "boot",
-        "shoes"
-      ],
-      "relevance_score": 4,
-      "summary": "Including Satisfy's viral cowboy boot running shoe.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "72050f19a8ed",
-      "title": "Chanel Métiers d’Art 2027 Shoes Feature Baroque Design, Animal Prints and More",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-trends/chanel-metiers-dart-2027-shoes-matthieu-blazy-1239479530/",
-      "original_publish_time": "2026-12-04T22:04:56+00:00",
-      "scraped_time": "2026-12-04T23:37:58.015686+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "shoes"
-      ],
-      "relevance_score": 3,
-      "summary": "Matthieu Blazy presented his latest Chanel collection in Rome.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "55ccf0e13d32",
-      "title": "Still Ahead Of Its Time: The Nike Air Foamposite One “Mummy”",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/12/04/nike-air-foamposite-one-mummy/",
-      "original_publish_time": "2026-12-04T22:00:16+00:00",
-      "scraped_time": "2026-12-04T23:38:08.561982+00:00",
-      "time_delta_mins": 0,
-      "category": "Sustainability",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "sneakers"
-      ],
-      "relevance_score": 3,
-      "summary": "Some sneakers become classics because they capture a particular moment in time. Others stay classics because they look like they belong in the future. Designed... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Still Ahead Of Its Time: The Nike Air Foamposite One \"Mummy\" appeared first on Sneaker News . The post Still Ahead Of Its Time: The Nike Air Foamposite One “Mummy” appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "e105abcf72cb",
-      "title": "McQueen Reveals New Creative Director & Prada Group Rebrands to 1913 Group in This Week's Top Fashion News",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/12/mcqueen-chanel-saint-lauren-levis-prada-ishowspeed-virgil-ablog-surpreme",
-      "original_publish_time": "2026-12-04T21:46:36+00:00",
-      "scraped_time": "2026-12-04T23:38:08.444515+00:00",
-      "time_delta_mins": 0,
-      "category": "Quality",
-      "brands_mentioned": [
-        "Alexander McQueen",
-        "Prada"
-      ],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 4,
-      "summary": "SummaryAlexander McQueen hired Virginia Burlina as its new Creative Director; Prada Group rebranded as the 1913 Group.Levi's confirmed its Saint Laurent 501s at the BoF Voices summit, while Supreme and the Virgil Abloh Foundation reissued the Pan-African Flag Box Logo design.Chanel's Matthieu Blazy won Designer of the Year at the Fashion Awards, and IShowSpeed launched his own footwear line Balun.Alexander McQueen Taps Virginia Burlina as Creative DirectorKering wasted little time filling the top job at Alexander McQueen, announcing Virginia Burlina less than two months after Seán McGirr's October exit. An Antwerp Royal Academy graduate, Burlina arrives from Maison Margiela, where she has led men's and women's design since October 2025, following stints at Loewe, Acne Studios, Burberry, an",
       "ren_take": "",
       "image_url": ""
     }
