@@ -1,8 +1,51 @@
 {
-  "last_updated": "2026-12-13T10:06:26.139683+00:00",
+  "last_updated": "2026-12-13T19:45:34.635600+00:00",
   "total_articles": 113,
   "sources_checked": 60,
   "articles": [
+    {
+      "id": "d6d3c67d34b0",
+      "title": "Ben-G’s Chocolate Nike AF1 Skate Shoes Are Just as Sweet Without the Logo",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/ben-g-nike-sb-air-force-1-light-chocolate/",
+      "original_publish_time": "2026-12-13T19:20:46+00:00",
+      "scraped_time": "2026-12-13T19:38:29.246401+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "shoes"
+      ],
+      "relevance_score": 5,
+      "summary": "Nike SB releases Ben-G's unbranded Air Force 1 Low \"Light Chocolate\" skate shoes. Spoiler: they still hit sans logo.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "bfc48d227941",
+      "title": "Nike’s Iconic Air Jordans Are Swooshless “Bottega” Sneakers Now",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/jordan-1-low-method-of-make-black/",
+      "original_publish_time": "2026-12-13T18:42:34+00:00",
+      "scraped_time": "2026-12-13T19:38:29.246884+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Nike",
+        "Jordan"
+      ],
+      "keywords_matched": [
+        "sneakers"
+      ],
+      "relevance_score": 7,
+      "summary": "The new woven leather Method of Make Jordan 1 Low sneaker gets two new colorways, including an all-black option.",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "d33c52cba605",
       "title": "SATISFY Unveils Western-Inspired Road Runner, TheROADIE",
@@ -2283,47 +2326,6 @@
       ],
       "relevance_score": 5,
       "summary": "Joe Freshgoods reveals his latest New Balance 990v3 sneaker \"Uniform Clothes\" collaboration, which includes a full-denim dad shoe.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "8b188cfacd38",
-      "title": "Will Your Holiday Sneakers Cost More? JD Sports CEO Says Brands Are Eating Tariffs for Now - Nike (NYSE:N - Benzinga",
-      "source_name": "Google News - Sneaker Brand",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcWdoSGxIS09FU1IzT3Z5ZkVBOW5aTEpqZ28zX0NUZ1p3Y3IzUm5ISkVyRlZfYnFhZmhfY0lzNHNvcTEwdmoyMXpwdVpFUkpvWGtYSDctUlU4QzNGWUllR0VNU2NSeU9oQXRreFpXSFM0aGJvZ2l2Tlg4S3l6VHJCNEtMVHZSZnVhYmItZTdSQzRnamN6MjFKVzl0SnA3NmFOODg0WTJZRVc4TTEwS1MtQS12eUk5bVVTc0RHVXFIclg4Qy1ycXNGeHREbzg3S2ozU1NOSGpEZGFQTUlYMFNn?oc=5",
-      "original_publish_time": "2026-12-06T19:00:07+00:00",
-      "scraped_time": "2026-12-06T23:03:43.175057+00:00",
-      "time_delta_mins": 0,
-      "category": "Trade Data",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "sneakers"
-      ],
-      "relevance_score": 5,
-      "summary": "Will Your Holiday Sneakers Cost More? JD Sports CEO Says Brands Are Eating Tariffs for Now - Nike (NYSE:N Benzinga",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "f7925d92f3a3",
-      "title": "Nike's Gorpy Winterized Air Jordans Thrive in Bad Weather",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/jordan-1-element-low-gore-tex-dark-obsidian/",
-      "original_publish_time": "2026-12-06T18:01:17+00:00",
-      "scraped_time": "2026-12-06T19:07:52.543991+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Nike",
-        "Jordan"
-      ],
-      "keywords_matched": [],
-      "relevance_score": 4,
-      "summary": "The winter-ready Air Jordan 1 Element Low GORE-TEX sneaker lands in a new \"Dark Obsidian\" colorway just in time for the cold weather.",
       "ren_take": "",
       "image_url": ""
     }
