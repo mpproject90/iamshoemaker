@@ -1,8 +1,31 @@
 {
-  "last_updated": "2026-12-13T02:45:25.787286+00:00",
-  "total_articles": 109,
+  "last_updated": "2026-12-13T06:53:33.587305+00:00",
+  "total_articles": 111,
   "sources_checked": 60,
   "articles": [
+    {
+      "id": "a849a6f774df",
+      "title": "NOCTA and Nike Revive the Air Max BW in \"Black\" for Spring 2027",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/drake-nocta-nike-air-max-bw-black-iw7854-001-first-look-release-info",
+      "original_publish_time": "2026-12-13T03:19:28+00:00",
+      "scraped_time": "2026-12-13T06:43:01.248766+00:00",
+      "time_delta_mins": 0,
+      "category": "Quality",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "insole",
+        "sole",
+        "upper"
+      ],
+      "relevance_score": 5,
+      "summary": "Summary Drake’s NOCTA imprint and Nike are teaming up to revive the 1991 Air Max BW silhouette in a \"Black\" colorwayConstructed with a black leather upper and contrasting White Swooshes, the pair swaps standard Air Max heel lettering for NOCTA branding alongside Metallic Silver insolesPriced at $150 USD, the NOCTA x Nike Air Max BW \"Black\" is expected to release in Spring 2027 Name: NOCTA x Nike Air Max BW \"Black\"Colorway: Black/White-Cobalt Tint-Metallic SilverSKU: IW7854-001MSRP: $150 USDRelease Date: Spring 2027Where to Buy: NikeNOCTA and Nike are joining forces to bring back the NOCTA x Nike Air Max BW \"Black\" in Spring 2027. Marking Drake’s first collaborative take on the 1991 running silhouette, the release shifts away from the imprint’s usual focus on new designs and basketball-insp",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "44e5446602cc",
       "title": "Bottega-Style Woven Uppers Land On The Air Jordan 1 Low Method Of Make V4",
@@ -519,6 +542,25 @@
       ],
       "relevance_score": 3,
       "summary": "Summary Nike has previewed a new Air Force 1 \"Knicks Scarface\" colorway split down the middle in New York Knicks blue and orangeDeparting from championship pairs stamped with Nike NYC branding, the sneaker features classic Nike Air tongue tags, black laces, and a black sole unitPart of the Swoosh's hyper-local product strategy, the pair is expected to arrive in 2027 via Nike's Sportswear roster Nike has previewed the Air Force 1 Low \"Knicks Scarface\", a split-toned iteration of the classic low-top paying tribute to the New York Knicks' championship triumph. Unveiled during a product preview in New York City, the sneaker channels the memorable split aesthetic of the original \"Scarface\" Air Force 1 through Gotham's signature blue and orange palette.Following the recent return of the split mo",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "95d04ae51813",
+      "title": "35th Annual Footwear News Achievement Awards Step Out in Style - Times Square Chronicles",
+      "source_name": "Google News - Footwear Industry",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdUpDUmJrOHZubHpYbjZYUzlyeUozS2wyMjkyX2dJX2RRUFNPN3VHV2VTeDVOWVQ1ZEIwN0NiVzE5dTVSaExRNW5tcmlVb09MVmlLVDlSZjhMNG5tNm9CWTlVUlBaYXRXQWQ1QVhHczY2NlFsYTQyNjczRFVtUnVvNjAxa1pPQXJ3YUducjJB?oc=5",
+      "original_publish_time": "2026-12-11T05:30:39+00:00",
+      "scraped_time": "2026-12-13T06:43:12.016797+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "35th Annual Footwear News Achievement Awards Step Out in Style Times Square Chronicles",
       "ren_take": "",
       "image_url": ""
     },
