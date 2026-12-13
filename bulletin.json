@@ -1,6 +1,107 @@
 {
-  "last_updated": "2026-12-06T16:53:34.176358+00:00",
+  "last_updated": "2026-12-13T23:34:18.745713+00:00",
   "bulletins": [
+    {
+      "id": "wk50-2026",
+      "week_number": 50,
+      "year": 2026,
+      "date_from": "2026-12-07",
+      "date_to": "2026-12-13",
+      "published": "2026-12-13T23:34:18.745157+00:00",
+      "intro": "Week 50 closes out the year with a market still chasing material novelty — hairy suedes, woven leathers, exotic prints — while the structural pressures underneath remain unresolved. Italian labor negotiations and persistent texture-driven product cycles signal that both the cost floor and the complexity ceiling are rising simultaneously. This is a week that rewards those who read material trends not as aesthetics but as sourcing decisions.",
+      "articles": [
+        {
+          "title": "From New Balance to Nike, the Seven Best Sneakers to Cop This Week",
+          "source_name": "Highsnobiety",
+          "source_url": "https://www.highsnobiety.com/p/sneaker-releases-2026-december-week-2/",
+          "category": "Retail",
+          "relevance_score": 8,
+          "original_publish_time": "2026-12-09T16:25:39+00:00",
+          "misaki_take": "The clustering of technical-heritage silhouettes — Salomon trail, On clog — in a single week's roundup confirms that multi-terrain functionality is now a baseline expectation, not a category distinction. Brands sourcing these constructions are facing compounded FOB complexity: mixed outsole tooling, varied upper materials, and limited factory pools capable of handling all of it under one roof."
+        },
+        {
+          "title": "Nike’s Beautifully Rugged Air Force 1 Thinks It's a Winter Boot",
+          "source_name": "Highsnobiety",
+          "source_url": "https://www.highsnobiety.com/p/nike-air-force-1-olive-flak/",
+          "category": "Retail",
+          "relevance_score": 8,
+          "original_publish_time": "2026-12-08T21:18:08+00:00",
+          "misaki_take": ""
+        },
+        {
+          "title": "Give Your Footwear Game the Dr. Martens Treatment This Holiday Season",
+          "source_name": "Hypebeast",
+          "source_url": "https://hypebeast.com/2026/12/dr-martens-hypebeast-gift-guide-2026",
+          "category": "Leather",
+          "relevance_score": 8,
+          "original_publish_time": "2026-12-07T17:35:08+00:00",
+          "misaki_take": "Dr. Martens leaning into its core leather silhouettes for holiday is a defensible strategy for a brand still managing the hangover from its over-distribution correction, but it is not a growth lever. The more important signal is whether these units are moving at full price — that tells you whether the brand's equity recovery has translated into genuine consumer demand or is still dependent on promotional support."
+        },
+        {
+          "title": "Nike’s Iconic Air Jordans Are Swooshless “Bottega” Sneakers Now",
+          "source_name": "Highsnobiety",
+          "source_url": "https://www.highsnobiety.com/p/jordan-1-low-method-of-make-black/",
+          "category": "Leather",
+          "relevance_score": 7,
+          "original_publish_time": "2026-12-13T18:42:34+00:00",
+          "misaki_take": ""
+        },
+        {
+          "title": "This Air Force 1 Has a... Hairy Midsole",
+          "source_name": "Highsnobiety",
+          "source_url": "https://www.highsnobiety.com/p/nike-air-force-1-pitch-blue-hairy-suede/",
+          "category": "Leather",
+          "relevance_score": 7,
+          "original_publish_time": "2026-12-08T11:33:00+00:00",
+          "misaki_take": "Hairy suede on an upper is a known material-handling challenge; placing texture treatment on a midsole surface introduces an entirely different durability and bonding protocol that most standard EVA assembly lines are not set up to manage. If this construction moves beyond limited edition into broader runs, expect Nike to need dedicated line time at tier-one partners, which has downstream effects on capacity availability for other brands sharing those factories."
+        },
+        {
+          "title": "Snakeskin Uppers Wrap The New Balance 1890A “Pink Eraser”",
+          "source_name": "Sneaker News",
+          "source_url": "https://sneakernews.com/2026/12/12/new-balance-1890a-pink-eraser-u18901xr/",
+          "category": "Leather",
+          "relevance_score": 6,
+          "original_publish_time": "2026-12-12T21:00:02+00:00",
+          "misaki_take": ""
+        },
+        {
+          "title": "Footwear sector: a pay rise of 210 euros has been requested for the renewal of the expiring contract - Il Sole 24 ORE",
+          "source_name": "Google News - Footwear Industry",
+          "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS0dpMXdXaHhLSk5Wd2I5SEFYekpmeHFyV3VSQ1YzVEJPM3FyNV9aejYtUjFXLWFYOFNpamRlNXUtNFBuOU0weHpfTC1ZY0VqN2xhSGFnTEhRV3c5c2FvNHdpZXFGN0Yzd3MwbGs5MjQ4MWd2MVR0b2ctUU1JZ2ticHl3b0lITjVSc3Y2VktCSWZENWtnc29mT2xUaXpkSTFQaFljN2ptTUdlWTZ6?oc=5",
+          "category": "Retail",
+          "relevance_score": 6,
+          "original_publish_time": "2026-12-11T19:05:58+00:00",
+          "misaki_take": "A 210-euro monthly wage increase request in the Italian footwear sector is structurally significant: Italian manufacturing already operates at a cost premium that brands absorb in exchange for craftsmanship positioning, and any further labor cost escalation will force a direct renegotiation of FOB agreements on Made-in-Italy product. Brands that have been using Italian origin as a margin justification without a genuine quality or supply chain rationale will face the hardest choices when these contracts close."
+        },
+        {
+          "title": "A$AP Rocky Makes the Black Cat Lucky With the PUMA Straycat",
+          "source_name": "Hypebeast",
+          "source_url": "https://hypebeast.com/2026/12/asap-rocky-puma-straycat-drop-2-406724-03-release-info",
+          "category": "Sustainability",
+          "relevance_score": 6,
+          "original_publish_time": "2026-12-11T08:30:50+00:00",
+          "misaki_take": "The Straycat's second drop leaning into technical upgrades rather than pure colorway variation suggests PUMA and Rocky are attempting to build genuine product credibility rather than exhaust the collab halo quickly — a smarter long-cycle strategy than most celebrity partnerships execute. From a sourcing standpoint, the trail-construction complexity at a $150 retail price point puts real pressure on the FOB target; watch whether future drops hold that retail or creep upward as material specs deepen."
+        },
+        {
+          "title": "DC Shoes Partners With Sony Pictures on Jumanji Footwear",
+          "source_name": "Footwear News",
+          "source_url": "https://wwd.com/footwear-news/shoe-industry-news/jumanji-open-world-footwear-dc-shoes-skateboarding-1239484385/",
+          "category": "Retail",
+          "relevance_score": 6,
+          "original_publish_time": "2026-12-10T13:00:00+00:00",
+          "misaki_take": ""
+        },
+        {
+          "title": "Hanwag and JJJJound Unveil Their First Collaborative Lhasa II Hiking Boot",
+          "source_name": "Hypebeast",
+          "source_url": "https://hypebeast.com/2026/12/jjjjound-hanwag-lhasa-ii-debut-collaborative-boot-black-release-info",
+          "category": "Leather",
+          "relevance_score": 6,
+          "original_publish_time": "2026-12-09T09:59:07+00:00",
+          "misaki_take": "Yak leather, chromium-free lining, and Vibram AW Integral in a European-constructed boot is a materials specification that tells you exactly who Hanwag is positioning against — and it is not the mass outdoor market. JJJJound's curation credibility gives this construction access to a design-literate consumer who will pay for provenance, which is precisely the audience that validates the cost structure of European production without requiring volume to justify it."
+        }
+      ]
+    },
     {
       "id": "wk49-2026",
       "week_number": 49,
@@ -907,107 +1008,6 @@
           "relevance_score": 6,
           "original_publish_time": "2026-10-04T23:04:26+00:00",
           "misaki_take": "Manufacturer profiles in trade publications are rarely editorial — they are visibility investments in a sourcing environment where brand executives are actively auditing their factory networks for ethical compliance and production capability depth. Carité's participation in the FAIST platform suggests they are competing for mid-to-premium European brand business where factory storytelling is part of the vendor qualification process."
-        }
-      ]
-    },
-    {
-      "id": "wk40-2026",
-      "week_number": 40,
-      "year": 2026,
-      "date_from": "2026-09-28",
-      "date_to": "2026-10-04",
-      "published": "2026-10-04T13:48:49.889506+00:00",
-      "intro": "Week 40 arrives with Nike's Q1 miss casting a long shadow across the sector, while the broader market continues its drift toward heritage silhouettes, material storytelling, and collaboration as brand strategy. The tension between softening financials and accelerating product activity is one I have watched cycle through this industry before — and it rarely resolves quietly.",
-      "articles": [
-        {
-          "title": "Sole Food: Why Are We So Obsessed With Shoes Named After Food?",
-          "source_name": "Highsnobiety",
-          "source_url": "https://www.highsnobiety.com/p/food-sneakers-2026/",
-          "category": "Retail",
-          "relevance_score": 9,
-          "original_publish_time": "2026-10-02T17:33:00+00:00",
-          "misaki_take": "Food-themed IP collaborations compress development timelines and licensing costs while delivering immediate cultural legibility — a practical shortcut when marketing budgets are under pressure. For sourcing teams, the risk is that novelty-driven SKU proliferation strains supplier flexibility and inflates per-unit sampling costs on short-run colorways."
-        },
-        {
-          "title": "Dr. Martens Is Putting More Sole (and Soul) Into Fall Footwear",
-          "source_name": "Highsnobiety",
-          "source_url": "https://www.highsnobiety.com/p/dr-martens-with-soles-bouncing-best-picks/",
-          "category": "Leather",
-          "relevance_score": 8,
-          "original_publish_time": "2026-10-02T14:04:14+00:00",
-          "misaki_take": "Crazy Horse leather commands a premium at the tannery level and requires controlled finishing environments that not every factory in their supply chain can consistently execute — so leaning into it for fall signals confidence in their tier-one supplier relationships after a turbulent two years. Operationally, this is also a margin defense play: premium material storytelling justifies MSRP protection in a promotional retail environment."
-        },
-        {
-          "title": "Danner and MIYAGIHIDETAKA Announce First Collaboration",
-          "source_name": "Hypebeast",
-          "source_url": "https://hypebeast.com/2026/10/danner-miyagihidetaka-first-collabo-release-info",
-          "category": "Leather",
-          "relevance_score": 7,
-          "original_publish_time": "2026-10-02T06:52:15+00:00",
-          "misaki_take": "Danner's Vibram outsole legacy gives this collaboration a functional credibility that most fashion-brand boot crossovers cannot claim, which matters when the end consumer is being asked to pay heritage-tier pricing. The Western embroidery detailing will be the sourcing pressure point — domestic embroidery capacity at that quality level is constrained, and outsourcing it offshore risks the authenticity narrative the whole project depends on."
-        },
-        {
-          "title": "ASICS Debuts the GEL-TRANSCEND FJ in two Earthy Hues",
-          "source_name": "Hypebeast",
-          "source_url": "https://hypebeast.com/2026/9/asics-gel-transcend-fj-1203b050-300-ash-green-graphite-grey-1203b050-200-black-coffee-graphite-grey-release-info",
-          "category": "Leather",
-          "relevance_score": 7,
-          "original_publish_time": "2026-09-30T09:14:11+00:00",
-          "misaki_take": "Archive-mining as a design strategy reduces ASICS' NPI risk significantly — last construction validation is largely done, tooling amortization is historical, and the brand equity is pre-built. The earthy colorway direction also reads as a deliberate hedge toward the lifestyle channel without cannibalizing performance SKUs, a balance ASICS has historically struggled to calibrate."
-        },
-        {
-          "title": "From adidas to New Balance, the Seven Best Sneakers to Cop This Week",
-          "source_name": "Highsnobiety",
-          "source_url": "https://www.highsnobiety.com/p/sneaker-releases-2026-october-week-1/",
-          "category": "Retail",
-          "relevance_score": 7,
-          "original_publish_time": "2026-09-29T14:02:57+00:00",
-          "misaki_take": "The sustained volume of weekly release activity from both adidas and New Balance reflects healthy futures order books but also continued pressure on 3PL and DTC fulfillment infrastructure heading into Q4 peak. Brands running this cadence without adequate DC buffer stock discipline will see fill-rate erosion by mid-October."
-        },
-        {
-          "title": "A.P.C. and Clarks Originals Unveil Collaborative Desert Boot and Weaver Styles",
-          "source_name": "Hypebeast",
-          "source_url": "https://hypebeast.com/2026/9/a-p-c-clarks-originals-collabo-shoes-release-info",
-          "category": "Leather",
-          "relevance_score": 7,
-          "original_publish_time": "2026-09-28T00:52:03+00:00",
-          "misaki_take": "Clarks' decision to center this collaboration on the Desert Boot and Weaver — both crepe-soled, both full-grain or suede upper constructions — keeps manufacturing complexity low while maximizing the story of material aging, which is an honest selling point that doesn't require spec inflation. The 2027 Weaver anniversary timing suggests this is the opening move of a longer campaign, and smart sourcing teams at Clarks will already be reserving crepe sole capacity."
-        },
-        {
-          "title": "Nike’s Weak First Quarter Report Ripples Across Footwear Sector",
-          "source_name": "Footwear News",
-          "source_url": "https://wwd.com/footwear-news/shoe-industry-news/nike-shares-shoe-brands-retailers-first-quarter-report-1239304408/",
-          "category": "Supply Chain",
-          "relevance_score": 6,
-          "original_publish_time": "2026-10-02T16:09:43+00:00",
-          "misaki_take": ""
-        },
-        {
-          "title": "Saucony Merges Cowboy Boot Detailing With Futuristic Accents to Slate of New Sneakers",
-          "source_name": "Footwear News",
-          "source_url": "https://wwd.com/footwear-news/sneaker-news/saucony-space-cowboy-sneaker-pack-release-date-1239304217/",
-          "category": "Retail",
-          "relevance_score": 6,
-          "original_publish_time": "2026-10-02T13:41:17+00:00",
-          "misaki_take": ""
-        },
-        {
-          "title": "UITIC 2027 Congress to explore the future of the footwear industry - World Footwear",
-          "source_name": "Google News - Footwear Industry",
-          "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1U5b2dJVXBoZ3RyejVBeGhNb09HQms2WkYtZDFhcGcxTHNORDBRc0NLNS1QNmRHRUNRLUNZa0lIeGpTTjJUR3dqV01UaVNOdkwzZlFUWXlWZThhaTV2Vlp1ZmV4NTR0M1pQc2EtX1Vka25SdGVxRDNyUlpuaWpwM1E4MGtybVJQejZDeFpjdmFVVTZORXlxY1FyTVo0LUV3c3RlZHRLdjlwVm1SRl9vcjNn?oc=5",
-          "category": "Retail",
-          "relevance_score": 6,
-          "original_publish_time": "2026-10-02T07:17:28+00:00",
-          "misaki_take": "UITIC congresses tend to crystallize where industry consensus is forming on technology adoption — automation, material traceability, and circular manufacturing have dominated the last two cycles and will almost certainly anchor 2027's agenda. Brands and manufacturers who send operational leadership rather than just communications staff consistently extract more actionable intelligence from these forums."
-        },
-        {
-          "title": "Tyler, the Creator and Converse GOLF le FLEUR* Tease Collaborative 1908 Bronco Boot Low in Three New Colorways",
-          "source_name": "Hypebeast",
-          "source_url": "https://hypebeast.com/2026/10/tyler-the-creator-converse-golf-le-fleurtease-collaborative-1908-bronco-boot-low-three-new-colorways-black-green-yellow-news",
-          "category": "Leather",
-          "relevance_score": 6,
-          "original_publish_time": "2026-10-02T03:38:10+00:00",
-          "misaki_take": "Three simultaneous colorways in black leather, green leather, and yellow suede suggests Converse is managing this drop with differentiated channel allocation — the suede SKU almost certainly carries a tighter production run and will move through premium boutique distribution. Early overseas listings before official announcement is a supply chain leak pattern that erodes scarcity premiums and should be a conversation happening between Converse's brand protection and logistics teams right now."
         }
       ]
     }
