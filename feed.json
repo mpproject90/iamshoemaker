@@ -1,8 +1,197 @@
 {
-  "last_updated": "2026-12-14T10:47:59.111193+00:00",
-  "total_articles": 115,
+  "last_updated": "2026-12-14T22:00:40.843251+00:00",
+  "total_articles": 116,
   "sources_checked": 60,
   "articles": [
+    {
+      "id": "7467db097ec5",
+      "title": "Nike’s Netted Air Jordan Is a Techy Catch",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/jordan-1-low-light-army/",
+      "original_publish_time": "2026-12-14T21:30:07+00:00",
+      "scraped_time": "2026-12-14T21:49:07.246043+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike",
+        "Jordan"
+      ],
+      "keywords_matched": [],
+      "relevance_score": 5,
+      "summary": "The Air Jordan 1 Low gets a Flight Tech makeover, complete with netted underlays & a rugged \"Light Army\" colorway.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "3b94e22aef0d",
+      "title": "Lil Uzi Vert’s Debut Vans Capsule Brings His Love of Pink to Two Classic Sneakers",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/sneaker-news/lil-uzi-vert-vans-authentic-old-skool-release-date-1239497221/",
+      "original_publish_time": "2026-12-14T20:20:40+00:00",
+      "scraped_time": "2026-12-14T21:45:31.993052+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Vans"
+      ],
+      "keywords_matched": [
+        "hide",
+        "sneakers",
+        "upper"
+      ],
+      "relevance_score": 7,
+      "summary": "A woven upper and cowhide accents come to the Authentic and Old Skool, respectively.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "12b19ec250ba",
+      "title": "How Urban Outfitters Is Attracting New Footwear Fans With Adidas Originals Relaunch and More Gen Z-centric Moves",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-features/urban-outfitters-adidas-originals-relaunch-interview-1239497732/",
+      "original_publish_time": "2026-12-14T20:19:31+00:00",
+      "scraped_time": "2026-12-14T21:45:31.994854+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [
+        "Adidas"
+      ],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 5,
+      "summary": "The Samba OG, Handball Spezial, Tokyo and Taekwondo models are all performing well.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "1bad5174b361",
+      "title": "Nike Turned the AF1 Into the Ultimate Winter Boot (Again)",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/nike-lunar-force-1-boots-black/",
+      "original_publish_time": "2026-12-14T19:53:55+00:00",
+      "scraped_time": "2026-12-14T21:49:07.246951+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "boot"
+      ],
+      "relevance_score": 5,
+      "summary": "Nike's Lunar Force 1, the brand's winterized Air Force 1 boot, returns to the streets in the classic \"Black/Gum\" colorway.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "38eda9236751",
+      "title": "Invincible’s Third Vans Collab Brings Paint Streaks And Distressed Uppers",
+      "source_name": "Sneaker News",
+      "source_domain": "sneakernews.com",
+      "source_url": "https://sneakernews.com/2026/12/14/invincible-vans-authentic-crash-work/",
+      "original_publish_time": "2026-12-14T17:00:30+00:00",
+      "scraped_time": "2026-12-14T21:45:42.587712+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Vans"
+      ],
+      "keywords_matched": [
+        "upper"
+      ],
+      "relevance_score": 5,
+      "summary": "By this point, you know that Vans is on a real heater, but that might not even be the word to describe their recent efforts... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Invincible’s Third Vans Collab Brings Paint Streaks And Distressed Uppers appeared first on Sneaker News . The post Invincible’s Third Vans Collab Brings Paint Streaks And Distressed Uppers appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "f400aaaa095f",
+      "title": "Devin Booker Debuts The Nike Book 3 “Sun” In-Game",
+      "source_name": "Sneaker News",
+      "source_domain": "sneakernews.com",
+      "source_url": "https://sneakernews.com/2026/12/14/nike-book-3-sun-debut/",
+      "original_publish_time": "2026-12-14T16:30:57+00:00",
+      "scraped_time": "2026-12-14T21:45:42.589129+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "shoes"
+      ],
+      "relevance_score": 3,
+      "summary": "It’s a beautiful and natural thing when signature basketball shoes prioritize colorways relevant to their player’s team, and Devin Booker’s line, now approaching its third... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Devin Booker Debuts The Nike Book 3 “Sun” In-Game appeared first on Sneaker News . The post Devin Booker Debuts The Nike Book 3 “Sun” In-Game appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "faac1847520d",
+      "title": "Air Jordan 1 Retro High OG “Smoke Grey” Arrives On December 26th",
+      "source_name": "Sneaker News",
+      "source_domain": "sneakernews.com",
+      "source_url": "https://sneakernews.com/2026/12/14/air-jordan-1-retro-high-og-smoke-grey-ix6373-005/",
+      "original_publish_time": "2026-12-14T16:00:59+00:00",
+      "scraped_time": "2026-12-14T21:45:42.590351+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [
+        "Nike",
+        "Jordan"
+      ],
+      "keywords_matched": [],
+      "relevance_score": 3,
+      "summary": "It’s officially “trimming the fat” time for Nike, Inc. Likely spurred by a real stock price decline, Nike has ramped up their public comments and... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Air Jordan 1 Retro High OG “Smoke Grey” Arrives On December 26th appeared first on Sneaker News . The post Air Jordan 1 Retro High OG “Smoke Grey” Arrives On December 26th appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "4829a25a3001",
+      "title": "India-Canada trade deal: Leather, footwear exporters eye ten-fold growth to $500 million - The Financial Express",
+      "source_name": "Google News - Leather Industry",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPejlBWkhLeS1nQkYtYUIxSWFRSzRKMnhTUjdnZUozUnpnTlJqTEloRU5vV29nRTJEbUwtZTJpV3VHZUR0dGdja2lhYmptOFBkZlF6WldWc2MyRU1TVXdLTm9td01idDVGU1JWbVBYeGNZQ1JzN0M2eDBmME41bElaNEZpNmdURmcxRFVnbkpJSDhod051OGd4Y0MxT3RvcjFQUXJyVk1uYVU3aFNZVzNKX1dvR3FiTG54cURWNTRfeHF1dFdic2lITnZqdjN4VzE5UXlSZ3BBU18wZ9IB4AFBVV95cUxNLTgzLWpSOVVLa2dMT2lLUXV6bHhMaTMwSE85dkQyWXBDTU9oZG9NWlRtZWxsNEp4Q0V0UkZac0FOQ0VZMGR6dzEzWmhQeTBGTkpfa05fclJxTGtpOWN6NndVbFM4MURLYkhFUTE0eFdOSzJodzhGLWt4U3IxV3RDZnN6bFVNOENNZ011OHRCYkhlMXQtcElxVTJPWmtDOUFTckd3aWZuTElLNVktazI4VEFtUXhORDdqeWxkSW9fNUNHUEg3WmstWWJjUkphYTI3bkNVWGxqeWMwLTdtTFRYVw?oc=5",
+      "original_publish_time": "2026-12-14T12:15:52+00:00",
+      "scraped_time": "2026-12-14T21:45:55.490607+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "India-Canada trade deal: Leather, footwear exporters eye ten-fold growth to $500 million The Financial Express",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "9eb45ef693c8",
+      "title": "Bodega and KEEN's UNEEK Moc Mule Is an All-Leather Slip-On Built for Long Days",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/bodega-keen-uneek-moc-mule-1033926-release-info",
+      "original_publish_time": "2026-12-14T10:40:10+00:00",
+      "scraped_time": "2026-12-14T21:45:42.434097+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Keen"
+      ],
+      "keywords_matched": [
+        "insole",
+        "sole",
+        "upper"
+      ],
+      "relevance_score": 5,
+      "summary": "Name: Bodega x KEEN UNEEK Moc MuleColorway: Sycamore/Black GreenSKU: 1033926MSRP: $195 USDRelease Date: Available now (Bodega), December 17 (KEEN)Where to Buy: Bodega, KEENBodega and KEEN have joined forces on the UNEEK Moc Mule, a slip-on that puts comfort tech under a premium leather build. The collaboration keeps the mule's easy, backless silhouette and adds a contoured fit and grippier sole, so it works for more than quick errands.Leather runs through the entire shoe, from the upper to the lining, and it comes from LWG-certified sources. An Eco Anti-Odor treatment keeps the interior fresh over long wear, and the slip-on design lets you step in and go without fussing with laces or straps.The comfort details are packed into the footbed. A leather-wrapped insole sits on top of KEEN. CURVE",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "3c74a6dfac7e",
       "title": "New Balance Dresses Kawhi Leonard’s Kawhi 5 in Signature \"Slate Grey\"",
@@ -420,6 +609,26 @@
       ],
       "relevance_score": 3,
       "summary": "Few sneaker materials give an elevated impression quite like ostrich skin, a texture that recalls fine leather goods and has been a frequent guest on... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Ostrich Skin Leather Wraps The Nike Air Force 1 Low appeared first on Sneaker News . The post Ostrich Skin Leather Wraps The Nike Air Force 1 Low appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "675d831a7a8c",
+      "title": "India’s leather exports fall 2.11%, non-leather footwear shines - India Business Trade",
+      "source_name": "Google News - Leather Industry",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORXFjbzk3NXJoVzlnV2NkQ3dmN3AtN2haQUdRZHZvNzJTRWZpVk5UVTE0TFEyWDAtNGUwdkRuTlBXUF9YSkF5elY2SXBUOTgzOUh1UHpkZ0I0amppaEI0ZzVpY29HbjFaVk1meHBuaFljQmR2Q29JQ05IUlRSdW4xRTRhYzdvaG9MRDdyNzE1MDNRLXJvM0pLbTVn?oc=5",
+      "original_publish_time": "2026-12-12T10:56:18+00:00",
+      "scraped_time": "2026-12-14T21:45:55.495806+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear",
+        "leather exports"
+      ],
+      "relevance_score": 6,
+      "summary": "India’s leather exports fall 2.11%, non-leather footwear shines India Business Trade",
       "ren_take": "",
       "image_url": ""
     },
@@ -2186,190 +2395,6 @@
       "keywords_matched": [],
       "relevance_score": 3,
       "summary": "adidas' Formotion F50 Loafer era continues with a clean all-black release. Here's everything on the Three Stripes' New Balance-y sneaker-loafer.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "d0a16b070e61",
-      "title": "Fragment Design Brings Subtle Branding To Two Timberland Silhouettes",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/12/07/fragment-design-timberland-release-date/",
-      "original_publish_time": "2026-12-07T22:00:11+00:00",
-      "scraped_time": "2026-12-08T00:20:55.430751+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [
-        "Nike",
-        "Timberland"
-      ],
-      "keywords_matched": [],
-      "relevance_score": 3,
-      "summary": "It has been an extremely busy year for Hiroshi Fujiwara and Fragment Design. Beyond their always-sturdy relationship with Nike, Inc., fleshed out via the Liquid... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Fragment Design Brings Subtle Branding To Two Timberland Silhouettes appeared first on Sneaker News . The post Fragment Design Brings Subtle Branding To Two Timberland Silhouettes appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "2613ec7305a6",
-      "title": "Avirex Brings Graphic Uppers To The adidas BW Army",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/12/07/avirex-adidas-bw-army-lb0874/",
-      "original_publish_time": "2026-12-07T21:00:08+00:00",
-      "scraped_time": "2026-12-08T00:20:55.432436+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Adidas"
-      ],
-      "keywords_matched": [
-        "upper"
-      ],
-      "relevance_score": 5,
-      "summary": "The adidas BW Army aka “German Army Trainer” has routinely found itself in the world of luxury, due in no small part to names like... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Avirex Brings Graphic Uppers To The adidas BW Army appeared first on Sneaker News . The post Avirex Brings Graphic Uppers To The adidas BW Army appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "02522e3816c0",
-      "title": "The adidas Harden Vol. 11 “Triple Black” Is Hiding Reflective Siding",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/12/07/adidas-harden-vol-11-triple-black-hq3095/",
-      "original_publish_time": "2026-12-07T19:30:05+00:00",
-      "scraped_time": "2026-12-08T00:20:55.434600+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Adidas"
-      ],
-      "keywords_matched": [
-        "shoes"
-      ],
-      "relevance_score": 3,
-      "summary": "James Harden has officially crossed the double-digit threshold, just one of a select few adidas Basketball athletes to drop ten or more signature shoes with... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post The adidas Harden Vol. 11 \"Triple Black\" Is Hiding Reflective Siding appeared first on Sneaker News . The post The adidas Harden Vol. 11 “Triple Black” Is Hiding Reflective Siding appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "4682dd0e23b7",
-      "title": "Zendaya Gets Edgy in Berlin With Custom Christian Louboutin Thigh-high Boots",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-trends/zendaya-christian-louboutin-custom-boots-givenchy-dune-1239483892/",
-      "original_publish_time": "2026-12-07T18:39:55+00:00",
-      "scraped_time": "2026-12-08T00:20:44.946028+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Louboutin"
-      ],
-      "keywords_matched": [
-        "boot"
-      ],
-      "relevance_score": 5,
-      "summary": "The Louboutin boots matched a custom Givenchy biker look worn during \"Dune: Part Three\" press.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "f82bebbf7b7d",
-      "title": "Analysts on Academy’s Q3 Earnings: Gun Sales Poised to Overshadow Footwear and Apparel",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/assortment-mix-academy-sports-outdoors-growth-2027-q3-1239483336/",
-      "original_publish_time": "2026-12-07T18:24:48+00:00",
-      "scraped_time": "2026-12-08T00:20:44.947741+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "Can the assortment mix at the retailer continue to generate sustained growth into 2027.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "e493653205dc",
-      "title": "Toes Are Fashion’s ‘Body Part of the Year’ as Demand for Barely-There Shoes Surges",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-trends/lyst-year-in-fashion-2026-footwear-trend-toes-1239483517/",
-      "original_publish_time": "2026-12-07T18:16:06+00:00",
-      "scraped_time": "2026-12-08T00:20:44.948148+00:00",
-      "time_delta_mins": 0,
-      "category": "Supply Chain",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear",
-        "shoes"
-      ],
-      "relevance_score": 4,
-      "summary": "Lyst's 2026 Year in Fashion report quantifies fashion's growing fixation on feet, a trend fueled by Chanel's divisive cruise heels, jelly shoes and transparent footwear.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "8e52ef2fd655",
-      "title": "Give Your Footwear Game the Dr. Martens Treatment This Holiday Season",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/12/dr-martens-hypebeast-gift-guide-2026",
-      "original_publish_time": "2026-12-07T17:35:08+00:00",
-      "scraped_time": "2026-12-08T00:20:55.335204+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "Dr. Martens"
-      ],
-      "keywords_matched": [
-        "boot",
-        "footwear",
-        "sneakers",
-        "sole"
-      ],
-      "relevance_score": 8,
-      "summary": "It goes without saying that dressing up during the holiday season requires an elevated approach. Whether you’re swapping sneakers for tassel loafers or furry boots for leather lace-ups, your footwear choice plays an important role as everyday kicks give way to something more put-together. To make the process easier, Dr. Martens presents a selection of essential silhouettes in the latest installment of Hypebeast’s 2026 Gift Guide. Drawn from its current collections, featured models span iconic heritage designs to durable, winter-ready builds, each perfectly adaptable for day-to-night wear. Empowering wearers to champion creativity, individuality, and self-expression this holiday season, the edit comes together to capture the brand’s tagline for 2026: With Bouncing Soles.Explore the full rou",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "5a333403559c",
-      "title": "The proper Northern footwear brand operating from the only shoe-making factory left in Lancashire - The Manc",
-      "source_name": "Google News - Shoe Manufacturing",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1CajJsbjJib1hCbTFhZEQ4cGg1Y1JxYUVodm9QMl9uTTE3TjBsQk1vdmZuTEVUcEhCYkNLSjl4RHZXcllCUkwxSXVvVDNCOVlmLV9FTWliY0J0RmQ5LTNvOVZlS2JVb1Vyc1NOdEw4anJzTUVfTEoweTVQajfSAYIBQVVfeXFMUHZSOHhUazlBamltS2tYbFBjSUltWkZ3YldZV1lBUG1YeFBVUlF6VWVEdy1aMHlpXy1VcGZjRHgtUE15T0JkQzVyUlhIeUhQeTBIUFk2SHJvWmpRdER4dnYwRWR1bktFeUpoVTRJR0tSbjNERnhsY0ljTElhZ2xuTHRYZw?oc=5",
-      "original_publish_time": "2026-12-07T17:19:59+00:00",
-      "scraped_time": "2026-12-08T00:21:17.629661+00:00",
-      "time_delta_mins": 0,
-      "category": "Manufacturing",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "The proper Northern footwear brand operating from the only shoe-making factory left in Lancashire The Manc",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "dd4ba64c7bc4",
-      "title": "Dragon Diffusion opens first global store ahead of footwear launch",
-      "source_name": "Drapers",
-      "source_domain": "drapersonline.com",
-      "source_url": "https://www.drapersonline.com/news/dragon-diffusion-opens-first-global-store-ahead-of-footwear-launch",
-      "original_publish_time": "2026-12-07T16:30:30+00:00",
-      "scraped_time": "2026-12-08T00:24:00.501352+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "Drapers Dragon Diffusion opens first global store ahead of footwear launch Belgian accessories brand Dragon Diffusion opened its first boutique in Paris on 3 December 2026. The post Dragon Diffusion opens first global store ahead of footwear launch appeared first on Drapers .",
       "ren_take": "",
       "image_url": ""
     }
