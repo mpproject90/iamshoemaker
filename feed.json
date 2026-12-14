@@ -1,8 +1,30 @@
 {
-  "last_updated": "2026-12-13T19:45:34.635600+00:00",
-  "total_articles": 113,
+  "last_updated": "2026-12-14T02:31:54.312431+00:00",
+  "total_articles": 111,
   "sources_checked": 60,
   "articles": [
+    {
+      "id": "631dfb3b1d3a",
+      "title": "Nike Winterized Its Techy Runner. Now, It’s a Saucy Suede Sneaker",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/nike-zoom-skylon-11-kettle/",
+      "original_publish_time": "2026-12-13T21:05:47+00:00",
+      "scraped_time": "2026-12-14T02:24:35.866724+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "sneakers",
+        "upper"
+      ],
+      "relevance_score": 4,
+      "summary": "Nike's Zoom Skylon 11 sneakers get a cozy winter makeover, complete with hairy suede uppers.",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "d6d3c67d34b0",
       "title": "Ben-G’s Chocolate Nike AF1 Skate Shoes Are Just as Sweet Without the Logo",
@@ -2265,67 +2287,6 @@
       ],
       "relevance_score": 3,
       "summary": "Summary Justin Bieber has previewed the upcoming SKYLRK Slo Pro slip-on sneaker on Instagram in tan, red, and green colorwaysBuilt on a sneaker sole, the lace-free silhouette features a suede-trimmed canvas upper with a soft jersey faux tongue and ultra-padded ankle collarOfficial release dates and retail pricing for the SKYLRK Slo Pro have yet to be announced Justin Bieber has offered an early look at the SKYLRK Slo Pro, a new slip-on silhouette from his fashion label. Unveiled via the Canadian artist’s Instagram page alongside the caption \"new @skylrk loading……,\" the model marks a return to the relaxed, cozy aesthetic that defined SKYLRK’s earliest releases.Previewed in three colorways—Tan, Red, and Green—the lace-free sneaker blends casual comfort with structured footwear tooling. Its c",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "642b3b79fb94",
-      "title": "Luxury footwear forecast to see a 3 to 5% decline in 2026 - World Footwear",
-      "source_name": "Google News - Footwear Industry",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNl9BZ3MyRlBxWkNHeDFpRWgySEtzRWkxQ1JNYWV5ZlhYVE9BSGZTSUxkSFVobEJ0QWFvUE1LREVVOTNCVGxUdkJqZXVuUWQybWJQeFI0dEVsNVFQU0Rjd1NmQkVmd21UVHlybVJNWGlCZ1RrbWMwUEtmbzRKbWZNNFFwSjJITzZYYVltMF9RYnAtT1F1VkFYcjBkRHMyM01BekltaQ?oc=5",
-      "original_publish_time": "2026-12-07T00:00:47+00:00",
-      "scraped_time": "2026-12-07T04:05:30.580301+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "Luxury footwear forecast to see a 3 to 5% decline in 2026 World Footwear",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "8d81a50ea98d",
-      "title": "SNS' Waterproof adidas Sneaker Puts on a New-Old Rain Coat After 10 Years",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/sneakersnstuff-adidas-stockholm-gore-tex/",
-      "original_publish_time": "2026-12-06T21:34:31+00:00",
-      "scraped_time": "2026-12-06T23:06:56.241739+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [
-        "Adidas"
-      ],
-      "keywords_matched": [
-        "sneakers"
-      ],
-      "relevance_score": 3,
-      "summary": "Sneakersnstuff cooks up a blue & yellow Stockholm GORE-TEX sneaker inspired by an OG colorway.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "715551030277",
-      "title": "Joe Freshgoods Turns a Denim Uniform Into Jean-ius New Balance Dad Shoes",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/joe-freshgoods-new-balance-990v3-denim/",
-      "original_publish_time": "2026-12-06T21:31:04+00:00",
-      "scraped_time": "2026-12-06T23:06:56.242520+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [
-        "New Balance"
-      ],
-      "keywords_matched": [
-        "shoes"
-      ],
-      "relevance_score": 5,
-      "summary": "Joe Freshgoods reveals his latest New Balance 990v3 sneaker \"Uniform Clothes\" collaboration, which includes a full-denim dad shoe.",
       "ren_take": "",
       "image_url": ""
     }
