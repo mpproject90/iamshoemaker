@@ -1,8 +1,70 @@
 {
-  "last_updated": "2026-12-15T13:23:31.660809+00:00",
-  "total_articles": 125,
+  "last_updated": "2026-12-15T16:45:24.066837+00:00",
+  "total_articles": 126,
   "sources_checked": 60,
   "articles": [
+    {
+      "id": "91f3d031254f",
+      "title": "Vans' Minty-Fresh Skate Boot Is a Breath of Fresh Air",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/vans-otw-half-cab-sp-boot-vibram-mint/",
+      "original_publish_time": "2026-12-15T15:55:54+00:00",
+      "scraped_time": "2026-12-15T16:33:47.937762+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Vans",
+        "Vibram"
+      ],
+      "keywords_matched": [
+        "boot",
+        "sole"
+      ],
+      "relevance_score": 8,
+      "summary": "Vans takes its classic Half Cab in a more rugged direction with the OTW skate boot, pairing shaggy Rare Smoke Green suede with a Vibram sole.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "d8d2f9380bf3",
+      "title": "India-US trade deal will benefit UP's Kanpur leather industry most, says Amit Shah - WION",
+      "source_name": "Google News - Leather Industry",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOXB0Z2FTalNRVFc3dFRHU085YW5NY0ExUlkweWYyZG12TUJDSFVOaVl5ZmtJVnRnYzFXN0UwblBKNjl5VWJmNGdYQW5OdTNXcTNQUjBPUGpwc011WWo5MWJuT1ZkZnFtX3gtQWppOVRqZHQ2ZFk5YjE4SXlndm1tUVFETHRhN3NXYUctaUtScjBRYzhPQlZCNU5xSlpmaldfUWFlMHZFWk1GMWtrZVdNdi1XT2Q1MTlvQjQxN0lFYjhtdTBtVmk3UVpR0gHPAUFVX3lxTFB6M0lYR3o1VXQzYmR3THhSZEl6Zm5NaUQ2LUNuZHJvWnRMU1dhc1Zxcm9XYmhvVGY4QUdhMVZ2Ql9QTGVnQXUxbDlJZmh1NG56MVBab01xUmJGMEFvOUsyXy1vUGZmN09oN3NsSUNrMmo4VHdEODdQbllsNWRGbmQwalA5OGRiaGhPWG1SVkVoMjlncE1JZnl1WmFySlI0UzFtYVBmcWNINkFZX2FMVUMyV3pCOC1vTXc4X2oyS2VDVldnRTR1Vk04WmZXTlR1Yw?oc=5",
+      "original_publish_time": "2026-12-15T12:05:00+00:00",
+      "scraped_time": "2026-12-15T16:30:23.486601+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "leather industry"
+      ],
+      "relevance_score": 3,
+      "summary": "India-US trade deal will benefit UP's Kanpur leather industry most, says Amit Shah WION",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "6bc31d361ed6",
+      "title": "India-US trade deal to boost footwear, leather exports to $3 billion - The Financial Express",
+      "source_name": "Google News - Leather Industry",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZTJ3bk9LRHFfYmJNSkhBeWNRRVRMeDNLWW5ITXhVRnJoQlFjSE9MVWZMYkN1ZGo1SlV0SzhBQTR5bjVZYWZlWkx0ZXM1d0ROZy1Uc2V4c3RrblJvVHJ0RUJzWXU1bnJNQzBvbnMwb1JldG9udWtkTDl4VW5aMjVvcmxfbGl0RVNULTBrdmQzMThpTDJabWNUbXRQRkZxVHBkM041RWk0YVZtYmItZG0xQmVrWV9QWE1HaDNiZnZrMmbSAccBQVVfeXFMT204MVhhbVNqcGQtWjY2REt4empEdjFUbmhaRjdUMVNvdFhyaXUxR3pfTm5HZzJUN1hETUc2eVJWX1hRY2E3ZV9xck1uNDA1VGxUOUdhUXQ0a0FNaW40Ulhpc2dzVzdrTndCeTA4a05nbEg1VG1uX29qaG9GYkxSWVc4UFJQaHNWaldnV25SV09taWxkcXFxbVp1R2VFejBSYl9IdG9KRGsxREZYY0pEZzVObDE0SWpiQ3F5SHNETTVOQjlQVU5uQQ?oc=5",
+      "original_publish_time": "2026-12-15T12:01:08+00:00",
+      "scraped_time": "2026-12-15T16:30:23.487477+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear",
+        "leather exports"
+      ],
+      "relevance_score": 6,
+      "summary": "India-US trade deal to boost footwear, leather exports to $3 billion The Financial Express",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "436f06a87bbe",
       "title": "Tyrese Haliburton Lights Up the Dark With the PUMA Hali 2 \"Night Vision\"",
@@ -2542,46 +2604,6 @@
       ],
       "relevance_score": 3,
       "summary": "Parent company Caleres has been working with an external partner to improve the brand’s financial performance, executives said on an earnings call.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "869f875e6da2",
-      "title": "BFA champions key industry figures at Footwear50 ceremony - Drapers",
-      "source_name": "Google News - Footwear Industry",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLWVpRk81UEQzUVA3a3pKVjVINnBKT2JsbkFUbnBXYnl2VTdoZUc0WWFoOGRuYzRuMER0blBaZTFJUDZMTGdUQXJ1cGpKRHE5SUdRY2pYZGVXUk1xSGVJekpWNXhrRUdFY2pjbVk4S1hIeDRTNHZlalBQd1l2ckJuSUoyV2VPSEVjTHR4N3pGdnhMSkpHY3VV?oc=5",
-      "original_publish_time": "2026-12-08T15:54:46+00:00",
-      "scraped_time": "2026-12-08T22:13:43.285602+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "BFA champions key industry figures at Footwear50 ceremony Drapers",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "f0264a93ce69",
-      "title": "Wolverine and Filson’s New Collab Takes Inspiration From Logging Boots",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/wolverine-filson-2256-collection-boots-release-date-1239484579/",
-      "original_publish_time": "2026-12-08T14:30:00+00:00",
-      "scraped_time": "2026-12-08T16:01:36.690025+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Wolverine"
-      ],
-      "keywords_matched": [
-        "boot"
-      ],
-      "relevance_score": 5,
-      "summary": "The line is named for the 2,256 miles of land between Wolverine’s headquarters in Rockford, Mich., and Filson’s in Seattle.",
       "ren_take": "",
       "image_url": ""
     }
