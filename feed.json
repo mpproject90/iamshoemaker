@@ -1,8 +1,85 @@
 {
-  "last_updated": "2026-12-17T11:33:39.708835+00:00",
+  "last_updated": "2026-12-17T17:21:59.366759+00:00",
   "total_articles": 135,
-  "sources_checked": 60,
+  "sources_checked": 62,
   "articles": [
+    {
+      "id": "617663a67cd7",
+      "title": "Recovery Shoe Brand Kane Signs NHL Stars Matthew and Brady Tkachuk",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/matthew-tkachuk-brady-tkachuk-kane-footwear-partnership-1239503823/",
+      "original_publish_time": "2026-12-17T16:57:49+00:00",
+      "scraped_time": "2026-12-17T17:05:47.919657+00:00",
+      "time_delta_mins": 0,
+      "category": "Sustainability",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "shoe brand"
+      ],
+      "relevance_score": 3,
+      "summary": "Kane added that the two brothers will release a custom-designed collab shoe in 2027.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "272e260f91ee",
+      "title": "IShowSpeed Bringing Balun Shoes to Gopuff for First U.S. Drop",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/ishowspeed-balun-gopuff-delivery-15-minutes-1239502854/",
+      "original_publish_time": "2026-12-17T16:55:00+00:00",
+      "scraped_time": "2026-12-17T17:05:47.921327+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "shoe brand",
+        "shoes"
+      ],
+      "relevance_score": 4,
+      "summary": "Global influencer IShowSpeed's shoe brand Balun to drop its SPD-01 in the U.S. market on the Gopuff platform, with 15-minute deliveries in some areas.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "44e4100aa7bb",
+      "title": "Devin Booker Pays Tribute to Hockeytown With the Nike Book 2 \"Red Wings\" PE",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/devin-booker-pays-tribute-hockeytown-nike-book-2-red-wings-pe-detroit-nba-match-closer-look",
+      "original_publish_time": "2026-12-17T14:40:46+00:00",
+      "scraped_time": "2026-12-17T17:05:58.291206+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [],
+      "relevance_score": 4,
+      "summary": "Summary Devin Booker will lace up a Nike Book 2 \"Red Wings\" PE during warmups against the Pistons before changing into the Book 3 \"Pink Rattlesnake\" for the gameDeparting from the small heel logos on his earlier Lions and Tigers Book 2s, the design features the Winged Wheel across nearly the entire side of the shoeExpanding his Detroit tributes beyond classic Chevys, the pair will stay in Booker’s collection with no retail release planned Devin Booker is representing Hockeytown with the Nike Book 2 \"Red Wings\" PE. Born and raised in Grand Rapids, Michigan, Booker continues to rep Detroit out in Phoenix, expanding a lineup of Motor City nods that already spans his collection of classic Chevys alongside special-edition Lions and Tigers Book 2s.For his matchup against the Pistons, Booker is s",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "7544685cf4f2",
+      "title": "KANE Footwear Signs NHL All-Stars Matthew and Brady Tkachuk to Expand Its Presence in Hockey - Business Wire",
+      "source_name": "Google News - Footwear Industry",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUGNnMkpSQkxlOHQwYmNNQkhMRW9XemRUeWs0b3NxQmx0YnJkc2d4dkktV21LcUNfY2dBSnkzMlczZmxfaDdiVVFEWTQ3MndDWElMMTJUMXZfSlFuNzFqU0JCYlk3YUo3WkRTT3Vvd25fQnpDTDlTVkdBbWo4cEdiV3ZUV0s2Nm9Da2FLNVp4ZGlkV1FQTzVYcGFKOG5fQkxxVXZnbG5Fa2Q4QktxRW1oWHNmdkM2NGRJMlRiYi14OWdtaW5KLVMyQ2xmejZXWmRqV3JSZ1JZQndxcDRZUjV0SkhwSQ?oc=5",
+      "original_publish_time": "2026-12-17T14:00:00+00:00",
+      "scraped_time": "2026-12-17T17:06:09.021588+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "KANE Footwear Signs NHL All-Stars Matthew and Brady Tkachuk to Expand Its Presence in Hockey Business Wire",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "216596c9ed27",
       "title": "Reflective Swooshes Wake Up Under Light on the Air Jordan 1 Element Low “Dark Obsidian”",
@@ -165,6 +242,26 @@
       ],
       "relevance_score": 3,
       "summary": "Supercircle develops automated technology for footwear recycling Textile Today",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "0b8e7377d720",
+      "title": "IEU-CEPA Becomes a Fresh Wind for the Indonesian Footwear Industry, European Market is Getting More Open - VOI.ID",
+      "source_name": "Google News - Footwear Industry",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1yUUplSnB3WW44MGtCbWJFSmswR0p4N1VvRmw5ZEJBNWtwSnVlZU1uMlA3Mk9GWTlXMmQ1ZWNjZ3VERGVuLUYw?oc=5",
+      "original_publish_time": "2026-12-17T04:29:39+00:00",
+      "scraped_time": "2026-12-17T17:06:09.022668+00:00",
+      "time_delta_mins": 0,
+      "category": "Supply Chain",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear",
+        "footwear industry"
+      ],
+      "relevance_score": 6,
+      "summary": "IEU-CEPA Becomes a Fresh Wind for the Indonesian Footwear Industry, European Market is Getting More Open VOI.ID",
       "ren_take": "",
       "image_url": ""
     },
@@ -1415,6 +1512,26 @@
       ],
       "relevance_score": 3,
       "summary": "Can we credibly call the “sneaker loafer” a trend any longer? As more and more brands line up to turn their staple shoes into formal... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post adidas Turns The Formotion F50 Into A Loafer appeared first on Sneaker News . The post adidas Turns The Formotion F50 Into A Loafer appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "71400b2bacff",
+      "title": "Leather and footwear exports to jump 10 fold to Canada - The Times of India",
+      "source_name": "Google News - India Leather",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZlZDVXFESTR4UE83YUQ1S0NjUWFmR09ZdVJOVlBkN3FfQWFMRF9hQWVCMk9QcVdqMWRlZDI2RDVVSVBUalEtVGxlSDJuUUZYWnNTTW15cGtZQldSQnVieG16ckVxOGZIYWdIYzVTeXA0Z1UxN0lXTlJmRlFMZXU3aHVyTHpLRnpvMUg5S25qXzVqOWdNNkQ2c2JRSEE2d1VJdjVPN0haYlRGY04xLVlpNVUweWxXVWtoZURVWDY5MlNpUE5zVzZ5VtIBzgFBVV95cUxQQThIWElURUNYSF9rQ3p1M0xOQVlORUpEOER2NzBZLV8wc1BUYTl6clBjZzJ6THF6V085OW9PTlhIREZLM1JJeEZKV1ZUcFVNVnpWM2h1emFNLWlNbnEtWllVZ0stRzNqMXc5aTRWY3JRUVZfbkVnNHFZOUdUaktPQ1VWWHZJQ3pLT0RiaUFiaXJIcU8wNlRxeXhKVWNtdGJCM25QbWVjaV8xUnhfdzdZRzI0MHZMNjdsVFh4cjJBZTQ1aTh6ZHNYczdfY1Q2Zw?oc=5",
+      "original_publish_time": "2026-12-14T21:43:00+00:00",
+      "scraped_time": "2026-12-17T17:21:59.351303+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear",
+        "footwear exports"
+      ],
+      "relevance_score": 6,
+      "summary": "Leather and footwear exports to jump 10 fold to Canada The Times of India",
       "ren_take": "",
       "image_url": ""
     },
@@ -2699,129 +2816,6 @@
       ],
       "relevance_score": 3,
       "summary": "For their first union, Paul Rodriguez and PAISABOYS made a collaborative Nike SB P-Rod 1 into the star of its own Mexican telenovela. The Mexican-American skateboarder tapped PAISABOYS to transform his first original silhouette with the loudest possible construction, as glossy blues and reds run across a patchwork of faux croc, snakeskin and ostrich textures. Add scorpions on the laces and glow-in-the-dark soles, and you can see why P-Rod and PAISABOYS put this dramatic pair at the center of a campaign inspired by Mexican telenovelas.The collaboration brings together two ways of growing up with Mexican culture in Los Angeles. Paul Rodriguez brings the first signature shoe of his Nike SB career, while PAISABOYS founders Javi Bandera and Joey Barba honor their West L.A. label and its Chicano",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "f7408fe04f95",
-      "title": "FN’s Collab of the Year Between Celine and Reebok Just Got Two New Colorways",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/sneaker-news/celine-reebok-freestyle-lo-oxblood-red-beige-december-2026-1239489860/",
-      "original_publish_time": "2026-12-10T17:18:08+00:00",
-      "scraped_time": "2026-12-10T20:21:46.408551+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Reebok"
-      ],
-      "keywords_matched": [
-        "shoes"
-      ],
-      "relevance_score": 3,
-      "summary": "The shoes are now available in oxblood red and beige versions.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "77142d2e524d",
-      "title": "Nike Already Has New Air Force 1s Ready for Valentine’s Day — Here’s a First Look",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/sneaker-news/nike-air-force-1-low-valentines-day-release-date-iu2702-601-1239489831/",
-      "original_publish_time": "2026-12-10T17:16:19+00:00",
-      "scraped_time": "2026-12-10T20:21:46.409039+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "sneakers"
-      ],
-      "relevance_score": 3,
-      "summary": "The classic sneakers get covered in both subtle and overt heart details.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "572017063f67",
-      "title": "Nike’s Comeback Strategy Includes More Sneakers Like The P-9000",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/12/10/nike-p-9000/",
-      "original_publish_time": "2026-12-10T16:22:43+00:00",
-      "scraped_time": "2026-12-10T20:21:57.283390+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "sneakers"
-      ],
-      "relevance_score": 5,
-      "summary": "Not every successful sneaker needs to reinvent the wheel. Sometimes, giving consumers more of what they already love at a price they can stomach is... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Nike's Comeback Strategy Includes More Sneakers Like The P-9000 appeared first on Sneaker News . The post Nike’s Comeback Strategy Includes More Sneakers Like The P-9000 appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "842ccf32dde1",
-      "title": "DC Shoes Partners With Sony Pictures on Jumanji Footwear",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/jumanji-open-world-footwear-dc-shoes-skateboarding-1239484385/",
-      "original_publish_time": "2026-12-10T13:00:00+00:00",
-      "scraped_time": "2026-12-10T20:21:46.409554+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear",
-        "shoes"
-      ],
-      "relevance_score": 6,
-      "summary": "DC Shoes celebrates the release of Jumani: Open World with an exclusive shoe line as it brings the Jumanji franchise to its skateboarding audience.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "974cc45e1f62",
-      "title": "EXCLUSIVE: Gen Z-approved Blank Street Taps Ugg for Cozy Cup Sleeve This Holiday Season",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/blank-street-ugg-coffee-sleeve-release-details-1239488944/",
-      "original_publish_time": "2026-12-10T12:00:00+00:00",
-      "scraped_time": "2026-12-10T20:21:46.409893+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "UGG"
-      ],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "The accessory is updated in the footwear brand's signature faux suede and faux shearling trim.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "89a43043f4c9",
-      "title": "Footwear designer Tony Bianco dies aged 79 - Drapers",
-      "source_name": "Google News - Footwear Industry",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbFNoY2JQXzVCa01CclVjWGdSQ25ud0ktOGZnazF6Q25FYldlNUFHWWFBendBSlgyMDZBcWhsSTR3aVFBXzlNTlZDbmJtbDZjMDNhcWw1OWRneFRWOVJ1TnpNSlo2anE2TTN3cUtIdkplZFU4VkhPd2hRRGdWalpUWUxESQ?oc=5",
-      "original_publish_time": "2026-12-10T11:56:24+00:00",
-      "scraped_time": "2026-12-10T20:22:08.163580+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "Footwear designer Tony Bianco dies aged 79 Drapers",
       "ren_take": "",
       "image_url": ""
     }
