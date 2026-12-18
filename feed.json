@@ -1,8 +1,69 @@
 {
-  "last_updated": "2026-12-18T11:02:45.488003+00:00",
-  "total_articles": 141,
-  "sources_checked": 64,
+  "last_updated": "2026-12-18T16:48:48.162096+00:00",
+  "total_articles": 140,
+  "sources_checked": 61,
   "articles": [
+    {
+      "id": "e73902aa09a5",
+      "title": "Nike Air Max 95 “Neptune” Brings Back A Classic JD Sports Exclusive",
+      "source_name": "Sneaker News",
+      "source_domain": "sneakernews.com",
+      "source_url": "https://sneakernews.com/2026/12/18/nike-air-max-95-neptune-ja7438-002/",
+      "original_publish_time": "2026-12-18T16:30:52+00:00",
+      "scraped_time": "2026-12-18T16:37:47.347866+00:00",
+      "time_delta_mins": 0,
+      "category": "Supply Chain",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "sneakers"
+      ],
+      "relevance_score": 3,
+      "summary": "JD Sports set an extremely high bar for SMU (Special Makeup) sneakers with its exclusive Nike Air Max 95 releases in the late 2000s, delivering... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Nike Air Max 95 \"Neptune\" Brings Back A Classic JD Sports Exclusive appeared first on Sneaker News . The post Nike Air Max 95 “Neptune” Brings Back A Classic JD Sports Exclusive appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "a501d0cfbcf7",
+      "title": "Nike’s turnaround may be running into more trouble",
+      "source_name": "Retail Dive",
+      "source_domain": "retaildive.com",
+      "source_url": "https://www.retaildive.com/news/nike-turnaround-running-into-trouble-q2-earnings-sales-declines/886265/",
+      "original_publish_time": "2026-12-18T16:15:00+00:00",
+      "scraped_time": "2026-12-18T16:40:50.757592+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [],
+      "relevance_score": 3,
+      "summary": "In the activewear giant’s most recent quarter, problem areas continued to struggle and even its performance business — previously a bright spot — fell flat.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "7761f666d705",
+      "title": "Ugg Reunites With Hidden NY on New Black and Camo Versions of the Hardware Boot and Tasman",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/ugg-hidden-hardware-boots-tasman-black-camo-winter-release-1239499293/",
+      "original_publish_time": "2026-12-18T13:23:20+00:00",
+      "scraped_time": "2026-12-18T16:37:36.793516+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [
+        "UGG"
+      ],
+      "keywords_matched": [
+        "boot"
+      ],
+      "relevance_score": 5,
+      "summary": "The release follows the duo's spring launch in February.",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "783148cd0290",
       "title": "Hartcopy and adidas Flip the Script on the Hyperboost Run With an Inverted Polka Dot Pack",
@@ -387,6 +448,25 @@
       "keywords_matched": [],
       "relevance_score": 4,
       "summary": "Summary Devin Booker will lace up a Nike Book 2 \"Red Wings\" PE during warmups against the Pistons before changing into the Book 3 \"Pink Rattlesnake\" for the gameDeparting from the small heel logos on his earlier Lions and Tigers Book 2s, the design features the Winged Wheel across nearly the entire side of the shoeExpanding his Detroit tributes beyond classic Chevys, the pair will stay in Booker’s collection with no retail release planned Devin Booker is representing Hockeytown with the Nike Book 2 \"Red Wings\" PE. Born and raised in Grand Rapids, Michigan, Booker continues to rep Detroit out in Phoenix, expanding a lineup of Motor City nods that already spans his collection of classic Chevys alongside special-edition Lions and Tigers Book 2s.For his matchup against the Pistons, Booker is s",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "95d04ae51813",
+      "title": "35th Annual Footwear News Achievement Awards Step Out in Style - Times Square Chronicles",
+      "source_name": "Google News - Footwear Industry",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdUpDUmJrOHZubHpYbjZYUzlyeUozS2wyMjkyX2dJX2RRUFNPN3VHV2VTeDVOWVQ1ZEIwN0NiVzE5dTVSaExRNW5tcmlVb09MVmlLVDlSZjhMNG5tNm9CWTlVUlBaYXRXQWQ1QVhHczY2NlFsYTQyNjczRFVtUnVvNjAxa1pPQXJ3YUducjJB?oc=5",
+      "original_publish_time": "2026-12-17T14:36:45+00:00",
+      "scraped_time": "2026-12-18T16:37:58.099842+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "35th Annual Footwear News Achievement Awards Step Out in Style Times Square Chronicles",
       "ren_take": "",
       "image_url": ""
     },
@@ -2830,103 +2910,6 @@
       ],
       "relevance_score": 5,
       "summary": "The collection releases on Dec. 14.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "82babaa883fb",
-      "title": "Ja Morant’s Nike Sneaker Is Taking on a Pony Hair Upper for Lunar New Year",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/sneaker-news/nike-ja-4-year-goat-release-date-ir4074-200-1239491484/",
-      "original_publish_time": "2026-12-11T16:32:02+00:00",
-      "scraped_time": "2026-12-11T21:31:11.762346+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "upper"
-      ],
-      "relevance_score": 5,
-      "summary": "The shaggy sneaker features a roan pattern befitting of the Year of the Goat.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "c69e16a13845",
-      "title": "DECK vs. WWW: Which Footwear Stock Has the Stronger Growth Story? - TradingView",
-      "source_name": "Google News - Footwear Industry",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaWxPdzJzTzd3Q09ZOTM0MEhFTGNvcnpNakZxREhxNUQzV2NjRm1yaF9RTWtUWWM3YWNDOUREMlZEb3dsVGV4RHZ4VHc0a2xRS0JFSTJJeEh0dGhOSkd2R0MzSWVBNDhiVXhiVlVnN3NvWWxMSGhUb0ZHeEIwTC1lSHNTdzZwSTRhT2tJWjltTVpZc29GRGdvdDZfYkNkRHhLYW0zQ201NUZhTUQweFdkVW9JSm1OZjF1NlE?oc=5",
-      "original_publish_time": "2026-12-11T16:30:00+00:00",
-      "scraped_time": "2026-12-11T21:31:33.094367+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "DECK vs. WWW: Which Footwear Stock Has the Stronger Growth Story? TradingView",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "91fecc413a84",
-      "title": "Mirza International to Split Two Footwear Divisions into Separate Companies",
-      "source_name": "Apparel Resources",
-      "source_domain": "apparelresources.com",
-      "source_url": "https://apparelresources.com/business-news/manufacturing/mirza-international-split-two-footwear-divisions-separate-companies/",
-      "original_publish_time": "2026-12-11T14:50:33+00:00",
-      "scraped_time": "2026-12-11T21:35:11.412992+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "The Board of Directors of Mirza International Limited on 11th December approved a Composite Scheme of Arrangement to split two of its footwear divisions into separate companies. The leather footwear manufacturer and exporter, based in Noida, disclosed the decision to BSE and NSE under Regulation 30 of the SEBI Listing Regulations. The Board approved the […] The post Mirza International to Split Two Footwear Divisions into Separate Companies appeared first on Apparel Resources .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "a25f610df717",
-      "title": "India’s leather and leather product exports decline 2.11% in H1’27; non-leather footwear leads growth - BusinessLine",
-      "source_name": "Google News - India Leather",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRmdlcEVHRmJPeWxueENZc2ZXbmFER2NLT0wxSmdCVUZuRzVNMTN5TlNlQTNqdHF1Uk9qNmlPRmtSdnczSzFCVDVuRmZUSFJTX1dKTDE3QWhkSXpkcF9teTcyMkE4amJfa1phcWNJbU1xS3licWNIUWlEc3UtS2U5RjhpX1l3ZEFXbU1HN2lTSHZDUTZQWlFjM3djUzZiakNMamE5MDJEeVhsOGdnNmRqYldJWnZMZU1SbnlIMmFNeGZ5U1dsSy1LY1FRRVVER0JwT2dFa2pZZ3TSAd8BQVVfeXFMT0dxN2Y5RXoxQnY4bnhUZ04zT3IxVVMwbFJmV1V4Z3NFY1JUVHNUa1BWQ3dIa3U4aUNXOWFCRk5oM2oyaUMzZS1OcENfQkRNRXRVVXFTX0w3amZKVno1cThVUU1uSVd6QjhPQXczNHF5S2lnLXZydmdLTmhKT2NrOEx1S3d2dGVWMkFKWWtXd3M0cDRfOS1FbDBXYjhFdUU1QVRkTTR3SlJodDhGcC1OUVdzSUpFNHptVXExdS1tWE5VWWxaZ05wNE5PSi1aZDhZRVl4a0FkT2VJZlVGUU00QQ?oc=5",
-      "original_publish_time": "2026-12-11T13:00:40+00:00",
-      "scraped_time": "2026-12-17T21:10:37.699764+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "India’s leather and leather product exports decline 2.11% in H1’27; non-leather footwear leads growth BusinessLine",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "be553c1ecb7e",
-      "title": "Why is Lululemon exiting footwear?",
-      "source_name": "Just Style",
-      "source_domain": "just-style.com",
-      "source_url": "https://www.just-style.com/features/why-is-lululemon-exiting-footwear/",
-      "original_publish_time": "2026-12-11T11:59:12+00:00",
-      "scraped_time": "2026-12-14T10:32:31.048295+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "Lululemon announced it plans to stop selling footwear in 2027, as growth in the global footwear market is expected to slow.",
       "ren_take": "",
       "image_url": ""
     }
