@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T21:06:28.264743+00:00",
+  "last_updated": "2026-12-19T02:07:43.519905+00:00",
   "total_articles": 141,
   "sources_checked": 64,
   "articles": [
@@ -1852,6 +1852,25 @@
       "image_url": ""
     },
     {
+      "id": "12eda0f009a1",
+      "title": "Footwear Manufacturing Plant Setup in India - IMARC Group",
+      "source_name": "Google News - Shoe Manufacturing",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM1o4OF90cG0zTUdBWk9UTDh2YWdCS0VZTXlZWGZPOE85TmtRYzROS3pwVFZjQTJUVUNvRXlHaWZ3U1E1VHB5MGJSMDZweWlEMjdTb1NGOXpuTEVrLU13Y3I1TVdWdzdPVDJXdmRFTXpkRU5MNkcxOHNqS05jbEFHOGdFbmxUeUE?oc=5",
+      "original_publish_time": "2026-12-15T08:00:00+00:00",
+      "scraped_time": "2026-12-19T01:56:55.251164+00:00",
+      "time_delta_mins": 0,
+      "category": "Manufacturing",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "Footwear Manufacturing Plant Setup in India IMARC Group",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
       "id": "51a40059089a",
       "title": "Kiko Kostadinov and Crocs Expand Their Partnership With VAALS II",
       "source_name": "Hypebeast",
@@ -2909,28 +2928,6 @@
       ],
       "relevance_score": 4,
       "summary": "Name: Nike Moon Shoe “Year of the Goat/Chinese New Year/CNY”Colorway: Multi-colorSKU: JF1981-112, JF1980-660MSRP: TBCRelease Date: February 2027Where to Buy: NikeNike is reaching back to its earliest archives for the 2027 Lunar New Year, prepping a two-piece Nike Moon Shoe collection for February 2027. Originally unveiled in 1972, the legendary silhouette stands as Nike's oldest sneaker and the first model in the brand's history to adopt the signature grid-patterned rubber Waffle outsole, a design that earned its moniker from the lunar crater-like footprints it left behind when running.Updated with modern technology for contemporary wear, the celebratory Chinese New Year pack arrives in two contrasting palettes. The first pair leans into festive heritage with a bold \"Campus Red/Tar Black/B",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "544c9f93b83f",
-      "title": "Journeys Parent Genesco Gives Nearly 300 Nashville Elementary School Students New Shoes at Annual Event",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/genesco-cold-feet-warm-shoes-charity-event-2026-details-1239492789/",
-      "original_publish_time": "2026-12-11T21:51:33+00:00",
-      "scraped_time": "2026-12-12T03:58:11.112443+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Adidas",
-        "New Balance"
-      ],
-      "keywords_matched": [
-        "shoes"
-      ],
-      "relevance_score": 5,
-      "summary": "Each student received a fresh pair of Adidas or New Balance shoes, socks and a backpack.",
       "ren_take": "",
       "image_url": ""
     }
