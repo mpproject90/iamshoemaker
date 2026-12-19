@@ -1,8 +1,54 @@
 {
-  "last_updated": "2026-12-19T15:53:05.872730+00:00",
+  "last_updated": "2026-12-19T20:11:32.019544+00:00",
   "total_articles": 143,
-  "sources_checked": 64,
+  "sources_checked": 61,
   "articles": [
+    {
+      "id": "b6ff215afb7d",
+      "title": "Nike’s Next Air Max Wears the Coolest Patchwork Leather Jacket",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/nike-air-max-90-multicolor/",
+      "original_publish_time": "2026-12-19T19:07:43+00:00",
+      "scraped_time": "2026-12-19T20:04:22.923264+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "upper"
+      ],
+      "relevance_score": 3,
+      "summary": "Nike releases an Air Max 90 \"Multicolor\" sneaker featuring impressive leather patchwork uppers.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "7e8569653021",
+      "title": "The Air Force 1 That Doesn’t Wait for Clear Skies",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/the-air-force-1-that-doesnt-wait-for-clear-skies",
+      "original_publish_time": "2026-12-19T16:00:17+00:00",
+      "scraped_time": "2026-12-19T20:00:48.169339+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "boot",
+        "midsole",
+        "outsole",
+        "sole",
+        "upper"
+      ],
+      "relevance_score": 7,
+      "summary": "White Air Force 1s have held down New York sidewalks for decades, but shifting forecasts leave room for a heavier option in the rotation. The Nike Air Force 1 Duckboot Low builds on that staple, retaining the familiar shape while adapting it for harsher conditions. Rather than replacing the classic court edition, it brings added grip to rainy commutes.The biggest updates sit underfoot and along the upper. Underneath, a rugged rubber outsole digs into slick pavement with durable, boot-like tread. Above the tan midsole, polished dark brown leather elevates the upper with intricate brogue detailing across the toe box. A pebbled Swoosh with heavy stitching rounds out the low-cut build, lending a dressed-up finish without losing its utilitarian edge. Sturdy as it looks, it still moves like a sn",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "a02b285d3f14",
       "title": "Phoenix Kothari Gets Environmental Nod for ₹4,000-Crore Footwear Park in Perambalur",
@@ -2924,48 +2970,6 @@
       ],
       "relevance_score": 6,
       "summary": "Pink shoes aren’t for everyone, and neither is the New Balance 1890A, a quirky as can be hybrid featuring a moc toe upper more akin... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Snakeskin Uppers Wrap The New Balance 1890A \"Pink Eraser\" appeared first on Sneaker News . The post Snakeskin Uppers Wrap The New Balance 1890A “Pink Eraser” appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "56b9a1ec35ec",
-      "title": "Nike’s Ruggedized Air Forces Have the Mind of a Winter Hiker",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/nike-air-force-1-carbon-green/",
-      "original_publish_time": "2026-12-12T19:35:30+00:00",
-      "scraped_time": "2026-12-12T20:17:41.490319+00:00",
-      "time_delta_mins": 0,
-      "category": "Sustainability",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "upper"
-      ],
-      "relevance_score": 5,
-      "summary": "Nike's Air Force 1 Low \"Carbon Green\" is a rugged remix featuring ripstop uppers & hiker-coded details.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "3f4bc0c06fa9",
-      "title": "Ostrich Skin Leather Wraps The Nike Air Force 1 Low",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/12/12/nike-air-force-1-low-ostrich-iw7884-001/",
-      "original_publish_time": "2026-12-12T19:00:35+00:00",
-      "scraped_time": "2026-12-12T20:14:14.017524+00:00",
-      "time_delta_mins": 0,
-      "category": "Quality",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "leather goods"
-      ],
-      "relevance_score": 3,
-      "summary": "Few sneaker materials give an elevated impression quite like ostrich skin, a texture that recalls fine leather goods and has been a frequent guest on... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Ostrich Skin Leather Wraps The Nike Air Force 1 Low appeared first on Sneaker News . The post Ostrich Skin Leather Wraps The Nike Air Force 1 Low appeared first on Sneaker News .",
       "ren_take": "",
       "image_url": ""
     }
