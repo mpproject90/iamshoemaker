@@ -1,8 +1,27 @@
 {
-  "last_updated": "2026-12-19T10:33:47.744326+00:00",
+  "last_updated": "2026-12-19T15:53:05.872730+00:00",
   "total_articles": 143,
-  "sources_checked": 61,
+  "sources_checked": 64,
   "articles": [
+    {
+      "id": "a02b285d3f14",
+      "title": "Phoenix Kothari Gets Environmental Nod for ₹4,000-Crore Footwear Park in Perambalur",
+      "source_name": "Apparel Resources",
+      "source_domain": "apparelresources.com",
+      "source_url": "https://apparelresources.com/business-news/manufacturing/phoenix-kothari-gets-environmental-nod-for-%e2%82%b94000-crore-footwear-park-in-perambalur/",
+      "original_publish_time": "2026-12-19T12:48:58+00:00",
+      "scraped_time": "2026-12-19T15:45:52.162233+00:00",
+      "time_delta_mins": 0,
+      "category": "Sustainability",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "Phoenix Kothari Footwear, a joint venture between Kothari Industrial Corporation Limited (KICL) and Phoenix Singapore, has received environmental clearance for its proposed Phoenix Kothari Footwear Industrial Park in Perambalur, Tamil Nadu. Spread across more than 200 acres, the project involves a proposed investment of Rs 4,000 crore (US $433 million) and is being developed as […] The post Phoenix Kothari Gets Environmental Nod for ₹4,000-Crore Footwear Park in Perambalur appeared first on Apparel Resources .",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "f3d9021d2b5e",
       "title": "Saïa, a proudly Marikina-made shoe brand, is among the local labels offering last-minute gift finds at a bazaar in Taguig City.\n\nThe brand celebrates Filipino craftsmanship by incorporating salvaged fabrics and textiles, including Inabel, hablon, banig, into its designs. | via Anna Cerezo, ABS-CBN News - Facebook",
@@ -2947,26 +2966,6 @@
       ],
       "relevance_score": 3,
       "summary": "Few sneaker materials give an elevated impression quite like ostrich skin, a texture that recalls fine leather goods and has been a frequent guest on... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Ostrich Skin Leather Wraps The Nike Air Force 1 Low appeared first on Sneaker News . The post Ostrich Skin Leather Wraps The Nike Air Force 1 Low appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "675d831a7a8c",
-      "title": "India’s leather exports fall 2.11%, non-leather footwear shines - India Business Trade",
-      "source_name": "Google News - Leather Industry",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORXFjbzk3NXJoVzlnV2NkQ3dmN3AtN2haQUdRZHZvNzJTRWZpVk5UVTE0TFEyWDAtNGUwdkRuTlBXUF9YSkF5elY2SXBUOTgzOUh1UHpkZ0I0amppaEI0ZzVpY29HbjFaVk1meHBuaFljQmR2Q29JQ05IUlRSdW4xRTRhYzdvaG9MRDdyNzE1MDNRLXJvM0pLbTVn?oc=5",
-      "original_publish_time": "2026-12-12T10:56:18+00:00",
-      "scraped_time": "2026-12-14T21:45:55.495806+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear",
-        "leather exports"
-      ],
-      "relevance_score": 6,
-      "summary": "India’s leather exports fall 2.11%, non-leather footwear shines India Business Trade",
       "ren_take": "",
       "image_url": ""
     }
