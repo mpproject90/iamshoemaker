@@ -1,8 +1,92 @@
 {
-  "last_updated": "2026-12-20T01:54:40.157940+00:00",
-  "total_articles": 141,
+  "last_updated": "2026-12-20T10:39:40.704632+00:00",
+  "total_articles": 142,
   "sources_checked": 61,
   "articles": [
+    {
+      "id": "1e1cbfbaea4c",
+      "title": "How to Keep Winter Weather From Ruining Your Satin Shoes",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-trends/how-to-keep-winter-weather-from-ruining-satin-shoes-1239502805/",
+      "original_publish_time": "2026-12-20T07:00:00+00:00",
+      "scraped_time": "2026-12-20T10:28:51.030278+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear",
+        "shoes"
+      ],
+      "relevance_score": 4,
+      "summary": "Valentina Rangoni, founder of her namesake footwear label, offered tips to FN about protecting and caring for satin shoes.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "150c7b51c6a7",
+      "title": "The Most Talked-About Shoe Moments in 2026",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-trends/2026-biggest-shoe-moments-1239503329/",
+      "original_publish_time": "2026-12-20T06:30:00+00:00",
+      "scraped_time": "2026-12-20T10:28:51.033087+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Vans",
+        "Converse"
+      ],
+      "keywords_matched": [
+        "shoes"
+      ],
+      "relevance_score": 3,
+      "summary": "Chanel barefoot shoes, chaotic Vans releases, Converse controversy, and more.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "c810171628fe",
+      "title": "Slam City Skates Gives the adidas Samba a Predator Tongue",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/slam-city-skates-adidas-slamba-40th-anniversary-la8720-release-info",
+      "original_publish_time": "2026-12-20T03:10:11+00:00",
+      "scraped_time": "2026-12-20T10:29:01.779727+00:00",
+      "time_delta_mins": 0,
+      "category": "Sustainability",
+      "brands_mentioned": [
+        "Adidas"
+      ],
+      "keywords_matched": [
+        "boot"
+      ],
+      "relevance_score": 3,
+      "summary": "Summary Slam City Skates borrows the adidas Predator’s fold-over tongue for its 40th anniversary Samba.The 200-pair release comes in numbered boxes and retails for £89.99 GBP. Name: Slam City Skates x adidas SlambaColorway: Black/White/Better ScarletSKU: LA8720Retail Price: £89.99 GBPWhere to Buy: Slam City SkatesSlam City Skates borrowed the most recognizable part of a ’90s football boot for its 40th anniversary. The London skate shop has folded the oversized red tongue of the adidas Predator over the laces of a black Samba, giving the hybrid a name of its own: the “Slamba.”The tongue carries a small embroidered “40” above the adidas and Slam City names. On the side, silver foil lettering takes the place of the usual Samba wordmark, sitting alongside three white serrated stripes. A textur",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "373c0272eb95",
+      "title": "Official Look at the Nike Air Force 1 ‘07 Low in “Canvas/Woodland Camo”",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/nike-air-force-1-07-low-canvas-woodland-camo-medium-olive-brownstone-phantom-cargo-khaki-iw7885-200-release-info",
+      "original_publish_time": "2026-12-20T02:00:32+00:00",
+      "scraped_time": "2026-12-20T10:29:01.781869+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "upper"
+      ],
+      "relevance_score": 3,
+      "summary": "Name: Nike Air Force 1 07 Low “Canvas/Woodland Camo”Colorway: Medium Olive/Brownstone/Phantom/Cargo KhakiSKU: IW7885-200MSRP: ¥18,150 JPY (approx. $112 USD)Release Date: Available NowWhere to Buy: NikeNike is giving the Air Force 1 '07 Low a military-surplus makeover, applying woodland camo to a woven textured canvas base upper, brown corduroy accents, and metal eyelets. The material choice has some history behind it, since canvas has been in the Air Force 1's materials since the 1990s, and Bruce Kilgore designed the shoe in 1982. The camo covers nearly the whole shoe, with an olive, brown, and black woodland print on the canvas upper and Swoosh, with stitching defining the side logo. Since the Swoosh is cut from the same fabric, it nearly disappears into the pattern and reads more as an o",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "27af38efae7c",
       "title": "adidas’ Plush Brown Sneaker Is a Slimmed-Out Chocolate Bar",
@@ -2864,69 +2948,6 @@
       ],
       "relevance_score": 7,
       "summary": "The new woven leather Method of Make Jordan 1 Low sneaker gets two new colorways, including an all-black option.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "d33c52cba605",
-      "title": "SATISFY Unveils Western-Inspired Road Runner, TheROADIE",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/12/satisfy-unveils-western-inspired-road-runner-theroadie-launch",
-      "original_publish_time": "2026-12-13T09:12:44+00:00",
-      "scraped_time": "2026-12-13T09:55:46.311042+00:00",
-      "time_delta_mins": 0,
-      "category": "Sustainability",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "boot",
-        "outsole",
-        "sole"
-      ],
-      "relevance_score": 3,
-      "summary": "Summary SATISFY has introduced TheROADIE, a new road-running silhouette inspired by Western cowboy bootsWeighing 190 grams in a US 10 with a 10mm drop, the shoe features an open midfoot stabilized by the RODEOPLY carbon system and EUFORIA supercritical foamsBuilt for everything from long slow distance runs to race day, the outsole has been tested past 400 kilometers SATISFY has officially introduced TheROADIE, a Western-inspired road-running shoe developed over two and a half years for everything from long slow distance training to race day. Drawing directly from the brand's love of the American West, the silhouette is engineered for the blacktop with a distinct cowboy-boot heel that rides apart from the sole and an open-midfoot geometry.“Every rider needs a good pair of boots. TheROADIE i",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "a849a6f774df",
-      "title": "NOCTA and Nike Revive the Air Max BW in \"Black\" for Spring 2027",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/12/drake-nocta-nike-air-max-bw-black-iw7854-001-first-look-release-info",
-      "original_publish_time": "2026-12-13T03:19:28+00:00",
-      "scraped_time": "2026-12-13T06:43:01.248766+00:00",
-      "time_delta_mins": 0,
-      "category": "Quality",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "insole",
-        "sole",
-        "upper"
-      ],
-      "relevance_score": 5,
-      "summary": "Summary Drake’s NOCTA imprint and Nike are teaming up to revive the 1991 Air Max BW silhouette in a \"Black\" colorwayConstructed with a black leather upper and contrasting White Swooshes, the pair swaps standard Air Max heel lettering for NOCTA branding alongside Metallic Silver insolesPriced at $150 USD, the NOCTA x Nike Air Max BW \"Black\" is expected to release in Spring 2027 Name: NOCTA x Nike Air Max BW \"Black\"Colorway: Black/White-Cobalt Tint-Metallic SilverSKU: IW7854-001MSRP: $150 USDRelease Date: Spring 2027Where to Buy: NikeNOCTA and Nike are joining forces to bring back the NOCTA x Nike Air Max BW \"Black\" in Spring 2027. Marking Drake’s first collaborative take on the 1991 running silhouette, the release shifts away from the imprint’s usual focus on new designs and basketball-insp",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "f0182b6c72dc",
-      "title": "India-Canada Trade Agreement To Boost Textiles, Jewellery, Footwear And Industrial Exports - NDTV Profit",
-      "source_name": "Google News - Footwear Industry",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaTUyTjZYNW1sa0hLZHJTYlpEX1loc0ZJUzZLaFBKRFBIckU4Q0YybGVaVlA2X0l4bmgtM1RiUk5rdlhfdEJxY1NMaVBObUZkRGtoZGxmdXVRMzJ2d1BZdWFFaFRUd0xlR3lfb3ptQVlsNFliZW5YcG5fb0Z4QWJONnNiNDRPUVpTMHg5V1hBaEVJLUNMOVBZeVB4T09iMXI2bmlZSllCZDBTS0RYVll0UjhvX0MwQzhjSmtKa0ZlYlpjT2ZndnVSYW1NazfSAdQBQVVfeXFMUFNwMEVKOGl4eEZFUXN3SjQxVGpJc1ByVDlWYm80ajJiblRmRkpNQ0Z0U3JUQTYxbHFjWW5aaGVKOWVjN3UtMV9uUXNhRmNBdGtta05IVDhWZGlnWFJ2SWhUY2xOUHBVU0w2QkJxN0h3djV4QzBYYkpFbHVDR0w3YWhDRmFvQld3WDAyYWo3ODhYNFFWOGEyQ3VsQU9mMzJMZlJtakw3S1RIelhlNXJ1Qm1FYWtxQkJDRkw5dlFOdjA3QlB3TnJGV0N0S0pCdWttXzkyUks?oc=5",
-      "original_publish_time": "2026-12-13T02:18:05+00:00",
-      "scraped_time": "2026-12-13T09:55:57.353987+00:00",
-      "time_delta_mins": 0,
-      "category": "Trade Data",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "India-Canada Trade Agreement To Boost Textiles, Jewellery, Footwear And Industrial Exports NDTV Profit",
       "ren_take": "",
       "image_url": ""
     }
