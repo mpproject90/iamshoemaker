@@ -1,8 +1,29 @@
 {
-  "last_updated": "2026-12-19T20:11:32.019544+00:00",
-  "total_articles": 143,
+  "last_updated": "2026-12-20T01:54:40.157940+00:00",
+  "total_articles": 141,
   "sources_checked": 61,
   "articles": [
+    {
+      "id": "27af38efae7c",
+      "title": "adidas’ Plush Brown Sneaker Is a Slimmed-Out Chocolate Bar",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/417-edifice-adidas-tokyo-brown/",
+      "original_publish_time": "2026-12-19T21:56:01+00:00",
+      "scraped_time": "2026-12-20T01:47:34.912337+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Adidas"
+      ],
+      "keywords_matched": [
+        "upper"
+      ],
+      "relevance_score": 3,
+      "summary": "The adidas Tokyo sneaker lands in a new \"Shadow Brown\" colorway alongside quilted uppers. It's as plush as it is sweet.",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "b6ff215afb7d",
       "title": "Nike’s Next Air Max Wears the Coolest Patchwork Leather Jacket",
@@ -2906,70 +2927,6 @@
       ],
       "relevance_score": 3,
       "summary": "India-Canada Trade Agreement To Boost Textiles, Jewellery, Footwear And Industrial Exports NDTV Profit",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "44e5446602cc",
-      "title": "Bottega-Style Woven Uppers Land On The Air Jordan 1 Low Method Of Make V4",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/12/12/air-jordan-1-low-method-of-make-v4/",
-      "original_publish_time": "2026-12-12T23:00:38+00:00",
-      "scraped_time": "2026-12-13T02:34:55.291792+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [
-        "Jordan"
-      ],
-      "keywords_matched": [
-        "upper"
-      ],
-      "relevance_score": 5,
-      "summary": "The Air Jordan 1 Low Method of Make series exists so Jordan Brand can explore the most luxurious parts of its identity, taking cues from... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Bottega-Style Woven Uppers Land On The Air Jordan 1 Low Method Of Make V4 appeared first on Sneaker News . The post Bottega-Style Woven Uppers Land On The Air Jordan 1 Low Method Of Make V4 appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "fd555d033374",
-      "title": "adidas’ Luxe Military Sneaker Fell Flat (Complimentary)",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/adidas-bw-lo-pro-shoes/",
-      "original_publish_time": "2026-12-12T22:22:12+00:00",
-      "scraped_time": "2026-12-13T02:38:18.076637+00:00",
-      "time_delta_mins": 0,
-      "category": "Sustainability",
-      "brands_mentioned": [
-        "Adidas"
-      ],
-      "keywords_matched": [
-        "sole"
-      ],
-      "relevance_score": 3,
-      "summary": "The adidas BW Army went Lo Pro, becoming a luxe flat-soled sneaker for the latest release.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "8a5dbc56396c",
-      "title": "Snakeskin Uppers Wrap The New Balance 1890A “Pink Eraser”",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/12/12/new-balance-1890a-pink-eraser-u18901xr/",
-      "original_publish_time": "2026-12-12T21:00:02+00:00",
-      "scraped_time": "2026-12-13T02:34:55.295890+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "New Balance"
-      ],
-      "keywords_matched": [
-        "shoes",
-        "upper"
-      ],
-      "relevance_score": 6,
-      "summary": "Pink shoes aren’t for everyone, and neither is the New Balance 1890A, a quirky as can be hybrid featuring a moc toe upper more akin... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Snakeskin Uppers Wrap The New Balance 1890A \"Pink Eraser\" appeared first on Sneaker News . The post Snakeskin Uppers Wrap The New Balance 1890A “Pink Eraser” appeared first on Sneaker News .",
       "ren_take": "",
       "image_url": ""
     }
