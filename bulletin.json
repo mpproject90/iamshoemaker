@@ -1,6 +1,107 @@
 {
-  "last_updated": "2026-12-13T23:34:18.745713+00:00",
+  "last_updated": "2026-12-20T14:10:02.217060+00:00",
   "bulletins": [
+    {
+      "id": "wk51-2026",
+      "week_number": 51,
+      "year": 2026,
+      "date_from": "2026-12-14",
+      "date_to": "2026-12-20",
+      "published": "2026-12-20T14:10:02.216380+00:00",
+      "intro": "Week 51 closes the sourcing calendar year against a backdrop of collaborative product noise and two genuinely significant trade developments. The India-Canada CEPA duty removal is the story that will outlast the holiday drop cycle, while the material choices across this week's collab slate — Wanama leather, calf hair, Vibram outsoles — tell a quiet story about where premium positioning is heading in 2027. Pay attention to both.",
+      "articles": [
+        {
+          "title": "The PSG x Air Jordan 5 \"Off-White\" Wears Its Age on the Midsole",
+          "source_name": "Hypebeast",
+          "source_url": "https://hypebeast.com/2026/12/psg-paris-saint-germain-air-jordan-5-off-white-obsidian-ju4907-100-release-info",
+          "category": "Brand News",
+          "relevance_score": 12,
+          "original_publish_time": "2026-12-18T08:02:41+00:00",
+          "misaki_take": "A $215 MSRP on a licensed co-branded Jordan 5 with aged midsole detailing signals that Nike is protecting margin through perceived scarcity and heritage storytelling rather than material escalation — the BOM on this shoe is not meaningfully different from a standard retro. For sourcing teams watching Nike's tiered pricing architecture, this is a reminder that FOB cost discipline and retail price expansion can coexist when the brand equity does the heavy lifting."
+        },
+        {
+          "title": "Air Jordans, Nikes and Vans Were StockX’s Top-Selling Sneakers of 2026 — Here’s the Full Ranking",
+          "source_name": "Footwear News",
+          "source_url": "https://wwd.com/footwear-news/sneaker-news/stockx-top-selling-sneakers-2026-jordan-nike-vans-1239498872/",
+          "category": "Brand News",
+          "relevance_score": 9,
+          "original_publish_time": "2026-12-15T17:15:20+00:00",
+          "misaki_take": ""
+        },
+        {
+          "title": "Vans' Minty-Fresh Skate Boot Is a Breath of Fresh Air",
+          "source_name": "Highsnobiety",
+          "source_url": "https://www.highsnobiety.com/p/vans-otw-half-cab-sp-boot-vibram-mint/",
+          "category": "Leather",
+          "relevance_score": 8,
+          "original_publish_time": "2026-12-15T15:55:54+00:00",
+          "misaki_take": "Pairing shaggy suede with a Vibram outsole is a deliberate material premium play — Vibram licensing and the hand-finishing demands of Rare Smoke Green suede add real cost at the component and QC level that a standard Vans vulcanized construction does not carry. This positions the OTW as a margin-expansion SKU, but it also raises the bar on incoming material inspection protocols that sourcing teams will need to enforce consistently across the run."
+        },
+        {
+          "title": "Stüssy and Dr. Martens Rework a '90s Safety Boot for the 7735 ST Collaboration",
+          "source_name": "Hypebeast",
+          "source_url": "https://hypebeast.com/2026/12/stussy-dr-martens-7735-st-collaboration-release-info",
+          "category": "Leather",
+          "relevance_score": 8,
+          "original_publish_time": "2026-12-15T02:17:51+00:00",
+          "misaki_take": "The call-out of British-made production on a $230 collaboration is doing significant brand work here — Wanama leather from Argentina combined with UK manufacturing is a cost structure that most volume brands would not touch, and Dr. Martens knows it. For sourcing directors evaluating near-shoring narratives, this collaboration is a live case study in how \"origin story\" premiums can be monetized at retail when the product category supports it."
+        },
+        {
+          "title": "Bata India Positioned as India-Canada CEPA Removes Duties Up to 20% on Footwear Exports - Sahi",
+          "source_name": "Google News - Footwear Exports",
+          "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNDJjbTRHUjVGX0pLMmwyMWZ3RmkyUXZ4a0lGS1ZzUWc3TDVDM0paSG02Qi1FajA3Y2xuMTF2aGhWVG44Nzl0MFB3c1pDdUJKbExzNENTYlk4RDFZTndvbnZmazhEenFDTXIxcFQwUmt5WGJPc05reThxckFaOFQ2ZnpINkRiRUNzZzFRemxsTkVaWllWZEhsaGlpa3JMdy0yZmwwMmxta1pwQlVacWZieFBB?oc=5",
+          "category": "Trade Data",
+          "relevance_score": 8,
+          "original_publish_time": "2026-12-14T03:49:22+00:00",
+          "misaki_take": "A 20-percentage-point duty removal on footwear exports into Canada is not incremental — it is a structural repricing event that makes Indian-origin product immediately more competitive against Vietnamese and Cambodian FOB on landed cost calculations for Canadian retail. Sourcing managers with Canadian distribution should be running updated landed cost models this week, and brands that have not yet developed Indian supplier relationships have just watched their window of comfortable inaction close considerably."
+        },
+        {
+          "title": "The Air Force 1 That Doesn’t Wait for Clear Skies",
+          "source_name": "Hypebeast",
+          "source_url": "https://hypebeast.com/2026/12/the-air-force-1-that-doesnt-wait-for-clear-skies",
+          "category": "Leather",
+          "relevance_score": 7,
+          "original_publish_time": "2026-12-19T16:00:17+00:00",
+          "misaki_take": ""
+        },
+        {
+          "title": "HIDDEN.NY and UGG Reunite for a Stealthy Second Collab",
+          "source_name": "Hypebeast",
+          "source_url": "https://hypebeast.com/2026/12/ugg-by-hidden-by-collection-two-tasman-ii-1184850-bkca-hardware-boot-black-green-collaboration-release-info",
+          "category": "Sustainability",
+          "relevance_score": 7,
+          "original_publish_time": "2026-12-18T08:00:54+00:00",
+          "misaki_take": "Calf hair as a feature material on a UGG collaboration is a deliberate step up the leather goods value chain — calf hair carries significant grading and matching challenges at cut-and-sew that add both cost and lead time versus standard shearling or synthetic alternatives. The darker winter palette and repeat partnership signal that UGG is building a credible premium tier with intent, not just chasing hype, which has implications for how their contract manufacturers need to be qualified and retained."
+        },
+        {
+          "title": "The Air Jordan 14 \"Chartreuse\" Hides Its Green in Grey Suede",
+          "source_name": "Hypebeast",
+          "source_url": "https://hypebeast.com/2026/12/jordan-brand-air-jordan-14-chartreuse-ix0206-001-2027-release-info",
+          "category": "Leather",
+          "relevance_score": 7,
+          "original_publish_time": "2026-12-18T07:37:23+00:00",
+          "misaki_take": "Grey suede as the dominant upper material on a retro Jordan at $215 is a cost-efficient path to a premium hand feel — suede finishing from Nike's established Vietnamese and Indonesian supplier base is well within existing capability, keeping FOB variance minimal against a standard leather retro. The understated colorway strategy Jordan Brand is running across multiple 2027 retros suggests a deliberate pivot toward sellthrough reliability over hype-cycle volatility, which is exactly what a retailer managing open-to-buy conservatively in an uncertain macro wants to hear."
+        },
+        {
+          "title": "From ASICS to New Balance, the Seven Best Sneakers to Cop This Week",
+          "source_name": "Highsnobiety",
+          "source_url": "https://www.highsnobiety.com/p/sneaker-releases-2026-december-week-3/",
+          "category": "Retail",
+          "relevance_score": 7,
+          "original_publish_time": "2026-12-16T13:24:21+00:00",
+          "misaki_take": "Studio Nicholson's continued pull toward low-profile ASICS silhouettes and Action Bronson's New Balance activation in the same weekly roundup reflects a market where performance-heritage platforms are absorbing collaborator demand that lifestyle-only brands used to own. For capacity planners at ASICS and New Balance, sustained collab velocity at this level is not a marketing footnote — it is a signal to protect dedicated collab production allocation in 2027 planning cycles before it gets cannibalized by core volume orders."
+        },
+        {
+          "title": "The Fugazi x New Balance Tokyo Design Studio Niobium C_1 Is Three Shoes in One",
+          "source_name": "Hypebeast",
+          "source_url": "https://hypebeast.com/2026/12/fugazi-new-balance-tokyo-design-studio-niobium-c1-msnb18gx-release-info",
+          "category": "Sustainability",
+          "relevance_score": 7,
+          "original_publish_time": "2026-12-16T08:32:49+00:00",
+          "misaki_take": "A modular three-in-one construction at $300 is an engineering and manufacturing complexity statement that very few factories in the world can execute to the tolerance required for each layer to function as a standalone wearable shoe. New Balance Tokyo Design Studio is effectively using this as a proof-of-concept for modular footwear assembly — a direction that has profound implications for repair, resale, and circular economy compliance frameworks that brands operating in the EU market will face by 2028."
+        }
+      ]
+    },
     {
       "id": "wk50-2026",
       "week_number": 50,
@@ -907,107 +1008,6 @@
           "relevance_score": 5,
           "original_publish_time": "2026-10-17T18:49:35+00:00",
           "misaki_take": ""
-        }
-      ]
-    },
-    {
-      "id": "wk41-2026",
-      "week_number": 41,
-      "year": 2026,
-      "date_from": "2026-10-05",
-      "date_to": "2026-10-11",
-      "published": "2026-10-11T14:45:19.525830+00:00",
-      "intro": "Week 41 brings no single seismic event, but the pattern is clear: the industry is doubling down on material differentiation and talent recycling while product teams chase performance credibility through outsole and upper innovation. Premium collaborations and veteran hires signal that brands are playing defense on margin and offense on positioning simultaneously. Watch the Vibram and GORE-TEX moves closely — when volume players start paying for licensed technical components, the cost-of-goods conversation gets more complicated fast.",
-      "articles": [
-        {
-          "title": "STOKE Shoes Welcomes Footwear Industry Veteran Dave Powers as Advisor and Investor - PR Newswire",
-          "source_name": "Google News - Footwear Industry",
-          "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOekhTX2tEYlE2NFZ1RU9jVmtzZEl4T05vTzNrN3pFWnB1OE91a3F3YXZRTy1HODB6ODB4RnU4aVk1eFBTMEtuSDg4TE9KRlJEWV9WWGdKOUlSSTR5T2VnSmtfenJuTEtuLXhLcGR5cWQ0UkkyNHhqWGNleUR1S2o4b0EzdG9jZVh1V0RBTVdpVGprbXRQTjhLWW9JMmVzUnV3TTc4QlA2dkhxb3J3cjdaRjBlRmhkQU1lSzJhNnkwV1V2NHBNaW1KVkxUbUlzYVlfU3V2Rw?oc=5",
-          "category": "Quality",
-          "relevance_score": 9,
-          "original_publish_time": "2026-10-06T10:00:00+00:00",
-          "misaki_take": "When a former Deckers CEO puts personal capital into an emerging men's sneaker brand, it is not a vanity move — it is a market signal about where he sees white space that the big platforms are too slow to address. For sourcing and ops teams at emerging brands, this kind of hire compresses the learning curve on vendor negotiation, MOQ leverage, and DTC margin architecture by years."
-        },
-        {
-          "title": "OTW by Vans Reworks the Chukka 49 With Vibram Tooling",
-          "source_name": "Hypebeast",
-          "source_url": "https://hypebeast.com/2026/10/otw-by-vans-chukka-49-vibram-vintage-cocoa-oil-green-dress-blue-suede-leather-release-info",
-          "category": "Leather",
-          "relevance_score": 8,
-          "original_publish_time": "2026-10-08T07:38:46+00:00",
-          "misaki_take": "Licensing a Vibram outsole into a $101 retail price point is a margin compression exercise that only makes sense if the brand is buying volume or absorbing the delta to defend a premium sub-line's positioning. The three-colorway drop in premium suede confirms OTW is being managed as a separate SKU architecture with its own costing logic, not a margin-matched extension of the core Vans line."
-        },
-        {
-          "title": "30 Years Later, Jordan's Space Jam Shoes Are Fresher Than Ever (EXCLUSIVE)",
-          "source_name": "Highsnobiety",
-          "source_url": "https://www.highsnobiety.com/p/jordan-space-jam-30th-anniversary-sneakers/",
-          "category": "Brand News",
-          "relevance_score": 6,
-          "original_publish_time": "2026-10-10T14:49:59+00:00",
-          "misaki_take": "A three-SKU Jordan 11 anniversary drop is a masterclass in IP amortization — Nike is extracting revenue from a 1996 film asset with near-zero incremental design cost while occupying retail floor space heading into Q4. The real operational question is allocation discipline: Jordan 11 production capacity is not elastic, and a triple-silhouette anniversary push at holiday will tighten supply on adjacent SKUs."
-        },
-        {
-          "title": "New Balance’s Understated Sneaker Brings Restraint to Skate Shoes",
-          "source_name": "Highsnobiety",
-          "source_url": "https://www.highsnobiety.com/p/new-balance-numeric-franky-villani-417-low/",
-          "category": "Leather",
-          "relevance_score": 6,
-          "original_publish_time": "2026-10-09T21:06:00+00:00",
-          "misaki_take": ""
-        },
-        {
-          "title": "The Salomon XT-6 GTX Takes on an Overcast “Stormy Weather” Palette",
-          "source_name": "Hypebeast",
-          "source_url": "https://hypebeast.com/2026/10/salomon-xt-6-gore-tex-tradewinds-stormy-weather-bog-l49214800-release-info",
-          "category": "Trade Data",
-          "relevance_score": 6,
-          "original_publish_time": "2026-10-09T09:07:36+00:00",
-          "misaki_take": ""
-        },
-        {
-          "title": "LeBron James’ Nike Sneakers Are Notoriously Heavy — but His Newest Is the Lightest Yet",
-          "source_name": "Footwear News",
-          "source_url": "https://wwd.com/footwear-news/sneaker-news/nike-lebron-24-stars-release-date-1239315600/",
-          "category": "Retail",
-          "relevance_score": 6,
-          "original_publish_time": "2026-10-06T15:43:35+00:00",
-          "misaki_take": ""
-        },
-        {
-          "title": "Dave Powers Comes Out of Footwear Retirement to Join Men’s Sneaker Brand Stoke Shoes as Investor, Advisor",
-          "source_name": "Footwear News",
-          "source_url": "https://wwd.com/footwear-news/shoe-industry-news/dave-powers-stoke-shoes-investor-advisor-1239315825/",
-          "category": "Quality",
-          "relevance_score": 6,
-          "original_publish_time": "2026-10-06T15:38:02+00:00",
-          "misaki_take": ""
-        },
-        {
-          "title": "Vans' Waterproof Skate Boots Kinda Go Hard",
-          "source_name": "Highsnobiety",
-          "source_url": "https://www.highsnobiety.com/p/vans-sk8-hi-gore-tex-insulated-shoes/",
-          "category": "Retail",
-          "relevance_score": 6,
-          "original_publish_time": "2026-10-05T20:36:33+00:00",
-          "misaki_take": "Vans putting GORE-TEX and insulation into the Sk8-Hi chassis ahead of winter is a direct response to market share erosion in the cold-weather casual category, where brands like Salomon and The North Face have been pulling skate-adjacent consumers at higher ASPs. The clean 'Light Grey' colorway suggests this is being positioned for lifestyle retail rather than core skate doors, which changes the conversation around end-use and who the real competitor is."
-        },
-        {
-          "title": "Brooks Brothers x Converse Rework the All Star Aged Hi and Ox Around a ‘50s Wrestling Shoe",
-          "source_name": "Hypebeast",
-          "source_url": "https://hypebeast.com/2026/10/brooks-brothers-converse-all-star-aged-ox-hi-release-info",
-          "category": "Brand News",
-          "relevance_score": 6,
-          "original_publish_time": "2026-10-05T06:29:09+00:00",
-          "misaki_take": ""
-        },
-        {
-          "title": "FAIST Voices: meet Carité Shoemaking Group - World Footwear",
-          "source_name": "Google News - Footwear Industry",
-          "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM2VaN3hOdE9nSy1QZlZJNVZ2V0I3eDA3dk9BOEY5ZjY5ZV9WUlFwMUwya1JLc1VnLThFemc5QmlRUG5FUGd6TUZzbFZ2TVhPcmRNakp5NGZGaEhBeXhfT2dZSGFBRUlXS1FmLVJoT1FSc3B0OUFhdnN4bFRvU2xTMEVBSE11T29FZmEzbHpfVTk?oc=5",
-          "category": "Retail",
-          "relevance_score": 6,
-          "original_publish_time": "2026-10-04T23:04:26+00:00",
-          "misaki_take": "Manufacturer profiles in trade publications are rarely editorial — they are visibility investments in a sourcing environment where brand executives are actively auditing their factory networks for ethical compliance and production capability depth. Carité's participation in the FAIST platform suggests they are competing for mid-to-premium European brand business where factory storytelling is part of the vendor qualification process."
         }
       ]
     }
