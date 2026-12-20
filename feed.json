@@ -1,8 +1,93 @@
 {
-  "last_updated": "2026-12-20T16:09:04.628051+00:00",
-  "total_articles": 146,
+  "last_updated": "2026-12-20T20:35:53.032956+00:00",
+  "total_articles": 148,
   "sources_checked": 61,
   "articles": [
+    {
+      "id": "34395c30b20d",
+      "title": "Nike’s Timberland-Coded Forces Are Ridiculously Clean",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/nike-air-force-1-low-black-taupe/",
+      "original_publish_time": "2026-12-20T19:06:38+00:00",
+      "scraped_time": "2026-12-20T20:28:45.144168+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike",
+        "Timberland"
+      ],
+      "keywords_matched": [
+        "boot"
+      ],
+      "relevance_score": 5,
+      "summary": "Nike's Air Force 1 Low appear with hiking boot-style details & a clean \"Black/Taupe\" colorway. It's like a Timberland boot in AF1 form.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "62fa24013174",
+      "title": "Timberland’s Latest Premium 6-Inch Waterproof Boot Collaboration Features Some Major Upgrades",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/sneaker-news/billys-ent-timberland-premium-6-inch-boot-vibram-gore-tex-1239507165/",
+      "original_publish_time": "2026-12-20T18:36:46+00:00",
+      "scraped_time": "2026-12-20T20:25:11.558056+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Timberland",
+        "Vibram"
+      ],
+      "keywords_matched": [
+        "boot"
+      ],
+      "relevance_score": 6,
+      "summary": "Including waterproof Gore-Tex, durable Vibram rubber and oiled suede.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "7a448a144540",
+      "title": "IShowSpeed Turns Japan’s Hayabusa Bullet Train Into a Sneaker",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/ishowspeed-balun-jr-east-spd-01-hayabusa-japan-release-info",
+      "original_publish_time": "2026-12-20T15:53:32+00:00",
+      "scraped_time": "2026-12-20T20:25:21.955964+00:00",
+      "time_delta_mins": 0,
+      "category": "Sustainability",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear",
+        "sneakers",
+        "sole",
+        "upper"
+      ],
+      "relevance_score": 4,
+      "summary": "Summary Balun’s SPD-01 borrows its green upper, white sole and pink stripe from JR East’s E5 series ShinkansenThe 300-pair “Hayabusa” edition released in Japan on December 20 for ¥10,900 JPY Name: Balun x JR East SPD-01 “Hayabusa”Colorway: Green/PinkSKU: SPD012701-716-MSMSRP: ¥10,900 JPYRelease Date: December 20, 2026 (Japan)Where to Buy: mita sneakersThe giveaway is the pink stripe. On JR East’s E5 series Shinkansen, it runs the length of the train, separating the green upper half from the white body below. On IShowSpeed’s Balun SPD-01 “Hayabusa,” it wraps around the heel and tapers off just before the toe.For the first collaboration from his new footwear label, the streamer teamed up with the Japanese railway operator on a 300-pair run of the slip-on. The campaign puts Speed in a matchin",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "3c7bc1cb99ca",
+      "title": "The footwear and handbag industry has opportunities arising from the ART Agreement. - Vietnam.vn",
+      "source_name": "Google News - Footwear Industry",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMzhjUWhDc0d1SEQ0dUhLYlNnemNIcklCeHFiVTdUREZ3MzBDY2Z6a0hhTmZEOGlHZ1Q5TFZNd3YtYnYxTlNOQ1RJZUFpd2wyZ3F2NDJaV184SV8zdTUxd0szN2tzVzAzTkZSd3J0YTc5N0hRRE5Sek9qbllrdWRiTmJR?oc=5",
+      "original_publish_time": "2026-12-20T14:14:43+00:00",
+      "scraped_time": "2026-12-20T20:25:32.867442+00:00",
+      "time_delta_mins": 0,
+      "category": "Supply Chain",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "The footwear and handbag industry has opportunities arising from the ART Agreement. Vietnam.vn",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "bb47bf0a60ad",
       "title": "Nike’s Shox Monsterfly Pairs a Slim Forefoot With a Sculpted Silver Heel",
@@ -2987,49 +3072,6 @@
       ],
       "relevance_score": 4,
       "summary": "Nike's Zoom Skylon 11 sneakers get a cozy winter makeover, complete with hairy suede uppers.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "d6d3c67d34b0",
-      "title": "Ben-G’s Chocolate Nike AF1 Skate Shoes Are Just as Sweet Without the Logo",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/ben-g-nike-sb-air-force-1-light-chocolate/",
-      "original_publish_time": "2026-12-13T19:20:46+00:00",
-      "scraped_time": "2026-12-13T19:38:29.246401+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "shoes"
-      ],
-      "relevance_score": 5,
-      "summary": "Nike SB releases Ben-G's unbranded Air Force 1 Low \"Light Chocolate\" skate shoes. Spoiler: they still hit sans logo.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "bfc48d227941",
-      "title": "Nike’s Iconic Air Jordans Are Swooshless “Bottega” Sneakers Now",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/jordan-1-low-method-of-make-black/",
-      "original_publish_time": "2026-12-13T18:42:34+00:00",
-      "scraped_time": "2026-12-13T19:38:29.246884+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "Nike",
-        "Jordan"
-      ],
-      "keywords_matched": [
-        "sneakers"
-      ],
-      "relevance_score": 7,
-      "summary": "The new woven leather Method of Make Jordan 1 Low sneaker gets two new colorways, including an all-black option.",
       "ren_take": "",
       "image_url": ""
     }
