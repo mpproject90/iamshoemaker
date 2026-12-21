@@ -1,8 +1,51 @@
 {
-  "last_updated": "2026-12-21T20:15:11.386117+00:00",
-  "total_articles": 150,
-  "sources_checked": 60,
+  "last_updated": "2026-12-21T23:37:00.256110+00:00",
+  "total_articles": 145,
+  "sources_checked": 61,
   "articles": [
+    {
+      "id": "dfbda2017c1e",
+      "title": "Only Y-3 Can Make a Distorted adidas Shoe Look This Luxe",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/adidas-y-3-tokyo-warped/",
+      "original_publish_time": "2026-12-21T22:56:17+00:00",
+      "scraped_time": "2026-12-21T23:29:48.674718+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Adidas",
+        "Off-White"
+      ],
+      "keywords_matched": [
+        "sneakers"
+      ],
+      "relevance_score": 4,
+      "summary": "adidas Y-3 releases new Tokyo Warped sneakers in fresh colorways like black/off-white. Here's everything on the drop.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "063a9d820296",
+      "title": "This SoleFly x Air Jordan 5 Sample Features Miami Hurricanes Colors",
+      "source_name": "Sneaker News",
+      "source_domain": "sneakernews.com",
+      "source_url": "https://sneakernews.com/2026/12/21/solefly-air-jordan-5-miami-sample/",
+      "original_publish_time": "2026-12-21T21:00:22+00:00",
+      "scraped_time": "2026-12-21T23:26:03.158975+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [
+        "Jordan"
+      ],
+      "keywords_matched": [
+        "sole"
+      ],
+      "relevance_score": 5,
+      "summary": "SoleFly was up to its usual tricks with an end-of-year Jordan collaboration that had plenty bringing white-out to their premature Sneaker of the Year lists.... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post This SoleFly x Air Jordan 5 Sample Features Miami Hurricanes Colors appeared first on Sneaker News . The post This SoleFly x Air Jordan 5 Sample Features Miami Hurricanes Colors appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "3c37a930c1c3",
       "title": "adidas Basketball Is Bringing Heat To The Holidays",
@@ -2976,155 +3019,6 @@
       ],
       "relevance_score": 6,
       "summary": "BioShoes4All presents its main results in New York World Footwear",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "ec9fde3bf841",
-      "title": "The Nike Air Max 90 Cops A “Doctor Doom” Colorway",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/12/14/nike-air-max-90-doctor-doom-dm0029-027/",
-      "original_publish_time": "2026-12-14T23:00:08+00:00",
-      "scraped_time": "2026-12-15T08:19:24.059709+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Nike",
-        "Adidas"
-      ],
-      "keywords_matched": [
-        "shoes"
-      ],
-      "relevance_score": 4,
-      "summary": "Bape and adidas might be the ones dropping official “Doctor Doom” shoes, but with “Avengers: Doomsday” set to flood theaters around the world in a... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post The Nike Air Max 90 Cops A \"Doctor Doom\" Colorway appeared first on Sneaker News . The post The Nike Air Max 90 Cops A “Doctor Doom” Colorway appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "cff62a4ab575",
-      "title": "adidas Turns The Formotion F50 Into A Loafer",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/12/14/adidas-turns-the-formotion-f50-into-a-loafer/",
-      "original_publish_time": "2026-12-14T22:00:19+00:00",
-      "scraped_time": "2026-12-15T08:19:24.061035+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [
-        "Adidas"
-      ],
-      "keywords_matched": [
-        "shoes"
-      ],
-      "relevance_score": 3,
-      "summary": "Can we credibly call the “sneaker loafer” a trend any longer? As more and more brands line up to turn their staple shoes into formal... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post adidas Turns The Formotion F50 Into A Loafer appeared first on Sneaker News . The post adidas Turns The Formotion F50 Into A Loafer appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "fec0dd6c1282",
-      "title": "Bata India Positioned as India-Canada CEPA Removes Duties Up to 20% on Footwear Exports - Sahi",
-      "source_name": "Google News - Footwear Exports",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNDJjbTRHUjVGX0pLMmwyMWZ3RmkyUXZ4a0lGS1ZzUWc3TDVDM0paSG02Qi1FajA3Y2xuMTF2aGhWVG44Nzl0MFB3c1pDdUJKbExzNENTYlk4RDFZTndvbnZmazhEenFDTXIxcFQwUmt5WGJPc05reThxckFaOFQ2ZnpINkRiRUNzZzFRemxsTkVaWllWZEhsaGlpa3JMdy0yZmwwMmxta1pwQlVacWZieFBB?oc=5",
-      "original_publish_time": "2026-12-14T21:48:07+00:00",
-      "scraped_time": "2026-12-21T20:04:43.874713+00:00",
-      "time_delta_mins": 0,
-      "category": "Trade Data",
-      "brands_mentioned": [
-        "Bata"
-      ],
-      "keywords_matched": [
-        "footwear",
-        "footwear exports"
-      ],
-      "relevance_score": 8,
-      "summary": "Bata India Positioned as India-Canada CEPA Removes Duties Up to 20% on Footwear Exports Sahi",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "71400b2bacff",
-      "title": "Leather and footwear exports to jump 10 fold to Canada - The Times of India",
-      "source_name": "Google News - India Leather",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZlZDVXFESTR4UE83YUQ1S0NjUWFmR09ZdVJOVlBkN3FfQWFMRF9hQWVCMk9QcVdqMWRlZDI2RDVVSVBUalEtVGxlSDJuUUZYWnNTTW15cGtZQldSQnVieG16ckVxOGZIYWdIYzVTeXA0Z1UxN0lXTlJmRlFMZXU3aHVyTHpLRnpvMUg5S25qXzVqOWdNNkQ2c2JRSEE2d1VJdjVPN0haYlRGY04xLVlpNVUweWxXVWtoZURVWDY5MlNpUE5zVzZ5VtIBzgFBVV95cUxQQThIWElURUNYSF9rQ3p1M0xOQVlORUpEOER2NzBZLV8wc1BUYTl6clBjZzJ6THF6V085OW9PTlhIREZLM1JJeEZKV1ZUcFVNVnpWM2h1emFNLWlNbnEtWllVZ0stRzNqMXc5aTRWY3JRUVZfbkVnNHFZOUdUaktPQ1VWWHZJQ3pLT0RiaUFiaXJIcU8wNlRxeXhKVWNtdGJCM25QbWVjaV8xUnhfdzdZRzI0MHZMNjdsVFh4cjJBZTQ1aTh6ZHNYczdfY1Q2Zw?oc=5",
-      "original_publish_time": "2026-12-14T21:43:00+00:00",
-      "scraped_time": "2026-12-17T17:21:59.351303+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear",
-        "footwear exports"
-      ],
-      "relevance_score": 6,
-      "summary": "Leather and footwear exports to jump 10 fold to Canada The Times of India",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "7467db097ec5",
-      "title": "Nike’s Netted Air Jordan Is a Techy Catch",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/jordan-1-low-light-army/",
-      "original_publish_time": "2026-12-14T21:30:07+00:00",
-      "scraped_time": "2026-12-14T21:49:07.246043+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Nike",
-        "Jordan"
-      ],
-      "keywords_matched": [],
-      "relevance_score": 5,
-      "summary": "The Air Jordan 1 Low gets a Flight Tech makeover, complete with netted underlays & a rugged \"Light Army\" colorway.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "3b94e22aef0d",
-      "title": "Lil Uzi Vert’s Debut Vans Capsule Brings His Love of Pink to Two Classic Sneakers",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/sneaker-news/lil-uzi-vert-vans-authentic-old-skool-release-date-1239497221/",
-      "original_publish_time": "2026-12-14T20:20:40+00:00",
-      "scraped_time": "2026-12-14T21:45:31.993052+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "Vans"
-      ],
-      "keywords_matched": [
-        "hide",
-        "sneakers",
-        "upper"
-      ],
-      "relevance_score": 7,
-      "summary": "A woven upper and cowhide accents come to the Authentic and Old Skool, respectively.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "12b19ec250ba",
-      "title": "How Urban Outfitters Is Attracting New Footwear Fans With Adidas Originals Relaunch and More Gen Z-centric Moves",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-features/urban-outfitters-adidas-originals-relaunch-interview-1239497732/",
-      "original_publish_time": "2026-12-14T20:19:31+00:00",
-      "scraped_time": "2026-12-14T21:45:31.994854+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [
-        "Adidas"
-      ],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 5,
-      "summary": "The Samba OG, Handball Spezial, Tokyo and Taekwondo models are all performing well.",
       "ren_take": "",
       "image_url": ""
     }
