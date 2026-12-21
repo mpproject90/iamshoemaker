@@ -1,8 +1,31 @@
 {
-  "last_updated": "2026-12-20T20:35:53.032956+00:00",
-  "total_articles": 148,
+  "last_updated": "2026-12-21T02:05:18.060462+00:00",
+  "total_articles": 147,
   "sources_checked": 61,
   "articles": [
+    {
+      "id": "2f79d1d70625",
+      "title": "NOCTA and Nike Revisit the Air Max BW in \"Dusty Cactus\"",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/nocta-nike-air-max-bw-dusty-cactus-iw7854-300-first-look-release-info",
+      "original_publish_time": "2026-12-21T01:18:01+00:00",
+      "scraped_time": "2026-12-21T01:54:00.364544+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "insole",
+        "sole",
+        "upper"
+      ],
+      "relevance_score": 5,
+      "summary": "Summary Following emerging images of a \"Black/White\" pair, NOCTA and Nike have surfaced the Air Max BW \"Dusty Cactus\" as one of several colorways set to drop in 2027Closely tied to Grime and UK sneaker culture, the silhouette pairs a two-tone blue leather upper with vivid orange Swooshes, rear NOCTA hits, and a silver insoleExpected in Spring 2027 in unisex sizing, the sneaker will retail for $150 USD via NOCTA, Nike, and other retailers Name: NOCTA x Nike Air Max BW \"Dusty Cactus\"Colorway: Dusty Cactus/Safety OrangeSKU: IW7854-300MSRP: $150 USDRelease Date: Spring 2027Where to Buy: NikeNOCTA and Nike are expanding their partnership with the NOCTA x Nike Air Max BW \"Dusty Cactus\". After unveiling a run of original models through Drake’s NOCTA line—most recently the Hot Step Terra and Air M",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "34395c30b20d",
       "title": "Nike’s Timberland-Coded Forces Are Ridiculously Clean",
@@ -3030,48 +3053,6 @@
       ],
       "relevance_score": 8,
       "summary": "Bata India Positioned as India-Canada CEPA Removes Duties Up to 20% on Footwear Exports Sahi",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "f783583f4f6a",
-      "title": "U.S. Apparel and Footwear Industry: Figures - Opportimes",
-      "source_name": "Google News - Footwear Industry",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lM3FIOElZZnotSzJQZmlEd213dXgycnVYd3A0T1dvUnVHaHVGOEtKU2tIVXVramlaUDdjTVd6Y08xU0RIajk2SmN0NDdQUklDdEdCNzM5cWF5RGxDRFpYWXdwTDIzOFBaX3o1UUFsRmpNc3lMR2pfRDYzdnI?oc=5",
-      "original_publish_time": "2026-12-14T01:14:12+00:00",
-      "scraped_time": "2026-12-14T06:54:30.116425+00:00",
-      "time_delta_mins": 0,
-      "category": "Supply Chain",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear",
-        "footwear industry"
-      ],
-      "relevance_score": 6,
-      "summary": "U.S. Apparel and Footwear Industry: Figures Opportimes",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "631dfb3b1d3a",
-      "title": "Nike Winterized Its Techy Runner. Now, It’s a Saucy Suede Sneaker",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/nike-zoom-skylon-11-kettle/",
-      "original_publish_time": "2026-12-13T21:05:47+00:00",
-      "scraped_time": "2026-12-14T02:24:35.866724+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "sneakers",
-        "upper"
-      ],
-      "relevance_score": 4,
-      "summary": "Nike's Zoom Skylon 11 sneakers get a cozy winter makeover, complete with hairy suede uppers.",
       "ren_take": "",
       "image_url": ""
     }
