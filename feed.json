@@ -1,8 +1,70 @@
 {
-  "last_updated": "2026-12-22T12:23:32.634000+00:00",
-  "total_articles": 130,
+  "last_updated": "2026-12-22T18:06:58.573691+00:00",
+  "total_articles": 132,
   "sources_checked": 60,
   "articles": [
+    {
+      "id": "5aa29ba5322e",
+      "title": "The Italian footwear industry meets the aspirations of young Egyptians - ANSA",
+      "source_name": "Google News - Footwear Industry",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNdjdYbkJnaDlTVWZ2NURhUFR3QnFDd2VKLUhhVWhIMVZPd1NwVm5KaGltaElWa0FuVEZxMjEwaXpBNUZ3cXRwZG9pM0tQRzNrNEU3UGN0VGMxb3FyTGVKdlJEV0hKSnFkdlY2ZXg0a3BRX2g3NW1HSHdaNU9RMm4ybEl4aUZxSzJ3V3lTTl9pS2N3UFJkMHhZSUFjcFp2a0dqUWFpa25fN1NEUmhGRlhGM052UFUxUGNUeDNTc21wb09GQldYTnBlYTR4RmtDSFlpdFluSmd0UGtVWS1paDFYbDhjNVAyMUJhcWk0b2wzNEFwVGhjVUtzRjNDZzY3QlFCSXRicm1aSQ?oc=5",
+      "original_publish_time": "2026-12-22T17:39:00+00:00",
+      "scraped_time": "2026-12-22T17:51:42.504935+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear",
+        "footwear industry"
+      ],
+      "relevance_score": 6,
+      "summary": "The Italian footwear industry meets the aspirations of young Egyptians ANSA",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "78a9f77dea14",
+      "title": "Nike SNKRS Announces Most Sought-After Releases Of 2026",
+      "source_name": "Sneaker News",
+      "source_domain": "sneakernews.com",
+      "source_url": "https://sneakernews.com/2026/12/22/nike-snkrs-announces-most-sought-after-releases-of-2026/",
+      "original_publish_time": "2026-12-22T17:00:40+00:00",
+      "scraped_time": "2026-12-22T17:51:31.708726+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "shoes"
+      ],
+      "relevance_score": 3,
+      "summary": "As the Sneaker of the Year convo rages on, Nike SNKRS has announced its most sought-after releases of 2026; not necessarily the best shoes, but... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Nike SNKRS Announces Most Sought-After Releases Of 2026 appeared first on Sneaker News . The post Nike SNKRS Announces Most Sought-After Releases Of 2026 appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "3177999f8958",
+      "title": "ASICS’ GEL-SJ33 Has 33 Reasons to Move Differently",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/asics-gel-sj33/",
+      "original_publish_time": "2026-12-22T14:57:35+00:00",
+      "scraped_time": "2026-12-22T17:59:52.320226+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "ASICS"
+      ],
+      "keywords_matched": [
+        "upper"
+      ],
+      "relevance_score": 3,
+      "summary": "ASICS' new GEL-SJ33 brings a seamless, second-skin upper, sculptural proportions and 3D-printed detailing into an everyday silhouette.⁠",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "92b1dc8941fa",
       "title": "Drake’s NOCTA x Nike Air Modmax Surfaces in “Volt” and “Black/Light Racer Blue”",
@@ -553,6 +615,25 @@
       ],
       "relevance_score": 4,
       "summary": "Summary Nike is bringing its Valentine's Day 2027 candy heart theme to the Dunk Low after the motif appeared on an all-white Air Force 1 Low in OctoberSet across an all-red color scheme with white branding and midsole, the pair mixes inscriptions like \"Be Mine,\" \"Bite Me,\" and \"Just Do It\" with a lone pink candy heart on the heelThe Nike Dunk Low \"Valentine's Day Candy Heart Red\" releases on January 14, 2027, via Nike.com Name: Nike Dunk Low \"Valentine’s Day Candy Heart Red\"Colorway: Challenge Red/Pink Foam-Pale PinkSKU: IR2427-600MSRP: $120 USDRelease Date: January 14, 2027Where to Buy: NikeNike is bringing its seasonal candy heart motif to the Dunk Low \"Valentine's Day Candy Heart Red\". Remaining a common theme throughout much of Nike's Valentine's Day 2027 range, the hearts cover most o",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "0924e1290e91",
+      "title": "Marek Górecki nominated as next President of the European Footwear Confederation - World Footwear",
+      "source_name": "Google News - Footwear Industry",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcHNhVXJoWHdkMmZzLTNkRzF5Rko5bC11ZlFWSWhrYWlZMUgtQnU3RWFyRk9NdzNXZE1KeHUyNnBmVEVQTnBnQUVxV2RvTnVzX19haXBxSHlwSHFyQVRYX3VUTWVzZW90bFRUOGhOWWszZEpHMWpJR2xibklyckl0WmpBVXRnZ0I1dzh4SWNEdERVRllVa1Iwd1lIcW9DQnctQzZWR2JNWHlUSTFKTUVtOEswcndjYV9CMVlubDFkcFYzdWM?oc=5",
+      "original_publish_time": "2026-12-21T08:00:00+00:00",
+      "scraped_time": "2026-12-22T17:51:42.505640+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "Marek Górecki nominated as next President of the European Footwear Confederation World Footwear",
       "ren_take": "",
       "image_url": ""
     },
@@ -2671,50 +2752,6 @@
       ],
       "relevance_score": 3,
       "summary": "India-US Trade Deal: Textile, Jewellery And Footwear Exporters Look To Reclaim US Market BW Businessworld",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "c30ecdaae5c5",
-      "title": "Air Jordans, Nikes and Vans Were StockX’s Top-Selling Sneakers of 2026 — Here’s the Full Ranking",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/sneaker-news/stockx-top-selling-sneakers-2026-jordan-nike-vans-1239498872/",
-      "original_publish_time": "2026-12-15T17:15:20+00:00",
-      "scraped_time": "2026-12-16T00:48:17.071872+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [
-        "Vans"
-      ],
-      "keywords_matched": [
-        "sneakers"
-      ],
-      "relevance_score": 9,
-      "summary": "Find out where your favorites ended up.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "91f3d031254f",
-      "title": "Vans' Minty-Fresh Skate Boot Is a Breath of Fresh Air",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/vans-otw-half-cab-sp-boot-vibram-mint/",
-      "original_publish_time": "2026-12-15T15:55:54+00:00",
-      "scraped_time": "2026-12-15T16:33:47.937762+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "Vans",
-        "Vibram"
-      ],
-      "keywords_matched": [
-        "boot",
-        "sole"
-      ],
-      "relevance_score": 8,
-      "summary": "Vans takes its classic Half Cab in a more rugged direction with the OTW skate boot, pairing shaggy Rare Smoke Green suede with a Vibram sole.",
       "ren_take": "",
       "image_url": ""
     }
