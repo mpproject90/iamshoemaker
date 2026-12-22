@@ -1,8 +1,130 @@
 {
-  "last_updated": "2026-12-22T18:06:58.573691+00:00",
-  "total_articles": 132,
+  "last_updated": "2026-12-22T21:59:13.486593+00:00",
+  "total_articles": 135,
   "sources_checked": 60,
   "articles": [
+    {
+      "id": "738ecb41b066",
+      "title": "adidas’ “Birkenstock” Clog’s Having a Good Fuzzy Hair Day",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/adidas-adimule-silver-green/",
+      "original_publish_time": "2026-12-22T20:46:59+00:00",
+      "scraped_time": "2026-12-22T21:51:53.382915+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Adidas",
+        "Birkenstock"
+      ],
+      "keywords_matched": [],
+      "relevance_score": 4,
+      "summary": "adidas releases a fuzzy suede version of its Birkenstock-style Adimules. Here's everything on the \"Silver Green\" pair.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "090f5febd673",
+      "title": "Timberland’s Hyper-Limited ‘Sonic the Hedgehog’ 6-Inch Boot Collaboration Is Back — and This Time They Made More Pairs",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/sneaker-news/sonic-the-hedgehog-timberland-premium-6-inch-waterproof-boot-tb0a5rnw05j-1239510203/",
+      "original_publish_time": "2026-12-22T19:10:29+00:00",
+      "scraped_time": "2026-12-22T21:48:03.818747+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [
+        "Timberland"
+      ],
+      "keywords_matched": [
+        "boot"
+      ],
+      "relevance_score": 5,
+      "summary": "In celebration of the iconic video game franchise's 35th anniversary.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "994eeb686a74",
+      "title": "Nike’s Military-Coded Air Max Is a High-Rank Flex",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/nike-air-max-90-newsprint/",
+      "original_publish_time": "2026-12-22T18:40:11+00:00",
+      "scraped_time": "2026-12-22T21:51:53.383585+00:00",
+      "time_delta_mins": 0,
+      "category": "Sustainability",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [],
+      "relevance_score": 3,
+      "summary": "Nike's Air Max 90 Premium sneaker lands in \"Newsprint,\" which results in this satisfying rugged green spin.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "2927abfdc303",
+      "title": "Genesco Names Crocs, Reebok Alum Adam Michaels to Its Board",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/genesco-adam-michaels-board-appointment-1239510113/",
+      "original_publish_time": "2026-12-22T18:22:25+00:00",
+      "scraped_time": "2026-12-22T21:48:03.820324+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Reebok",
+        "Crocs"
+      ],
+      "keywords_matched": [],
+      "relevance_score": 4,
+      "summary": "Michaels spent 12 years at Crocs Inc., most recently serving as its chief digital officer.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "6dfa97221eaa",
+      "title": "What’s Next for Kevin Durant After Sudden Nike Split?",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/sneaker-news/kevin-durant-new-deal-prospects-post-nike-1239509612/",
+      "original_publish_time": "2026-12-22T18:05:05+00:00",
+      "scraped_time": "2026-12-22T21:48:03.820668+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "shoes"
+      ],
+      "relevance_score": 3,
+      "summary": "Durant is an all-time great, but is it worth signing a player past his best days when basketball shoes are no longer as relevant as in the past?",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "53fae5883795",
+      "title": "First Look At Drake’s NOCTA Nike Air Modmax In “Light Racer Blue”",
+      "source_name": "Sneaker News",
+      "source_domain": "sneakernews.com",
+      "source_url": "https://sneakernews.com/2026/12/22/nocta-nike-air-modmax-light-racer-blue-iq6711-001/",
+      "original_publish_time": "2026-12-22T18:00:43+00:00",
+      "scraped_time": "2026-12-22T21:48:14.392691+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "Drake’s line of NOCTA footwear with Nike might no longer earn much attention in terms of hype, but as far as producing actually new and... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post First Look At Drake's NOCTA Nike Air Modmax In \"Light Racer Blue\" appeared first on Sneaker News . The post First Look At Drake’s NOCTA Nike Air Modmax In “Light Racer Blue” appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "5aa29ba5322e",
       "title": "The Italian footwear industry meets the aspirations of young Egyptians - ANSA",
@@ -2692,66 +2814,6 @@
       ],
       "relevance_score": 3,
       "summary": "Nike is adding new dimensions to the Air Force 1 in 2027, including mule and chukka boot versions built to pull in new audiences beyond... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Tongue Covers With Metal Bolts Accompany This Nike Air Force 1 For Women appeared first on Sneaker News . The post Tongue Covers With Metal Bolts Accompany This Nike Air Force 1 For Women appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "79f40aa0c4e7",
-      "title": "Here Are Some Surprising Shoe Brands That Are Attracting Gen Z Now",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/gen-z-demographics-fashion-footwear-sneakers-1239493370/",
-      "original_publish_time": "2026-12-15T21:32:37+00:00",
-      "scraped_time": "2026-12-16T00:48:17.070810+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [
-        "Steve Madden"
-      ],
-      "keywords_matched": [
-        "boot",
-        "shoe brand"
-      ],
-      "relevance_score": 5,
-      "summary": "While mainstays like Steve Madden continue to rank high, Target's private label sneaker brand and Mou boots are on the radar.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "085d9bea0880",
-      "title": "You Might’ve Missed the Boots Zendaya Wore With Her Brooklyn Museum-Sourced Iris van Herpen Look",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-trends/zendaya-iris-van-herpen-boots-dune-part-three-law-roach-1239499537/",
-      "original_publish_time": "2026-12-15T19:02:19+00:00",
-      "scraped_time": "2026-12-16T00:48:17.071382+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "boot"
-      ],
-      "relevance_score": 3,
-      "summary": "Zendaya modeled a fall 2016 haute couture look at a New York photo call for \"Dune: Part Three.\"",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "431309a5b44c",
-      "title": "India-US Trade Deal: Textile, Jewellery And Footwear Exporters Look To Reclaim US Market - BW Businessworld",
-      "source_name": "Google News - Footwear Industry",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUXlnUWh0M1k0REtiV0lkdUt6QzY2YmUyemRoazVXMkgzZjdNTXk3Rl9hbTRxTHpZcGZPQlNLY1hzalp5R0IxYmVoYThOUk1qY1pidVJiRlQtdWM1QldXXzVubkl1a3dqOVo1OGl6LVpsYnBXdnBVdGlZNVhPeFJTbHVhaVRoVDZlbXVXUWp6Tjl0RzVwYkRGR1V3V08yTFBIbUl1UVFqcmtsLXpiWHdrYjFEOGpldEZqZDRMV3g3dkNvWHNpTTFEMXZR?oc=5",
-      "original_publish_time": "2026-12-15T18:17:47+00:00",
-      "scraped_time": "2026-12-16T04:57:09.790567+00:00",
-      "time_delta_mins": 0,
-      "category": "Trade Data",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "India-US Trade Deal: Textile, Jewellery And Footwear Exporters Look To Reclaim US Market BW Businessworld",
       "ren_take": "",
       "image_url": ""
     }
