@@ -1,8 +1,137 @@
 {
-  "last_updated": "2026-12-23T03:21:51.354375+00:00",
-  "total_articles": 134,
-  "sources_checked": 64,
+  "last_updated": "2026-12-23T12:05:02.925243+00:00",
+  "total_articles": 128,
+  "sources_checked": 60,
   "articles": [
+    {
+      "id": "43b99ae95d89",
+      "title": "This Stüssy Collab Just Made a Winter Boot With Some Serious Street Cred",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/stussy-black-wanama-leather-boots/",
+      "original_publish_time": "2026-12-23T10:00:03+00:00",
+      "scraped_time": "2026-12-23T11:57:47.117402+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [
+        "Dr. Martens"
+      ],
+      "keywords_matched": [
+        "boot",
+        "footwear"
+      ],
+      "relevance_score": 5,
+      "summary": "Stüssy and Dr. Martens reunite for the 7735 winter boot, bringing workwear roots and streetwear attitude to a hard-wearing footwear collaboration.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "0b74d4f9faa1",
+      "title": "417 EDIFICE’s Latest adidas Collaboration Is All About Texture",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/417-edifice-x-adidas-originals-tokyo-brown-release-info",
+      "original_publish_time": "2026-12-23T09:13:25+00:00",
+      "scraped_time": "2026-12-23T11:53:57.904720+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Adidas"
+      ],
+      "keywords_matched": [
+        "footwear",
+        "upper"
+      ],
+      "relevance_score": 4,
+      "summary": "Name: 417 EDIFICE x adidas Originals TOKYO \"Brown\"Colorway: BrownSKU: TBCMSRP: ¥14,300 JPY (approx. $88 USD)Release Date: Available NowWhere to Buy: Rakuten Fashion417 EDIFICE has teamed up with adidas Originals for a refined Fall/Winter 2026 take on the archival TOKYO silhouette. Rooted in the legacy of classic vintage sports footwear, the sneaker keeps its defining athletic DNA while stepping into a more elevated space.The collaboration centers on a sharp, low-profile shape that feels sleek and timeless. Wrapping the streamlined upper is a rich, reddish-brown suede that immediately gives the pair seasonal warmth. To deepen the visual contrast, the design introduces crocodile-embossed accents across the construction. These textured overlays add subtle dimension without overwhelming the mi",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "fc70cbf8d19e",
+      "title": "The Nike LeBron 24 \"Year of the Goat\" Explodes in Purple and Red",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/nike-lebron-24-year-of-the-goat-ix0391-500-release-info",
+      "original_publish_time": "2026-12-23T08:42:58+00:00",
+      "scraped_time": "2026-12-23T11:53:57.907582+00:00",
+      "time_delta_mins": 0,
+      "category": "Supply Chain",
+      "brands_mentioned": [
+        "Nike",
+        "Off-White"
+      ],
+      "keywords_matched": [],
+      "relevance_score": 3,
+      "summary": "Name: Nike LeBron 24 “Year of the Goat”Colorway: Spiritual Purple/Saturn Gold-College Red-SailSKU: IX0391-500MSRP: $215 USDRelease Date: December 31 (China), February 5, 2027 (US)Where to Buy: NikeThe Nike LeBron 24 \"Year of the Goat\" turns LeBron James' latest signature shoe into a fireworks display for Lunar New Year. Official images show the basketball model in Spiritual Purple, Saturn Gold, College Red and Sail, with its festive references built into the color, eyelets and tongue.Color does most of the storytelling on the LeBron 24, starting with a gradient that shifts from deep purple into red. The transition evokes a night sky at the moment a firework goes off, giving the pair its sense of movement. Sail brings a softer, off-white note to an otherwise saturated palette.Metallic-inspi",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "53a6adffdddc",
+      "title": "Nike Dunk Low Premium \"New Slate Denim\" Packs Four Wild Prints Into One Upper",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/nike-dunk-low-premium-new-slate-denim-ir5702-400-release-info",
+      "original_publish_time": "2026-12-23T08:38:51+00:00",
+      "scraped_time": "2026-12-23T11:53:57.909053+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "upper"
+      ],
+      "relevance_score": 5,
+      "summary": "Name: Nike Dunk Low Premium \"New Slate Denim\"Colorway: New Slate/Coconut Milk/Blue EclipseSKU: IR5702-400MSRP: ¥20,350 JPY (approx. $125 USD)Release Date: February, 2027Where to Buy: Nike, BILLY'S ENTNike is updating its archival court staple with the Dunk Low Premium \"New Slate Denim.\" Scheduled to arrive in Japan in February 2027, the upcoming release reworks the familiar low-top silhouette through a dark denim build layered with varied animal-print textures.Rather than relying on a single uniform finish, each section of the shoe carries its own distinct graphic treatment. Crocodile, snake, leopard, and tiger prints are mapped across separate overlays, using the Dunk Low's natural panel breaks to give every pattern its own space without overwhelming the profile.The official color palette",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "34e70230bdc3",
+      "title": "Nike Goes Full Monochrome With the Air Max 95 Big Bubble \"Baroque Brown\"",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/nike-air-max-95-big-bubble-baroque-brown-jf8764-237-release-info",
+      "original_publish_time": "2026-12-23T07:40:55+00:00",
+      "scraped_time": "2026-12-23T11:53:57.910329+00:00",
+      "time_delta_mins": 0,
+      "category": "Manufacturing",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "midsole",
+        "outsole",
+        "sole"
+      ],
+      "relevance_score": 5,
+      "summary": "Name: Nike Air Max 95 Big Bubble \"Baroque Brown/Fauna Brown\"Colorway: Baroque Brown/Fauna BrownSKU: JF8764-237MSRP: ¥25,520 JPY (approx. $158 USD)Release Date: December 2026Where to Buy: NikeNike is refreshing its legendary Air Max 95 Big Bubble with a moody \"Baroque Brown/Fauna Brown\" edition built for winter. Known for once sparking a nationwide craze, the iconic runner strips away accent colors to embrace a muted, monochromatic palette. Underfoot, the Big Bubble tooling places high-volume cushioning front and center. A prominent, blue-tinted clear Air unit bulges well past the heel to create a standout profile. Along the forefoot, a row of small round windows adds classic detail. Grounding the dark chocolate midsole is a light gum outsole that completes the earthy color scheme with unde",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "be76b6931ffe",
+      "title": "Nike Brings Back the Air Bakin High in \"Phoenix Suns\" Colors",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/nike-air-bakin-high-phoenix-suns-jj6660-500-release-info",
+      "original_publish_time": "2026-12-23T06:56:52+00:00",
+      "scraped_time": "2026-12-23T11:53:57.911783+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "upper"
+      ],
+      "relevance_score": 3,
+      "summary": "Name: Nike Air Bakin High \"Phoenix Suns\"Colorway: Electro Purple/Black-Total OrangeSKU: JJ6660-500MSRP: $170 USDRelease Date: February 18, 2027Where to Buy: NikeNike is revisiting its archival basketball vault with the upcoming Nike Air Bakin High \"Phoenix Suns.\" Dressed in Electro Purple, Black, and Total Orange, the release aligns with Phoenix hosting the 2027 NBA All-Star Weekend and taps into the silhouette's bold 1990s hardwood design language.Ahead of the league's mid-season showcase in Arizona, Nike is outfitting several heritage basketball models in host-city color blocking. The Air Bakin High \"Phoenix Suns\" leans straight into that playbook, layering its wavy, ribbed upper overlays in Electro Purple and Black before punctuating the look with sharp Total Orange accents.Underfoot an",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "3f6d6f179802",
       "title": "YEEZY’s Towering AB-01 Boot Drops on Christmas Day",
@@ -2517,270 +2646,6 @@
       ],
       "relevance_score": 7,
       "summary": "From low-profile ASICS x Studio Nicholson to the fresh Action Bronson New Balances, this week is all about classics re-imagined.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "08c7e117fc50",
-      "title": "Indonesia to protect textile, footwear exports through US trade deal amendments - Economy - The Jakarta Post",
-      "source_name": "Google News - Indonesia Footwear",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNnZjUW0zc3dPOEZCUkNGb2I0NTJQVC1UOThOR0huSzdDVVY3SWI3RUpSbUlJeDNvcEp2YkhnajV4R25lSnFOTlBIVUYxSmZ4VVFCaFBuem9BOWNMeVBOSWFheFMzNDBJNm1ubjRfMzJuWFpuYnVBLVFjZ2pBZFBzY2dfclZvb2R1d05abTNvUHpPU1RfRmRudFg0aHlITGtkVmxpeTVYU0NaalFRdmM5THVyZVJmanJSY3dGZW1Hbmh3d3RsMlg2Rg?oc=5",
-      "original_publish_time": "2026-12-16T11:27:53+00:00",
-      "scraped_time": "2026-12-17T11:28:13.560464+00:00",
-      "time_delta_mins": 0,
-      "category": "Trade Data",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear",
-        "footwear exports"
-      ],
-      "relevance_score": 6,
-      "summary": "Indonesia to protect textile, footwear exports through US trade deal amendments - Economy The Jakarta Post",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "1660bfe0d15a",
-      "title": "James Harden's 11th Signature Shoe Gets a Lunar New Year Makeover",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/12/adidas-harden-vol-11-year-of-the-goat-lb3188-jade-black-red-release-info",
-      "original_publish_time": "2026-12-16T10:01:27+00:00",
-      "scraped_time": "2026-12-16T15:41:18.858463+00:00",
-      "time_delta_mins": 0,
-      "category": "Sustainability",
-      "brands_mentioned": [
-        "Nike",
-        "Adidas"
-      ],
-      "keywords_matched": [
-        "shoes",
-        "upper"
-      ],
-      "relevance_score": 4,
-      "summary": "Name: adidas Harden Vol. 11 “Year of the Goat”Colorway: Jade/Black-RedSKU: LB3188MSRP: $160 USDRelease Date: December 2026Where to Buy: adidasadidas is officially stepping into the Lunar New Year 2027 lineup, debuting the all-new adidas Harden Vol. 11 \"Year of the Goat.\" Following an early look at Nike's Moon Shoes, this basketball silhouette marks the second preview of adidas' upcoming zodiac collection. Stepping onto the hardwood for the festivities, James Harden's eleventh signature model doubles down on rich color blocking and playful material details.Visually, the silhouette grounds itself in a vibrant jade green palette while carving out a distinct identity through layered textures. The signature hue dominates the majority of the upper, sweeping across a mesh base finished with a rep",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "5efd697f49f8",
-      "title": "Kyle Wilson and Nike SB Team up on the Air Max 95",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/10/kyle-wilson-nike-sb-air-max-95-hf7545-003-first-look-release-info",
-      "original_publish_time": "2026-12-16T09:13:46+00:00",
-      "scraped_time": "2026-12-16T10:06:50.294131+00:00",
-      "time_delta_mins": 0,
-      "category": "Sustainability",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "midsole",
-        "outsole",
-        "sole"
-      ],
-      "relevance_score": 5,
-      "summary": "Name: Kyle Wilson x Nike SB Air Max 95Colorway: Black/Stadium Green-Light Lemon Twist-Varsity MaizeSKU: HF7545-003MSRP: $190 USDRelease Date: December 19Where to Buy: Nike SNKRSUpdate: The Kyle Wilson x Nike SB Air Max 95 now has a confirmed release date, and new official images show the pair in full. It arrived at select skate shops on December 15, and a wider drop follows on December 19 via Nike's SNKRS app. The new images reveal a yellow map of London across the outsole, a nod to Wilson's hometown, and a green-and-yellow \"K. Wilson\" logo on the tongue. They also show a metallic Varsity Maize stripe set three rows up from the midsole on each side.Original Story (October 21, 2026): Nike SB has revealed the Kyle Wilson x Nike SB Air Max 95, giving the UK skateboarder his own dedicated take",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "34132e8bc16d",
-      "title": "Nike Readies the Air Max 95 Big Bubble \"Black/Volt\" for Spring 2027",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/12/nike-air-max-95-big-bubble-black-volt-ja7439-001-official-look-release-info",
-      "original_publish_time": "2026-12-16T08:33:16+00:00",
-      "scraped_time": "2026-12-16T10:06:50.300686+00:00",
-      "time_delta_mins": 0,
-      "category": "Sustainability",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "outsole",
-        "sole",
-        "upper"
-      ],
-      "relevance_score": 5,
-      "summary": "Summary Nike is bringing back the classic \"Black/Volt\" color palette on the Air Max 95 Big Bubble silhouette in Spring 2027Swapping traditional grey uppers for black mesh and tactile wavy side panels, the design reserves its gradient fade for the oversized heel Air unitPriced at $190 USD, the sneaker features Volt accents across the lace loops, mini embroidered heel Swoosh, tongue branding, and outsole Name: Nike Air Max 95 Big Bubble “Black/Volt”Colorway: Black/Cool Grey-VoltSKU: JA7439-001MSRP: $190 USDRelease Date: Spring 2027Where to Buy: NikeNike is officially revisiting one of its most recognizable color combinations with the Air Max 95 Big Bubble \"Black/Volt\". Scheduled to launch in Spring 2027, the release puts a darker twist on the classic neon-and-grey runner by shifting to an al",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "98788e4a7933",
-      "title": "The Fugazi x New Balance Tokyo Design Studio Niobium C_1 Is Three Shoes in One",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/12/fugazi-new-balance-tokyo-design-studio-niobium-c1-msnb18gx-release-info",
-      "original_publish_time": "2026-12-16T08:32:49+00:00",
-      "scraped_time": "2026-12-16T10:06:50.302363+00:00",
-      "time_delta_mins": 0,
-      "category": "Sustainability",
-      "brands_mentioned": [
-        "New Balance"
-      ],
-      "keywords_matched": [
-        "boot",
-        "shoes",
-        "upper"
-      ],
-      "relevance_score": 7,
-      "summary": "Name: Fugazi x New Balance Tokyo Design Studio Niobium C_1Colorway: Rifle Green/High Risk RedSKU: MSNB18GXMSRP: $300 USDRelease Date: December 21Where to Buy: New BalanceFugazi and New Balance's Tokyo Design Studio have teamed up on the Niobium C_1, a three-in-one shoe that comes apart in layers. The pair arrives in a Rifle Green/High Risk Red colorway, and each layer can be worn as a shoe on its own.Fully assembled, the Niobium C_1 is a high-top boot. Its zip-around ankle collar is finished in olive green and black and tightened with a red pull-tight lacing system. Unzipping the collar removes the boot layer completely and leaves a lower-profile shoe underneath.That second layer is a slip-on trail shoe made from green ripstop, with black overlays that work like armor across the upper for ",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "ea1f7a228ffe",
-      "title": "The Air Jordan 1 Retro High OG \"Antique Silver\" Sends the Year Out on a Metallic High",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/12/air-jordan-1-retro-high-og-antique-silver-ix6373-005-release-info",
-      "original_publish_time": "2026-12-16T08:29:08+00:00",
-      "scraped_time": "2026-12-16T10:06:50.304461+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "Jordan"
-      ],
-      "keywords_matched": [
-        "upper"
-      ],
-      "relevance_score": 4,
-      "summary": "Name: Air Jordan 1 Retro High OG “Antique Silver”Colorway: Black/Smoke Grey-White-Antique SilverSKU: IX6373-005MSRP: $185 USDRelease Date: December 26Where to Buy: NikeThe Air Jordan 1 Retro High OG \"Antique Silver\" is the last women's-exclusive AJ1 High of the year, finished in Black/Smoke Grey-White-Antique Silver. Premium black and grey leathers make up most of the shoe, while silver hardware and trims add a metallic finish.The upper is built from two different black leathers spread across the toecap, side panels and ankle collar, so the dark areas have more texture than a single uniform finish would give. Grey leather covers the toebox, heel, lace wings and Swoosh, creating the two-tone blocking that keeps the pair close to OG form.The silver details are what give the pair its name. Th",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "0c162710a585",
-      "title": "The Air Jordan 4 \"Bin 23\" Saddles Up With Western-Inspired Craftsmanship",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/12/air-jordan-4-bin-23-fauna-brown-baroque-brown-muslin-dark-oak-ja3588-200-release-info",
-      "original_publish_time": "2026-12-16T08:22:42+00:00",
-      "scraped_time": "2026-12-16T10:06:50.306085+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "Nike",
-        "Jordan"
-      ],
-      "keywords_matched": [
-        "midsole",
-        "sole",
-        "upper"
-      ],
-      "relevance_score": 6,
-      "summary": "Name: Air Jordan 4 “Bin 23”Colorway: Fauna Brown/Baroque Brown-Muslin-Dark OakSKU: JA3588-200MSRP: $355 USDRelease Date: December 26Where to Buy: Nike SNKRS16 years after Jordan Brand first introduced its ultra-premium Bin 23 series, the Air Jordan 4 receives its inaugural Bin 23 makeover to close out the collection’s 2026 revival. Drawing inspiration from Michael Jordan’s well-documented fondness for classic Western films, the silhouette is dressed in a rich, earthy palette of.A warm, brushed brown leather covers the upper, deeper chocolate tones define the wings, heel tab and mudguard, and an aged, creamy Muslin midsole and visible Air unit give the pair a vintage look. Deep red linings peek out from the tongue and collar, matching the red hits on the branding. On one heel, a tonal debos",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "cd14e2181ec5",
-      "title": "The Air Jordan 4 \"Pink Thunder\" Is Here to Shock the System",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/12/air-jordan-4-retro-pink-thunder-hv0823-001-release-info",
-      "original_publish_time": "2026-12-16T08:09:12+00:00",
-      "scraped_time": "2026-12-16T10:06:50.307649+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "Jordan"
-      ],
-      "keywords_matched": [
-        "upper"
-      ],
-      "relevance_score": 4,
-      "summary": "Name: Air Jordan 4 Retro “Pink Thunder”Colorway: Black/White-Rust PinkSKU: HV0823-001MSRP: $220 USDRelease Date: December 19Where to Buy: NikeThe Air Jordan 4 Retro \"Pink Thunder\" is the next pair in the \"Thunder\" line, this time with \"Rust Pink\" accents in women's sizing. The official colorway is Black/White-Rust Pink. Jordan Brand keeps the line's color-blocking intact and simply changes the accent color on the familiar black base.Black nubuck covers the upper panels from toe to heel, giving the pair the dark, matte base that defines the \"Thunder\" line. It's the same starting point Jordan Brand used for the OG yellow pair and the 2024 black and white version, so each new color reads against the same background.The pink follows the AJ4's signature details. It fills the webbed netting on t",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "c5578fc11c0a",
-      "title": "New Balance's MADE in Japan 991v1 \"Lost Proto\" Goes Full \"Elephant Skin\"",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/12/new-balance-made-in-japan-991v1-lost-proto-m9915zp-release-info",
-      "original_publish_time": "2026-12-16T08:08:02+00:00",
-      "scraped_time": "2026-12-16T10:06:50.309733+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "New Balance"
-      ],
-      "keywords_matched": [
-        "upper"
-      ],
-      "relevance_score": 3,
-      "summary": "Name: New Balance Made in Japan 991v1 “LOST PROTO”Colorway: Elephant SkinSKU: M9915ZPMSRP: ¥86,900 JPY (approx. $535 USD)Release Date: Available nowWhere to Buy: New Balance JapanNew Balance has released the MADE in Japan 991v1 \"Lost Proto\" in an \"Elephant Skin\" colorway, a more polished take on the 991 made for wearers who want a sneaker that holds up with tailoring. The pair is built in Japan and mixes premium suede and mesh on top with layered cushioning tech underneath.The upper uses premium suede for its main panels, which gives the shoe its upscale look, while mesh lets air through underneath. A traditional lace-up closure handles fit. Keeping the build this simple lets the materials do the work, which matches what New Balance says the shoe is for: dressing up a casual outfit.The mid",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "0801d6423b46",
-      "title": "The Nike KD 6 \"Christmas\" Makes Its Long-Awaited Return This December",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/12/nike-kd6-christmas-iq0145-600-light-crimson-green-glow-release-info",
-      "original_publish_time": "2026-12-16T06:27:45+00:00",
-      "scraped_time": "2026-12-16T07:51:09.384121+00:00",
-      "time_delta_mins": 0,
-      "category": "Sustainability",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "upper"
-      ],
-      "relevance_score": 3,
-      "summary": "Name: Nike KD 6 “Christmas”Colorway: Light Crimson/Green GlowSKU: IQ0145-600MSRP: $135 USDRelease Date: December 26Where to Buy: NikeKevin Durant's coveted holiday silhouette is officially back, as Nike reaches into its 2013 archive to revive the beloved KD 6 \"Christmas.\" Arriving just in time for the festive season, the low-profile hoops shoe marks a return to one of the signature line's most memorable eras. Beyond its seasonal appeal, the reissue doubles down on a defining chapter of Durant's career by spotlighting his Christmas Day performances.Visually, the silhouette grounds itself in a seasonal aesthetic while keeping an aggressive profile. Drawing inspiration from holiday ornaments, its glossy one-piece upper comes draped in Light Crimson with Chile Red accents. A large Metallic Gol",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "5e2e313096a7",
-      "title": "PEARLY GATES and adidas Originals Golf Bring Cosmic Flair to the Coursecup Spikeless",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/12/adidas-originals-golf-pearly-gates-coursecup-spikeless-core-white-cloud-white-night-indigo-lb8588-collaboration-release-info",
-      "original_publish_time": "2026-12-16T04:32:10+00:00",
-      "scraped_time": "2026-12-16T04:56:58.844265+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "Adidas"
-      ],
-      "keywords_matched": [
-        "upper"
-      ],
-      "relevance_score": 3,
-      "summary": "Name: adidas Originals Golf x PEARLY GATES Coursecup SpikelessColorway: Core White/Cloud White/Night IndigoSKU: LB8588MSRP: ¥41,800 JPY (approx. $258 USD)Release Date: December 16Where to Buy: adidas Japan, PEARLY GATESJapanese golf label PEARLY GATES joins forces with adidas Originals Golf for a winter-exclusive Coursecup Spikeless. Tied to PEARLY GATES' Winter 2026 theme, \",\" the collaboration draws inspiration from the 12 zodiac signs to celebrate a fateful pairing. Modeled after a 1986 adidas golf classic, the upper features water-resistant white full-grain leather accented by wingtip brogue perforations across the toe. Night Indigo borders frame the Three Stripes on the midfoot, while a removable white kiltie carries a gold Trefoil emblem. Playful co-branding extends to the back and i",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "04d9300d3b8e",
-      "title": "Ishod Wair Offers a First Look at the Nike SB Ishod 3",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/12/ishod-wair-first-look-nike-sb-ishod-3",
-      "original_publish_time": "2026-12-16T03:33:08+00:00",
-      "scraped_time": "2026-12-16T04:56:58.848092+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "midsole",
-        "sole",
-        "upper"
-      ],
-      "relevance_score": 5,
-      "summary": "Summary Ishod Wair has revealed a first glimpse of his third signature skate shoe, the Nike SB Ishod 3The silhouette removes the SB Ishod 2’s exposed Air units in favor of a drop-in midsole and an early 2000s Zoom FC-inspired designFeaturing a perforated leather upper, Jewel Swoosh, and Air Max 95-style laces, the sneaker is expected to arrive in 2027 Nike SB and team rider Ishod Wair have offered a first glimpse at the upcoming Nike SB Ishod 3. Following the momentum of the Ishod 2—which delivered several inline colorways alongside a Verdy collaboration—the reveal further cements Wair alongside Nyjah Huston as a cornerstone of Nike SB’s signature roster.Marking a clear technical departure from its predecessor, the Nike SB Ishod 3 eliminates exposed Air units entirely, opting instead for a",
       "ren_take": "",
       "image_url": ""
     }
