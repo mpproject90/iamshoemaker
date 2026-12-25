@@ -1,8 +1,29 @@
 {
-  "last_updated": "2026-12-25T17:40:44.881226+00:00",
-  "total_articles": 105,
+  "last_updated": "2026-12-25T21:58:52.535816+00:00",
+  "total_articles": 100,
   "sources_checked": 60,
   "articles": [
+    {
+      "id": "e831521153ea",
+      "title": "Nike’s Famous Air Max 95 “Neon” Will Be A Golf Shoe In 2027",
+      "source_name": "Sneaker News",
+      "source_domain": "sneakernews.com",
+      "source_url": "https://sneakernews.com/2026/12/25/nike-air-max-95-golf-neon-hv4696-005/",
+      "original_publish_time": "2026-12-25T19:49:52+00:00",
+      "scraped_time": "2026-12-25T21:48:07.464831+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "Nike introduced the Air Max 95 Golf in early 2026, bringing one of its most celebrated running footwear designs to the fairways through a series... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Nike's Famous Air Max 95 \"Neon\" Will Be A Golf Shoe In 2027 appeared first on Sneaker News . The post Nike’s Famous Air Max 95 “Neon” Will Be A Golf Shoe In 2027 appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "055fc1a9047d",
       "title": "This Air Jordan 1 Low OG Throws Back To The Year 2005",
@@ -2091,126 +2112,6 @@
       ],
       "relevance_score": 3,
       "summary": "Name: Nike Air Griffey Max 1 \"Seattle's Finest\"Colorway: Multi-colorSKU: JA7699-300MSRP: $180 USDRelease Date: March 5, 2027Where to Buy: NikeFew athletes embody Seattle sports history like Ken Griffey Jr. and Gary Payton. With the SuperSonics slated to return to the NBA as an expansion franchise for the 2029-30 season, Nike brings the legacies of both hometown icons together on the upcoming Air Griffey Max 1 \"Seattle's Finest.\" The release continues the momentum from the sneaker's 30th anniversary celebration, dressing Griffey's classic trainer in a palette inspired by the late '90s SuperSonics uniforms Payton made famous.Visually, a crisp white leather upper is anchored by bold team colors. Fan Green wraps the mudguard, toe, and vamp to establish a strong visual base. University Gold acc",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "b40586d2752d",
-      "title": "Colder Temperatures and Snow Could Help Heat Up Winter Boot Sales",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/colder-weather-snow-midwest-sales-winter-boots-shoe-stores-1239505390/",
-      "original_publish_time": "2026-12-18T20:49:40+00:00",
-      "scraped_time": "2026-12-18T20:55:12.448218+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "boot"
-      ],
-      "relevance_score": 3,
-      "summary": "Colder weather and even snow next week across the Midwest could drive sales for winter boots following the unseasonably warmer temperatures thus far.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "8fef3a0c5bc0",
-      "title": "Jaylen Brown Ditches His Signature Sneakers for New Brand - Sports Illustrated",
-      "source_name": "Google News - Sneaker Brand",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUV9DOGhGZTlCYjJiVXZNZENYUnBFT0hTQjJXV21xalJzalZJZkZ1T2FTNXdZeDB0bEl4Y094OERabE4xM2VJRnhSYlBkeXhVZ0F3SWJqLWtyaXpXUDJYRnRnZ1NTSFgtaVluNGl1V1gwUDBLTUljVG5YQ2ZBSjNWd095SXNMZWFfejZIYzRnWW5RZjJUNXE3RV84cXFzemRkM1RFRzY0aw?oc=5",
-      "original_publish_time": "2026-12-18T20:32:23+00:00",
-      "scraped_time": "2026-12-18T20:55:34.870395+00:00",
-      "time_delta_mins": 0,
-      "category": "Supply Chain",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "sneakers"
-      ],
-      "relevance_score": 3,
-      "summary": "Jaylen Brown Ditches His Signature Sneakers for New Brand Sports Illustrated",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "dcc53679b2c3",
-      "title": "Nike’s Best-Looking Trail Sneaker-Boot Just Hit Goat Status",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/nike-acg-zegama-hike-year-of-the-goat/",
-      "original_publish_time": "2026-12-18T19:57:03+00:00",
-      "scraped_time": "2026-12-18T20:59:01.560682+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "boot"
-      ],
-      "relevance_score": 5,
-      "summary": "The Nike ACG Zegama Hike sneaker gets its own \"Year of the Goat\" spin, resulting in easily the most beautiful versions yet.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "7000dbbe2df0",
-      "title": "adidas’ Springy Mary Janes Might Be the Freakiest Ballet Sneakers Yet",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/adidas-springblade-mary-jane/",
-      "original_publish_time": "2026-12-18T19:02:59+00:00",
-      "scraped_time": "2026-12-18T20:59:01.561294+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Adidas"
-      ],
-      "keywords_matched": [
-        "sneakers"
-      ],
-      "relevance_score": 5,
-      "summary": "adidas debuts the Springblade Mary Jane, reworking its bladed running shoe into an otherworld balletcore model.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "39174158bd36",
-      "title": "Nike Unleashes Dalmatian Spots On Two Air Max 95 Looks",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/12/18/nike-air-max-95-dalmation-pack/",
-      "original_publish_time": "2026-12-18T19:00:40+00:00",
-      "scraped_time": "2026-12-18T20:55:23.329034+00:00",
-      "time_delta_mins": 0,
-      "category": "Supply Chain",
-      "brands_mentioned": [
-        "Nike",
-        "Adidas"
-      ],
-      "keywords_matched": [],
-      "relevance_score": 3,
-      "summary": "Could we have ever imagined what the adidas Samba “Cheetah” would portend for our coverage in the years that followed? That style being impossible to... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Nike Unleashes Dalmatian Spots On Two Air Max 95 Looks appeared first on Sneaker News . The post Nike Unleashes Dalmatian Spots On Two Air Max 95 Looks appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "b787b3abd826",
-      "title": "Nike Reveals New Details About How Jordan and Sportswear Are Dragging Down Results",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/nike-performance-jordan-sales-detail-analysts-reaction-q2-1239505745/",
-      "original_publish_time": "2026-12-18T18:06:04+00:00",
-      "scraped_time": "2026-12-18T20:55:12.450096+00:00",
-      "time_delta_mins": 0,
-      "category": "Supply Chain",
-      "brands_mentioned": [
-        "Nike",
-        "Jordan"
-      ],
-      "keywords_matched": [],
-      "relevance_score": 4,
-      "summary": "A more detailed look at how Nike’s turnaround is playing out internally.",
       "ren_take": "",
       "image_url": ""
     }
