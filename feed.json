@@ -1,8 +1,72 @@
 {
-  "last_updated": "2026-12-26T03:03:30.239716+00:00",
+  "last_updated": "2026-12-26T11:30:24.463105+00:00",
   "total_articles": 104,
   "sources_checked": 60,
   "articles": [
+    {
+      "id": "50d0a548826a",
+      "title": "Nike Unveils the SHAI 002 With a Work Boot-Inspired Toe",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/9/nike-shai-002-expected-to-release-in-february-2027-reports",
+      "original_publish_time": "2026-12-26T10:02:38+00:00",
+      "scraped_time": "2026-12-26T11:19:52.897182+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "boot",
+        "outsole",
+        "sole",
+        "upper"
+      ],
+      "relevance_score": 8,
+      "summary": "Summary Nike has confirmed a March 12, 2027 global release for the SHAI 002The molded upper takes its shape from work boots, while the lacing system borrows from soccer cleatsCushlon foam sits underfoot with an Air Zoom unit in the forefoot Name: Nike SHAI 002Release Date: March 12, 2027Where to Buy: Nike and select retailersUpdate (December 26, 2026): Shai Gilgeous-Alexander wanted his next basketball shoe to have what he calls “a steel-toe finish.” For the Nike SHAI 002, the Oklahoma City Thunder guard borrowed the rounded toe of a work boot and carried that shape through a one-piece molded upper.On the orange pair pictured above, ridges sweep back from the forefoot and wrap around the heel, where a dark red logo sits just above the outsole. The laces draw on a different kind of boot. An",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "070df1be4a39",
+      "title": "Nike Wraps the Air Foamposite One in Pink \"Realtree Camo\"",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/nike-air-foamposite-one-pink-grapefruit-realtree-camo-jf4136-600-release-info",
+      "original_publish_time": "2026-12-26T06:00:36+00:00",
+      "scraped_time": "2026-12-26T11:19:52.901262+00:00",
+      "time_delta_mins": 0,
+      "category": "Trade Data",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "upper"
+      ],
+      "relevance_score": 3,
+      "summary": "Name: Nike Air Foamposite One “Realtree Camo”Colorway: Pink Grapefruit/BlackSKU: JF4136-600MSRP: $250 USDRelease Date: March 12, 2027Where to Buy: NikeNike is taking one of its most recognizable basketball silhouettes deep into the woods with the Air Foamposite One \"Realtree Camo.\" Marking a first for the molded model, the upcoming drop trades traditional green and brown hunting hues for an eye-catching pink camouflage finish.The entire molded Foamposite upper is wrapped in a Pink Grapefruit Realtree camo graphic, complete with a small Realtree logo worked into the design near the heel. To keep the bold print grounded, the tongue, laces, collar lining, and fabric eyelets arrive in stark black.Additional hits of pink punctuate the small Swooshes and Penny Hardaway's signature 1 Cent emblem.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "25e923e5e6df",
+      "title": "Bangladesh’s apparel exports can grow in 2027",
+      "source_name": "Textile Today",
+      "source_domain": "textiletoday.com.bd",
+      "source_url": "https://textiletoday.com.bd/bangladeshs-apparel-exports-can-grow-in-2027",
+      "original_publish_time": "2026-12-26T04:28:00+00:00",
+      "scraped_time": "2026-12-26T11:23:28.637490+00:00",
+      "time_delta_mins": 0,
+      "category": "Trade Data",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "apparel exports"
+      ],
+      "relevance_score": 3,
+      "summary": "Will factories earn more? Bangladesh enters 2027 with a higher wage floor and an order book partly priced under the old one. The monthly minimum for garment workers rose from Tk 12,500 to Tk 17,000 o...",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "b1215fdaa38f",
       "title": "Bottega Veneta's Snuggle Ankle Boot Flaunts a Fold-Over Intrecciato Collar",
@@ -280,6 +344,27 @@
       ],
       "relevance_score": 9,
       "summary": "Summary Timothée Chalamet and stylist Taylor McNeill co-designed the Sand Walker with adidas for the Dune: Part Three press tour.The leather boot pairs a strap closure with an UltraBOOST sole.adidas made the boots exclusively for Chalamet, with no retail release announced. Timothée Chalamet’s custom adidas Sand Walker borrows its shape from the boots worn with Fremen stillsuits in Dune. Beneath the leather upper sits the distinctive pebbled foam sole of the adidas UltraBOOST.Chalamet and his stylist Taylor McNeill worked with adidas to design the boot for the Dune: Part Three press tour, according to GQ. A broad leather strap wraps across the ankle, while a second panel runs down the instep in place of exposed laces.The black pair pictured here takes its name from Giedi Prime, the industri",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "eb4a09c5c880",
+      "title": "Kevin Durant wears his signature Nike sneakers during game after split from company - Fox News",
+      "source_name": "Google News - Sneaker Brand",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSFZjZERhWlpYbnR2ajJ5M2hGM1U2ODU4d2pLdjNPenZuRFIzcjl1MEFrYnRiWlR5c0Q2X0t2VExGR2syNkdkTmZBUzJMZFNxcGRmS1Y2MnVwa1Etck1KNzlYR2FxaG0wblAyRklUNF9wX0hKeUdTak9QeEExMlJZLXM2V0FSbTFid05UWVlwY1VGNk54aWp2R3NZWDRRR1d2cUlpd1hvazF3Wno4QVFrTVdVOA?oc=5",
+      "original_publish_time": "2026-12-24T18:19:56+00:00",
+      "scraped_time": "2026-12-26T11:20:04.622745+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "sneakers"
+      ],
+      "relevance_score": 5,
+      "summary": "Kevin Durant wears his signature Nike sneakers during game after split from company Fox News",
       "ren_take": "",
       "image_url": ""
     },
@@ -2114,88 +2199,6 @@
       ],
       "relevance_score": 3,
       "summary": "Phoenix Kothari Footwear, a joint venture between Kothari Industrial Corporation Limited (KICL) and Phoenix Singapore, has received environmental clearance for its proposed Phoenix Kothari Footwear Industrial Park in Perambalur, Tamil Nadu. Spread across more than 200 acres, the project involves a proposed investment of Rs 4,000 crore (US $433 million) and is being developed as […] The post Phoenix Kothari Gets Environmental Nod for ₹4,000-Crore Footwear Park in Perambalur appeared first on Apparel Resources .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "f3d9021d2b5e",
-      "title": "Saïa, a proudly Marikina-made shoe brand, is among the local labels offering last-minute gift finds at a bazaar in Taguig City.\n\nThe brand celebrates Filipino craftsmanship by incorporating salvaged fabrics and textiles, including Inabel, hablon, banig, into its designs. | via Anna Cerezo, ABS-CBN News - Facebook",
-      "source_name": "Google News - Footwear Industry",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQV9qOWxyYzhyeFRCVkdMRkRldGwzN3Q3d3FMT3kwWGp3Ym0wZUJ4cWtpd282VWthVk4yRE5NQm1lczJOVUJMLWlSOG1IRE5MUXV0Z0dYbzRCV3RWN1pVVXpkYUZaSGx5Y0FlT1BkajNLb3FRZTR2bUlCZ2p6VkJkVWRRSjdRT3FtZWpPWWtsQXRTdkh0bnhXMWVHVEFVczhueEtWdi1yOEcxYktoOWM5VjV6NmZhZXBIcmNaYlRPd1JoQm4yWUx1U2VNRGVNX2h1ZVV6b0tWSHVjMnBm?oc=5",
-      "original_publish_time": "2026-12-19T08:08:52+00:00",
-      "scraped_time": "2026-12-19T10:22:50.739897+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "shoe brand"
-      ],
-      "relevance_score": 3,
-      "summary": "Saïa, a proudly Marikina-made shoe brand, is among the local labels offering last-minute gift finds at a bazaar in Taguig City. The brand celebrates Filipino craftsmanship by incorporating salvaged fabrics and textiles, including Inabel, hablon, banig, into its designs. | via Anna Cerezo, ABS-CBN News Facebook",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "959bd87de26f",
-      "title": "FTP Makes Vans’ Signature Sidestripe Removable",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/12/ftp-otw-by-vans-crosspath-xc-silver-black-vn000v47y43-release-info",
-      "original_publish_time": "2026-12-19T07:10:29+00:00",
-      "scraped_time": "2026-12-19T10:22:40.150958+00:00",
-      "time_delta_mins": 0,
-      "category": "Sustainability",
-      "brands_mentioned": [
-        "Vans"
-      ],
-      "keywords_matched": [
-        "upper"
-      ],
-      "relevance_score": 3,
-      "summary": "Summary FTP and OTW by Vans are releasing a silver and black Crosspath XCThe shoe’s removable Sidestripe carries a repeating FTP logoVans lists the pair for $170 USD ahead of its December 21 release Name: FTP x OTW by Vans Crosspath XCColorway: FTP Silver/BlackSKU: VN000V47Y43MSRP: $170 USDRelease Date: December 21, 2026Where to Buy: Vans and FTPFTP put its name all over the most recognizable part of a Vans sneaker, then gave wearers the option to peel it off. On the Los Angeles label’s new OTW by Vans Crosspath XC, a repeating black FTP logo follows the curve of the silver Sidestripe from the midfoot toward the heel. The entire strip comes away from the upper.Even with the stripe off, the silver panels wrapping the toe and heel stand out against black Cordura. A speed-lacing system replac",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "3544612ef224",
-      "title": "The Nike Air Force 1 Low \"Black/Hyper Pink\" Takes a Night Drive Through Vice City",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/12/nike-air-force-1-low-black-hyper-pink-ja3791-010-official-images",
-      "original_publish_time": "2026-12-19T06:00:33+00:00",
-      "scraped_time": "2026-12-19T10:22:40.153600+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "upper"
-      ],
-      "relevance_score": 3,
-      "summary": "Name: Nike Air Force 1 Low “Black/Hyper Pink”Colorway: Black/Metallic Silver-Hyper PinkSKU: JA3791-010MSRP: $125 USDRelease Date: 2027Nike is giving the Air Force 1 Low an after-dark look with a new \"Black/Hyper Pink\" colorway, officially listed as Black/Metallic Silver-Hyper Pink. The pair keeps the silhouette's familiar shape and pits a moody black leather base against bright hits of hot pink, so it reads both stealthy and loud.The upper uses matte black leather, which leaves room for the glossy black Swooshes on each side to stand out. Nike traces those Swooshes in pink stitching, a detail you only notice up close. The same high-shine finish shows up on the heel tabs, which carry \"Nike Air\" embroidered in pink across the back. Up front, flat black laces run down toward the perforated to",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "80b760c41e10",
-      "title": "Nike Honors Two Pacific Northwest Icons With the Air Griffey Max 1 \"Seattle's Finest\"",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/12/nike-air-griffey-max-1-seattles-finest-release-info",
-      "original_publish_time": "2026-12-19T04:00:27+00:00",
-      "scraped_time": "2026-12-19T10:22:40.155690+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "upper"
-      ],
-      "relevance_score": 3,
-      "summary": "Name: Nike Air Griffey Max 1 \"Seattle's Finest\"Colorway: Multi-colorSKU: JA7699-300MSRP: $180 USDRelease Date: March 5, 2027Where to Buy: NikeFew athletes embody Seattle sports history like Ken Griffey Jr. and Gary Payton. With the SuperSonics slated to return to the NBA as an expansion franchise for the 2029-30 season, Nike brings the legacies of both hometown icons together on the upcoming Air Griffey Max 1 \"Seattle's Finest.\" The release continues the momentum from the sneaker's 30th anniversary celebration, dressing Griffey's classic trainer in a palette inspired by the late '90s SuperSonics uniforms Payton made famous.Visually, a crisp white leather upper is anchored by bold team colors. Fan Green wraps the mudguard, toe, and vamp to establish a strong visual base. University Gold acc",
       "ren_take": "",
       "image_url": ""
     }
