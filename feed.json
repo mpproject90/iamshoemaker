@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-26T16:56:39.602110+00:00",
-  "total_articles": 104,
-  "sources_checked": 54,
+  "last_updated": "2026-12-26T20:48:34.985674+00:00",
+  "total_articles": 103,
+  "sources_checked": 60,
   "articles": [
     {
       "id": "35ee597b7a8c",
@@ -2178,27 +2178,6 @@
       ],
       "relevance_score": 3,
       "summary": "The adidas Tokyo sneaker lands in a new \"Shadow Brown\" colorway alongside quilted uppers. It's as plush as it is sweet.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "b6ff215afb7d",
-      "title": "Nike’s Next Air Max Wears the Coolest Patchwork Leather Jacket",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/nike-air-max-90-multicolor/",
-      "original_publish_time": "2026-12-19T19:07:43+00:00",
-      "scraped_time": "2026-12-19T20:04:22.923264+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "upper"
-      ],
-      "relevance_score": 3,
-      "summary": "Nike releases an Air Max 90 \"Multicolor\" sneaker featuring impressive leather patchwork uppers.",
       "ren_take": "",
       "image_url": ""
     }
