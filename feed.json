@@ -1,8 +1,92 @@
 {
-  "last_updated": "2026-12-25T21:58:52.535816+00:00",
-  "total_articles": 100,
+  "last_updated": "2026-12-26T03:03:30.239716+00:00",
+  "total_articles": 104,
   "sources_checked": 60,
   "articles": [
+    {
+      "id": "b1215fdaa38f",
+      "title": "Bottega Veneta's Snuggle Ankle Boot Flaunts a Fold-Over Intrecciato Collar",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/bottega-veneta-snuggle-ankle-boots-light-cocoa-obsidian-blue-a00j5rv7je11687-a00j5rv7je12481-release-info",
+      "original_publish_time": "2026-12-26T02:00:32+00:00",
+      "scraped_time": "2026-12-26T02:48:18.881585+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "boot",
+        "upper"
+      ],
+      "relevance_score": 6,
+      "summary": "Name: Bottega Veneta Snuggle Ankle BootsColorway: Light Cocoa/Bark/Bark, Obsidian Blue/Black/BlackSKU: A00J5RV7JE11687, A00J5RV7JE12481MSRP: $1,500 USDRelease Date: Available nowWhere to Buy: Bottega VenetaBottega Veneta's Snuggle Ankle Boot lives up to its name, putting feather padding inside a quilted upper of nylon and suede. The new style is made in Italy and tops its puffed-up shape with a cuff of Intrecciato leather.Quilting sets the tone for the design, giving the feather fill a visibly cushioned profile. Suede brings a softer, napped texture to the smooth nylon, so the boot reads as more than a down jacket for the feet.The collar is where the house makes itself known, folding down to put Intrecciato leather on full display. That weave has been a Bottega Veneta signature for decades",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "5a41c2875f40",
+      "title": "Shai Gilgeous-Alexander Honors His Father With The Nike SHAI 002",
+      "source_name": "Sneaker News",
+      "source_domain": "sneakernews.com",
+      "source_url": "https://sneakernews.com/2026/12/25/nike-shai-002-unveiled/",
+      "original_publish_time": "2026-12-26T01:00:36+00:00",
+      "scraped_time": "2026-12-26T02:48:19.019910+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "boot"
+      ],
+      "relevance_score": 3,
+      "summary": "Inspiration for a signature basketball shoe can come from just about anywhere, but few NBA athletes would look to a pair of beat-up work boots... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Shai Gilgeous-Alexander Honors His Father With The Nike SHAI 002 appeared first on Sneaker News . The post Shai Gilgeous-Alexander Honors His Father With The Nike SHAI 002 appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "e2b87a552919",
+      "title": "Shai Gilgeous-Alexander’s First Nike Sneaker Is Inspired by Steel Toe Boots and Soccer Cleats",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/sneaker-news/nike-shai-002-release-date-1239511697/",
+      "original_publish_time": "2026-12-26T01:00:00+00:00",
+      "scraped_time": "2026-12-26T02:48:08.460147+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike",
+        "Converse"
+      ],
+      "keywords_matched": [
+        "boot"
+      ],
+      "relevance_score": 6,
+      "summary": "The Nike Shai 002 comes after SGA's move from Converse.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "cb06631bfddc",
+      "title": "Nike Reportedly Taps CPFM, CDG PLAY and POP MART for the 2027 Women’s World Cup",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/nike-2027-womens-world-cup-cpfm-cdg-play-pop-mart-martine-rose-report",
+      "original_publish_time": "2026-12-26T00:33:17+00:00",
+      "scraped_time": "2026-12-26T02:48:18.882916+00:00",
+      "time_delta_mins": 0,
+      "category": "Manufacturing",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "Summary Nike is reportedly planning six apparel and footwear capsules for the 2027 FIFA Women’s World Cup in BrazilThe proposed pairings include Cactus Plant Flea Market for the US, CDG PLAY for France and POP MART for ChinaNike has yet to announce the collaborations or release dates Nike is reportedly teaming up with Cactus Plant Flea Market, COMME des GARÇONS PLAY and POP MART for the 2027 FIFA Women’s World Cup in Brazil. The three are among six names linked to a series of apparel and footwear collections, each tied to a national federation.According to Sneaker Market RO, Cactus Plant Flea Market would take on the US, CDG PLAY would represent France and Chinese collectible toy company POP MART would work on China’s collection. The report pairs London designer Martine Rose with England, ",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "e831521153ea",
       "title": "Nike’s Famous Air Max 95 “Neon” Will Be A Golf Shoe In 2027",
