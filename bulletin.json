@@ -1,6 +1,107 @@
 {
-  "last_updated": "2026-12-20T14:10:02.217060+00:00",
+  "last_updated": "2026-12-27T15:10:06.885554+00:00",
   "bulletins": [
+    {
+      "id": "wk52-2026",
+      "week_number": 52,
+      "year": 2026,
+      "date_from": "2026-12-21",
+      "date_to": "2026-12-27",
+      "published": "2026-12-27T15:10:06.884595+00:00",
+      "intro": "Week 52 closes out 2026 the way the industry has learned to expect: a flood of collaborative product announcements staged for Q1 2027 sell-through, athlete signature lines iterating on construction details, and Nike's ecosystem continuing to absorb cultural oxygen from every direction. The operative question for sourcing and brand teams is not whether these silhouettes will move units — it is whether the manufacturing complexity behind woven uppers, hybrid outsoles, and recovery-category expansion is being costed correctly at the FOB stage. Heading into the new year, that discipline will separate the well-margined from the ones explaining variance to the CFO in March.",
+      "articles": [
+        {
+          "title": "mita sneakers and Herringbone Footwear Put a Refined Spin on KEEN’s UNEEK LOAFER WK",
+          "source_name": "Hypebeast",
+          "source_url": "https://hypebeast.com/2026/12/keen-mita-sneakers-herringbone-footwear-uneek-loafer-wk-1034200-black-star-white-collaboration-release-info",
+          "category": "Leather",
+          "relevance_score": 10,
+          "original_publish_time": "2026-12-21T09:42:33+00:00",
+          "misaki_take": ""
+        },
+        {
+          "title": "Timothée Chalamet and adidas Built a 'Dune' Boot on an UltraBOOST Sole",
+          "source_name": "Hypebeast",
+          "source_url": "https://hypebeast.com/2026/12/timothee-chalamet-adidas-sand-walker-dune-part-three-custom-boots",
+          "category": "Leather",
+          "relevance_score": 9,
+          "original_publish_time": "2026-12-25T00:53:49+00:00",
+          "misaki_take": "One-of-one celebrity commissions carry zero direct revenue but carry disproportionate brand equity weight when the press tour reach is global — adidas has run this playbook before and knows exactly what a single paparazzi frame is worth in earned media against a bespoke sample budget. The more interesting signal here is the UltraBOOST outsole being repositioned beneath a leather boot upper, which previews how adidas may cross-pollinate its performance tooling into fashion-adjacent categories at scale in 2027."
+        },
+        {
+          "title": "Nike Unveils the SHAI 002 With a Work Boot-Inspired Toe",
+          "source_name": "Hypebeast",
+          "source_url": "https://hypebeast.com/2026/9/nike-shai-002-expected-to-release-in-february-2027-reports",
+          "category": "Retail",
+          "relevance_score": 8,
+          "original_publish_time": "2026-12-26T10:02:38+00:00",
+          "misaki_take": "Molded uppers that reference workwear geometry introduce real complexity at the lasting stage — the toebox geometry on a work boot last has fundamentally different allowance requirements than a standard basketball last, and that delta shows up in cycle time and reject rates until the line is broken in. The March 12 global release date gives Nike's manufacturing partners roughly ten weeks of lead time from confirmed spec, which is tight but executable if the tooling was finalized in October."
+        },
+        {
+          "title": "NOCTA and Nike Expand Their Footwear Lineup With the Air Modmax \"Volt\"",
+          "source_name": "Hypebeast",
+          "source_url": "https://hypebeast.com/2026/12/nocta-nike-air-modmax-volt-iq6711-700-first-look-release-info",
+          "category": "Sustainability",
+          "relevance_score": 8,
+          "original_publish_time": "2026-12-25T07:18:04+00:00",
+          "misaki_take": "Combining VaporMax and Liquid Max outsole components in a single construction is not a trivial assembly operation — it requires precise bonding sequencing and likely a dedicated jig setup that adds floor time per pair. At $180 retail for a Spring 2027 drop, the brand is pricing this as a premium hype play, but if volume scales beyond initial SNKRS allocation, the per-pair cost structure on that hybrid outsole will need a hard look before any reorder is signed."
+        },
+        {
+          "title": "PSG Hides the Eiffel Tower in the Nike Air Force 1’s Tongue Label",
+          "source_name": "Hypebeast",
+          "source_url": "https://hypebeast.com/2026/12/psg-nike-air-force-1-low-midnight-navy-ja7533-400-first-look",
+          "category": "Leather",
+          "relevance_score": 8,
+          "original_publish_time": "2026-12-24T11:20:48+00:00",
+          "misaki_take": ""
+        },
+        {
+          "title": "The Nike Kobe AD Protro “Black/Off-Noir” Features Speckled Midsoles",
+          "source_name": "Sneaker News",
+          "source_url": "https://sneakernews.com/2026/12/23/nike-kobe-ad-protro-black-off-noir-io8233-003/",
+          "category": "Sustainability",
+          "relevance_score": 8,
+          "original_publish_time": "2026-12-23T16:00:34+00:00",
+          "misaki_take": ""
+        },
+        {
+          "title": "Luka Dončić Strips the Jordan Luka 6 Back to Basics",
+          "source_name": "Hypebeast",
+          "source_url": "https://hypebeast.com/2026/12/jordan-luka-6-rojo-ir1111-600-release-date",
+          "category": "Supply Chain",
+          "relevance_score": 7,
+          "original_publish_time": "2026-12-23T18:49:08+00:00",
+          "misaki_take": "The decision to remove complex mesh patterning and a textured midsole from production samples is a cost and quality-control win dressed up as an athlete preference story — simpler mesh constructions mean fewer knit program changes and lower defect rates on the upper seaming line. The China-first January 1 release before global rollout is a deliberate market sequencing move that lets Jordan Brand read initial sell-through data before committing to full global replenishment depth."
+        },
+        {
+          "title": "What Can Be Learned From Nike and Jordan Brand’s Most-wanted Sneakers of 2026",
+          "source_name": "Footwear News",
+          "source_url": "https://wwd.com/footwear-news/sneaker-news/nike-jordan-most-wanted-sneakers-2026-1239510993/",
+          "category": "Brand News",
+          "relevance_score": 7,
+          "original_publish_time": "2026-12-23T16:32:11+00:00",
+          "misaki_take": ""
+        },
+        {
+          "title": "Nike Adds a “Baroque Brown/Seal Brown” Variant to its 24.7 Recovery Boot Lineup",
+          "source_name": "Hypebeast",
+          "source_url": "https://hypebeast.com/2026/12/nike-24-7-boot-baroque-brown-seal-brown-baroque-brown-seal-brown-ironstone-ir0450-201-official-images-release-info",
+          "category": "Leather",
+          "relevance_score": 7,
+          "original_publish_time": "2026-12-22T09:21:12+00:00",
+          "misaki_take": ""
+        },
+        {
+          "title": "Supreme and Dr. Martens Rework the 1461 3-Eye Shoe With a Woven Leather Upper",
+          "source_name": "Hypebeast",
+          "source_url": "https://hypebeast.com/2026/12/supreme-dr-martens-1461-woven-leather-upper-fall-2026-release-info",
+          "category": "Leather",
+          "relevance_score": 7,
+          "original_publish_time": "2026-12-21T11:30:15+00:00",
+          "misaki_take": "Woven leather uppers on a Goodyear-welt adjacent construction like the 1461 represent one of the most labor-intensive upper fabrication processes in dress footwear — the interlacing of leather strips requires skilled hand finishing that cannot be meaningfully automated, which is why this stays a limited Supreme exclusive rather than a mainline Dr. Martens offering. Three colorways for a December 24 drop is a tightly controlled volume play, and at that scarcity level the FOB inefficiency of woven leather construction is fully absorbed by the retail premium."
+        }
+      ]
+    },
     {
       "id": "wk51-2026",
       "week_number": 51,
@@ -907,107 +1008,6 @@
           "relevance_score": 6,
           "original_publish_time": "2026-10-22T10:14:56+00:00",
           "misaki_take": "Vietnam's export data tracking infrastructure is maturing in parallel with its manufacturing base, and sourcing managers who are not building supplier databases with granular factory-level data are already behind the buyers who are. The question for 2026 capacity planning is not whether Vietnam can absorb more volume — it can — but whether the right tier-one factories have bandwidth, and that answer requires facility-level intelligence, not country-level headlines."
-        }
-      ]
-    },
-    {
-      "id": "wk42-2026",
-      "week_number": 42,
-      "year": 2026,
-      "date_from": "2026-10-12",
-      "date_to": "2026-10-18",
-      "published": "2026-10-18T12:30:28.248068+00:00",
-      "intro": "Week 42 lands in the thick of Holiday 2026 sell-in season, and the dominant signal is clear: boots are the category story. Nike is pushing hard across multiple silhouettes — Goadome, 24.7, Air Jordan 9 NRG — while the leather desk is lit up with material experimentation from faux pony hair to hand-loomed Harris Tweed. Underneath the product noise, Vietnam's domestic market crossing $1.5B is the quieter number that will matter most to sourcing teams in 2027.",
-      "articles": [
-        {
-          "title": "The Nike 24.7 Boot Is A Yeezy-Meets-Uggs Hybrid",
-          "source_name": "Sneaker News",
-          "source_url": "https://sneakernews.com/2026/10/13/nike-247-boot/",
-          "category": "Supply Chain",
-          "relevance_score": 9,
-          "original_publish_time": "2026-10-13T17:30:59+00:00",
-          "misaki_take": "Nike's 'sport offense' pivot is pulling silhouette development toward lifestyle-adjacent boot construction, which typically means more complex upper assemblies, more SKU-level material variance, and tighter tolerances on factory scheduling than a straightforward performance run. Sourcing managers attached to Nike Tier 1 factories in Vietnam and Indonesia should expect component lead times on mixed-material uppers — EVA, textile, and suede combinations — to become a recurring conversation through Q1 2027."
-        },
-        {
-          "title": "The Air Jordan 9 NRG Boot Returns In “Olive”",
-          "source_name": "Sneaker News",
-          "source_url": "https://sneakernews.com/2026/10/16/air-jordan-9-nrg-boot-olive-ar4491-012/",
-          "category": "Retail",
-          "relevance_score": 7,
-          "original_publish_time": "2026-10-16T16:00:44+00:00",
-          "misaki_take": ""
-        },
-        {
-          "title": "From Vans to New Balance, the Seven Best Sneakers to Cop This Week",
-          "source_name": "Highsnobiety",
-          "source_url": "https://www.highsnobiety.com/p/sneaker-releases-2026-october-week-3/",
-          "category": "Retail",
-          "relevance_score": 7,
-          "original_publish_time": "2026-10-14T14:30:35+00:00",
-          "misaki_take": "A Highsnobiety x Saucony collab appearing in a weekly roundup alongside standard Vans SKUs tells you the collaboration model has fully normalized as a retail cadence tool rather than a special-event lever, which has direct implications for how factories manage short-run MOQ commitments. Brands leaning on collab frequency to generate editorial coverage are quietly asking factory partners to absorb scheduling risk that the volume economics do not always justify."
-        },
-        {
-          "title": "Vietnam's footwear industry has conquered the domestic market worth approximately $1.5 billion. - Vietnam.vn",
-          "source_name": "Google News - Footwear Industry",
-          "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0VsN19ualZ3bVJac3JJczMwbVpIZXpMc0lMYjFDY1NLamhKb1BhQUFraXdDNVFHeFJDNy02THVfem5SRHJhS2NuNS1zdjBRZW90c2VyN1NlN0hGSFhxWExRTWxVTlVWVkJBVDZQbEUwbGRIZVY0TUJRS01JU0ZfVkV4TFlnOTBjV1B0UDR4cGFmc0paQ3lLTFI0Ynl3WElsUjVMVHVn?oc=5",
-          "category": "Supply Chain",
-          "relevance_score": 6,
-          "original_publish_time": "2026-10-17T09:23:46+00:00",
-          "misaki_take": "A $1.5B domestic market in Vietnam is not a curiosity — it is a structural shift in how Vietnamese manufacturers calculate their customer dependency on foreign brand orders, and that changes the negotiating dynamic on capacity allocation and MOQ flexibility. Any sourcing director who still operates under the assumption that Vietnamese factories are fully captive to export orders needs to revisit that model before their next FOB renegotiation cycle."
-        },
-        {
-          "title": "Merrell Taps Harris Tweed for a Handwoven Footwear Collection",
-          "source_name": "Hypebeast",
-          "source_url": "https://hypebeast.com/2026/10/merrell-harris-tweed-collection-collaboration-release-relay-lace-se-j00005589-j00005590-moab-2-slide-se-j00005588-jungle-moc-j00005586-cham-redux-se-j00005585-release-info",
-          "category": "Leather",
-          "relevance_score": 6,
-          "original_publish_time": "2026-10-16T15:07:53+00:00",
-          "misaki_take": "Harris Tweed carries Protected Geographical Indication status, meaning every meter is woven on the Outer Hebrides under defined conditions — the supply is genuinely finite, the certification audit trail is real, and it cannot be replicated at scale without losing the label entirely. For Merrell, the ceiling on this collection is baked into the material sourcing, but the $130–$190 price architecture suggests they understand exactly where the margin conversation lives on a limited-run textile upper."
-        },
-        {
-          "title": "The adidas Samba Gets a Textured “Camo Cow Print” Makeover",
-          "source_name": "Hypebeast",
-          "source_url": "https://hypebeast.com/2026/10/adidas-samba-camo-cow-print-kj7500-official-images",
-          "category": "Leather",
-          "relevance_score": 6,
-          "original_publish_time": "2026-10-15T09:39:15+00:00",
-          "misaki_take": ""
-        },
-        {
-          "title": "Converse Japan’s All Star Westernstitch SU HI Is a Cowboy Boot in Disguise",
-          "source_name": "Hypebeast",
-          "source_url": "https://hypebeast.com/2026/10/converse-all-star-westernstitch-su-hi-black-tan-31319430-31319431-japan-release-info",
-          "category": "Leather",
-          "relevance_score": 6,
-          "original_publish_time": "2026-10-15T08:53:25+00:00",
-          "misaki_take": ""
-        },
-        {
-          "title": "Blackpink’s Rosé Helps Puma Launch Its New Speedcat Croc Sneakers",
-          "source_name": "Footwear News",
-          "source_url": "https://wwd.com/footwear-news/sneaker-news/rose-puma-speedcat-croc-sneakers-release-date-1239345468/",
-          "category": "Brand News",
-          "relevance_score": 6,
-          "original_publish_time": "2026-10-13T18:20:46+00:00",
-          "misaki_take": ""
-        },
-        {
-          "title": "Nike's Newest Air Max Outdoor Boot Is the Tuff-est Yet",
-          "source_name": "Highsnobiety",
-          "source_url": "https://www.highsnobiety.com/p/nike-air-max-goadome-tectuff/",
-          "category": "Retail",
-          "relevance_score": 6,
-          "original_publish_time": "2026-10-11T18:10:28+00:00",
-          "misaki_take": "TecTuff thermoplastic reinforcement on the Goadome represents Nike ACG leaning into a materials specification that increases upper complexity and bonding process requirements, which typically means this sits in a factory with dedicated cold-cement or injection bonding lines rather than a general assembly floor. The broader Goadome push this Holiday — appearing across multiple editorial placements this week — confirms this is a category Nike is resourcing seriously, not a limited-run test."
-        },
-        {
-          "title": "Nike's Slimed-Out “Nocturnal” AF1 Skate Shoes Are Good (x2)",
-          "source_name": "Highsnobiety",
-          "source_url": "https://www.highsnobiety.com/p/nike-sb-air-force-1-cool-grey-court-green/",
-          "category": "Sustainability",
-          "relevance_score": 5,
-          "original_publish_time": "2026-10-17T18:49:35+00:00",
-          "misaki_take": ""
         }
       ]
     }
