@@ -1,8 +1,27 @@
 {
-  "last_updated": "2026-12-26T20:48:34.985674+00:00",
-  "total_articles": 103,
+  "last_updated": "2026-12-27T02:31:22.650726+00:00",
+  "total_articles": 102,
   "sources_checked": 60,
   "articles": [
+    {
+      "id": "cbfab424202b",
+      "title": "PONY - New York Heritage Sneakers - yespress.io",
+      "source_name": "Google News - Sneaker Brand",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE1VbnpxdGRYdmptS214aG1YN294YTljZk13eGFUUFJXOU5hdkduZ1JhMVNNbkl5TEt2TG12eA?oc=5",
+      "original_publish_time": "2026-12-27T00:44:51+00:00",
+      "scraped_time": "2026-12-27T02:20:45.842217+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "sneakers"
+      ],
+      "relevance_score": 3,
+      "summary": "PONY - New York Heritage Sneakers yespress.io",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "35ee597b7a8c",
       "title": "What Actually Sold at Five Japanese Sneaker Shops in 2026",
@@ -2136,48 +2155,6 @@
       ],
       "relevance_score": 3,
       "summary": "Summary Slam City Skates borrows the adidas Predator’s fold-over tongue for its 40th anniversary Samba.The 200-pair release comes in numbered boxes and retails for £89.99 GBP. Name: Slam City Skates x adidas SlambaColorway: Black/White/Better ScarletSKU: LA8720Retail Price: £89.99 GBPWhere to Buy: Slam City SkatesSlam City Skates borrowed the most recognizable part of a ’90s football boot for its 40th anniversary. The London skate shop has folded the oversized red tongue of the adidas Predator over the laces of a black Samba, giving the hybrid a name of its own: the “Slamba.”The tongue carries a small embroidered “40” above the adidas and Slam City names. On the side, silver foil lettering takes the place of the usual Samba wordmark, sitting alongside three white serrated stripes. A textur",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "373c0272eb95",
-      "title": "Official Look at the Nike Air Force 1 ‘07 Low in “Canvas/Woodland Camo”",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/12/nike-air-force-1-07-low-canvas-woodland-camo-medium-olive-brownstone-phantom-cargo-khaki-iw7885-200-release-info",
-      "original_publish_time": "2026-12-20T02:00:32+00:00",
-      "scraped_time": "2026-12-20T10:29:01.781869+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "upper"
-      ],
-      "relevance_score": 3,
-      "summary": "Name: Nike Air Force 1 07 Low “Canvas/Woodland Camo”Colorway: Medium Olive/Brownstone/Phantom/Cargo KhakiSKU: IW7885-200MSRP: ¥18,150 JPY (approx. $112 USD)Release Date: Available NowWhere to Buy: NikeNike is giving the Air Force 1 '07 Low a military-surplus makeover, applying woodland camo to a woven textured canvas base upper, brown corduroy accents, and metal eyelets. The material choice has some history behind it, since canvas has been in the Air Force 1's materials since the 1990s, and Bruce Kilgore designed the shoe in 1982. The camo covers nearly the whole shoe, with an olive, brown, and black woodland print on the canvas upper and Swoosh, with stitching defining the side logo. Since the Swoosh is cut from the same fabric, it nearly disappears into the pattern and reads more as an o",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "27af38efae7c",
-      "title": "adidas’ Plush Brown Sneaker Is a Slimmed-Out Chocolate Bar",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/417-edifice-adidas-tokyo-brown/",
-      "original_publish_time": "2026-12-19T21:56:01+00:00",
-      "scraped_time": "2026-12-20T01:47:34.912337+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Adidas"
-      ],
-      "keywords_matched": [
-        "upper"
-      ],
-      "relevance_score": 3,
-      "summary": "The adidas Tokyo sneaker lands in a new \"Shadow Brown\" colorway alongside quilted uppers. It's as plush as it is sweet.",
       "ren_take": "",
       "image_url": ""
     }
