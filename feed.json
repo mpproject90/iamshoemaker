@@ -1,8 +1,93 @@
 {
-  "last_updated": "2026-12-27T17:27:25.125164+00:00",
-  "total_articles": 96,
+  "last_updated": "2026-12-27T21:27:07.849591+00:00",
+  "total_articles": 97,
   "sources_checked": 60,
   "articles": [
+    {
+      "id": "6aa576e136af",
+      "title": "This Is adidas’ Most Ornate Loafer Yet",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/adidas-handball-spezial-loafer-cargo-brown/",
+      "original_publish_time": "2026-12-27T21:02:51+00:00",
+      "scraped_time": "2026-12-27T21:20:01.344196+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Adidas"
+      ],
+      "keywords_matched": [
+        "upper"
+      ],
+      "relevance_score": 3,
+      "summary": "adidas' Handball Spezial Loafer gets an elaborate makeover, featuring patterned leather uppers.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "16950de1fe20",
+      "title": "Nike Turns Air Jordans Into Incredibly Artful CNY Sneakers",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/jordan-1-low-chinese-new-year/",
+      "original_publish_time": "2026-12-27T21:01:18+00:00",
+      "scraped_time": "2026-12-27T21:20:01.344654+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike",
+        "Jordan"
+      ],
+      "keywords_matched": [
+        "sneakers"
+      ],
+      "relevance_score": 7,
+      "summary": "The Air Jordan 1 Low sneaker transforms into a beautiful brown \"Chinese New Year\" sneaker with luxe nods to the holiday.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "f59baee1c99d",
+      "title": "In “Photon Dust,” Nike’s ACG Hiking Shoe Is Absurdly Clean",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/nike-acg-zegama-hike-photon-dust-shoes/",
+      "original_publish_time": "2026-12-27T20:59:40+00:00",
+      "scraped_time": "2026-12-27T21:20:01.345267+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "boot"
+      ],
+      "relevance_score": 3,
+      "summary": "Nike's ACG Zegama Hike sneaker-boot returns in a new crispy-clean colorway called \"Photon Dust.\" Here's everything on the release.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "5a12c0139526",
+      "title": "New Balance’s Beefiest Dad Shoe Got a Nice Glow-Up",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/new-balance-9060p-sneakers/",
+      "original_publish_time": "2026-12-27T20:55:59+00:00",
+      "scraped_time": "2026-12-27T21:20:01.343443+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "New Balance"
+      ],
+      "keywords_matched": [
+        "upper"
+      ],
+      "relevance_score": 3,
+      "summary": "New Balance's 9060P is an updated version of the chunky dad shoe featuring a redesigned upper. Here's everything on the debut.",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "ba5b6404c10c",
       "title": "Official Images Of The Nike Air Flightposite 3 “Black/Royal”",
@@ -1973,69 +2058,6 @@
       ],
       "relevance_score": 5,
       "summary": "Summary Following emerging images of a \"Black/White\" pair, NOCTA and Nike have surfaced the Air Max BW \"Dusty Cactus\" as one of several colorways set to drop in 2027Closely tied to Grime and UK sneaker culture, the silhouette pairs a two-tone blue leather upper with vivid orange Swooshes, rear NOCTA hits, and a silver insoleExpected in Spring 2027 in unisex sizing, the sneaker will retail for $150 USD via NOCTA, Nike, and other retailers Name: NOCTA x Nike Air Max BW \"Dusty Cactus\"Colorway: Dusty Cactus/Safety OrangeSKU: IW7854-300MSRP: $150 USDRelease Date: Spring 2027Where to Buy: NikeNOCTA and Nike are expanding their partnership with the NOCTA x Nike Air Max BW \"Dusty Cactus\". After unveiling a run of original models through Drake’s NOCTA line—most recently the Hot Step Terra and Air M",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "34395c30b20d",
-      "title": "Nike’s Timberland-Coded Forces Are Ridiculously Clean",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/nike-air-force-1-low-black-taupe/",
-      "original_publish_time": "2026-12-20T19:06:38+00:00",
-      "scraped_time": "2026-12-20T20:28:45.144168+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Nike",
-        "Timberland"
-      ],
-      "keywords_matched": [
-        "boot"
-      ],
-      "relevance_score": 5,
-      "summary": "Nike's Air Force 1 Low appear with hiking boot-style details & a clean \"Black/Taupe\" colorway. It's like a Timberland boot in AF1 form.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "62fa24013174",
-      "title": "Timberland’s Latest Premium 6-Inch Waterproof Boot Collaboration Features Some Major Upgrades",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/sneaker-news/billys-ent-timberland-premium-6-inch-boot-vibram-gore-tex-1239507165/",
-      "original_publish_time": "2026-12-20T18:36:46+00:00",
-      "scraped_time": "2026-12-20T20:25:11.558056+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "Timberland",
-        "Vibram"
-      ],
-      "keywords_matched": [
-        "boot"
-      ],
-      "relevance_score": 6,
-      "summary": "Including waterproof Gore-Tex, durable Vibram rubber and oiled suede.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "99a3f0e4c94a",
-      "title": "India-EU trade deal offers early tariff relief to garment and footwear exporters - https://www.newsage.in/",
-      "source_name": "Google News - India Leather",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxVGVvX3RKa1NneVhwWS1ra2ZDSmFYcFNET0NITWxQemNSTWJ1UEItaHBwbmZZQUgtRnpBTlpNNDBnSmxtcTVWQ1VBX1dTU1N0WHlpcURmcUF6Smo3THlrRFZJZkxfVXh0Mmc?oc=5",
-      "original_publish_time": "2026-12-20T18:10:57+00:00",
-      "scraped_time": "2026-12-23T03:21:40.085654+00:00",
-      "time_delta_mins": 0,
-      "category": "Trade Data",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "India-EU trade deal offers early tariff relief to garment and footwear exporters https://www.newsage.in/",
       "ren_take": "",
       "image_url": ""
     }
