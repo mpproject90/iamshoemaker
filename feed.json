@@ -1,8 +1,152 @@
 {
-  "last_updated": "2026-12-28T13:54:58.612003+00:00",
-  "total_articles": 97,
-  "sources_checked": 52,
+  "last_updated": "2026-12-28T21:32:34.905794+00:00",
+  "total_articles": 95,
+  "sources_checked": 54,
   "articles": [
+    {
+      "id": "2749789b54a4",
+      "title": "The Nike Mind 001 Wears Ripple Patterns In “Bright Crimson”",
+      "source_name": "Sneaker News",
+      "source_domain": "sneakernews.com",
+      "source_url": "https://sneakernews.com/2026/12/28/nike-mind-001-bright-crimson-ja7753-635/",
+      "original_publish_time": "2026-12-28T21:00:40+00:00",
+      "scraped_time": "2026-12-28T21:22:51.849502+00:00",
+      "time_delta_mins": 0,
+      "category": "Sustainability",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "lasting"
+      ],
+      "relevance_score": 3,
+      "summary": "2027 will determine whether Nike Mind, the Beaverton brand’s neuroscience-backed recovery line, is a passing fad or has the potential to become a lasting cornerstone... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post The Nike Mind 001 Wears Ripple Patterns In \"Bright Crimson\" appeared first on Sneaker News . The post The Nike Mind 001 Wears Ripple Patterns In “Bright Crimson” appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "de675fa3a4d4",
+      "title": "Nike’s All-New Thicc Sneaker Is Like a Swoosh Balenci-HOKA Runner",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/nike-flow-neva-sneakers/",
+      "original_publish_time": "2026-12-28T20:15:06+00:00",
+      "scraped_time": "2026-12-28T21:26:23.007549+00:00",
+      "time_delta_mins": 0,
+      "category": "Supply Chain",
+      "brands_mentioned": [
+        "Nike",
+        "Hoka"
+      ],
+      "keywords_matched": [],
+      "relevance_score": 4,
+      "summary": "Nike's Flow Neva is the brand's brand-new HOKA-coded sneaker developed by its Greater China team. Here's everything on the exclusive release.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "fca0d52eff0b",
+      "title": "Shoe Firms Get China Tariff Reprieve Following Truce Extension",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/us-china-trade-truce-extension-shoe-brands-duties-tariffs-1239512974/",
+      "original_publish_time": "2026-12-28T19:33:11+00:00",
+      "scraped_time": "2026-12-28T21:22:41.110414+00:00",
+      "time_delta_mins": 0,
+      "category": "Trade Data",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear",
+        "footwear imports",
+        "shoe brand"
+      ],
+      "relevance_score": 3,
+      "summary": "The U.S., China extend a trade truce by six months through July 10, 2027, giving shoe brands another respite from the threat of higher duties on China footwear imports.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "9bbe5127b645",
+      "title": "Brooks Nader Gets Cozy in Classic Uggs While Stepping Out in Aspen, Colorado with Sisters",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-trends/brooks-nader-uggs-aspen-colorado-1239513845/",
+      "original_publish_time": "2026-12-28T19:15:23+00:00",
+      "scraped_time": "2026-12-28T21:22:41.111761+00:00",
+      "time_delta_mins": 0,
+      "category": "Supply Chain",
+      "brands_mentioned": [
+        "Brooks"
+      ],
+      "keywords_matched": [],
+      "relevance_score": 4,
+      "summary": "Brooks, Sarah Jane, and Mary Holland all sported oversized coats in neutral shades while taking a stroll in Aspen over the holiday weekend.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "f653414deb41",
+      "title": "Michael Jordan’s Original Air Jordan Is Getting a New ’70s-Inspired Update You Probably Didn’t See Coming",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-72-sp-release-date-ix1587-001-1239513743/",
+      "original_publish_time": "2026-12-28T18:12:08+00:00",
+      "scraped_time": "2026-12-28T21:22:41.112100+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike",
+        "Jordan"
+      ],
+      "keywords_matched": [],
+      "relevance_score": 3,
+      "summary": "Nike turns back the clock on the Air Jordan 1.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "9683124a6243",
+      "title": "First Look: One of Nike’s Most Futuristic Foamposite Sneakers Is Coming Back for the First Time Ever",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/sneaker-news/nike-air-flightposite-3-black-royal-blue-release-date-io9202-001-1239513569/",
+      "original_publish_time": "2026-12-28T16:57:28+00:00",
+      "scraped_time": "2026-12-28T21:22:41.112385+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "sneakers"
+      ],
+      "relevance_score": 5,
+      "summary": "The return of the Nike Air Flightposite 3 is just around the corner.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "13728cab7219",
+      "title": "The Air Jordan ’72 SP Looks Like Two Different Sneakers From Each Side",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/air-jordan-72-sp-legion-green-gum-yellow-black-ix1587-release-info",
+      "original_publish_time": "2026-12-28T16:46:37+00:00",
+      "scraped_time": "2026-12-28T21:22:51.678832+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Jordan"
+      ],
+      "keywords_matched": [
+        "sneakers",
+        "upper"
+      ],
+      "relevance_score": 6,
+      "summary": "Summary The Air Jordan ’72 SP pairs a slim upper with a center seam and contrasting side panels“Legion Green,” “Gum Yellow” and “Black” are reportedly due January 15 at $145 USD each Name: Air Jordan ’72 SPColorways: Legion Green, Gum Yellow and BlackSKUs: IX1587-300, IX1587-900 and IX1587-001, respectivelyMSRP: $145 USD each (reported)Release Date: January 15, 2027 (reported)Where to Buy: TBCLook down at the “Legion Green” Air Jordan ’72 SP and the seam running down the center of each toe explains why the two profiles look so different. Olive leather covers one side of the shoe and burgundy covers the other. The colors switch sides at the eyestays, where navy laces cross a tan tongue.Jordan Brand leaves both sides free of a Swoosh. A small 23 sits in a circle on the heel, while the Wings ",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "7f2be99dfe15",
       "title": "Jarrett Allen Put Up a Double-Double in Converse Chuck Taylors",
@@ -1870,191 +2014,6 @@
       ],
       "relevance_score": 4,
       "summary": "adidas Y-3 releases new Tokyo Warped sneakers in fresh colorways like black/off-white. Here's everything on the drop.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "063a9d820296",
-      "title": "This SoleFly x Air Jordan 5 Sample Features Miami Hurricanes Colors",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/12/21/solefly-air-jordan-5-miami-sample/",
-      "original_publish_time": "2026-12-21T21:00:22+00:00",
-      "scraped_time": "2026-12-21T23:26:03.158975+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [
-        "Jordan"
-      ],
-      "keywords_matched": [
-        "sole"
-      ],
-      "relevance_score": 5,
-      "summary": "SoleFly was up to its usual tricks with an end-of-year Jordan collaboration that had plenty bringing white-out to their premature Sneaker of the Year lists.... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post This SoleFly x Air Jordan 5 Sample Features Miami Hurricanes Colors appeared first on Sneaker News . The post This SoleFly x Air Jordan 5 Sample Features Miami Hurricanes Colors appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "3c37a930c1c3",
-      "title": "adidas Basketball Is Bringing Heat To The Holidays",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/12/21/adidas-basketball-christmas-holiday-2026-shopping-guide/",
-      "original_publish_time": "2026-12-21T20:00:08+00:00",
-      "scraped_time": "2026-12-21T20:04:30.627347+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [
-        "Adidas"
-      ],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "SPONSORED BY Photography: Jared Moody Few brands have brought as much personality to the basketball footwear space in recent years as adidas. The Three Stripes... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post adidas Basketball Is Bringing Heat To The Holidays appeared first on Sneaker News . The post adidas Basketball Is Bringing Heat To The Holidays appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "17e3f3943772",
-      "title": "Supreme Takes On The Nike Air Max 90 SP For Fall 2027",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/12/21/supreme-nike-air-max-90-sp-fall-2027-iz5604-001-iz5604-002-iz5604-600/",
-      "original_publish_time": "2026-12-21T17:30:24+00:00",
-      "scraped_time": "2026-12-21T20:04:30.709432+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "sneakers"
-      ],
-      "relevance_score": 3,
-      "summary": "As we begin to turn over the phrase “2027 in sneakers” in our heads, there’s a ton that we can’t predict. How will Nike’s new... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Supreme Takes On The Nike Air Max 90 SP For Fall 2027 appeared first on Sneaker News . The post Supreme Takes On The Nike Air Max 90 SP For Fall 2027 appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "0fb6a1525ab9",
-      "title": "The Nike Zoom Huarache 2K4 Gets Nostalgic With “Laser” Uppers",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/12/21/nike-zoom-huarache-2k4-laser-white-red-ix0207-101/",
-      "original_publish_time": "2026-12-21T17:00:37+00:00",
-      "scraped_time": "2026-12-21T20:04:30.710671+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "upper"
-      ],
-      "relevance_score": 5,
-      "summary": "The Nike Zoom Huarache 2K4 continues its retro run with a new colorway that taps directly into the design language of its original era. Following... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post The Nike Zoom Huarache 2K4 Gets Nostalgic With \"Laser\" Uppers appeared first on Sneaker News . The post The Nike Zoom Huarache 2K4 Gets Nostalgic With “Laser” Uppers appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "c19596d56027",
-      "title": "Kering CEO backtracks on Gucci staff comments",
-      "source_name": "Retail Gazette",
-      "source_domain": "retailgazette.co.uk",
-      "source_url": "https://www.retailgazette.co.uk/blog/2026/12/kering-ceo-backtracks-on-gucci-staff-comments/",
-      "original_publish_time": "2026-12-21T16:34:06+00:00",
-      "scraped_time": "2026-12-21T20:07:28.828167+00:00",
-      "time_delta_mins": 0,
-      "category": "Manufacturing",
-      "brands_mentioned": [
-        "Gucci"
-      ],
-      "keywords_matched": [],
-      "relevance_score": 3,
-      "summary": "Kering chief executive Luca de Meo has sought to clarify comments about Gucci employees, after facing criticism over remarks suggesting the luxury fashion house needed to improve staff performance. The comments prompted a backlash, with concerns over how the group’s leadership was characterising the workforce as Gucci continues to navigate a challenging period. De Meo...",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "e2da528202de",
-      "title": "Can NIKE's Pricing Strategy Counter Footwear Discounting? - TradingView",
-      "source_name": "Google News - Footwear Industry",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNakhrcUp3M2JXYWF2aUFLck9UM3NpYTN5WU5LQWp4SURUYzQ0REdpc0trekNIc2FkTHItNkhkRmxfMEVPR1F0dGNNTENBN0RFQXJNQmtxTTkzUzgzekp6bmltaWxGUWg0clNJblRBRzIzX2N1ZkZFcWtidFpxMjYtNDJIanhic29LbmdaU2wwbmJzQ1lPN3dRTFktVjlITFdOR2JkdFVfY0psWDhJYXB0LWZn?oc=5",
-      "original_publish_time": "2026-12-21T16:29:00+00:00",
-      "scraped_time": "2026-12-21T20:04:41.446690+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 5,
-      "summary": "Can NIKE's Pricing Strategy Counter Footwear Discounting? TradingView",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "28c0e75fbdfa",
-      "title": "How Arc’teryx’s New Footwear Design and Innovation Head Plans to Conquer Fresh Territory",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/don-reardon-design-innovation-footwear-arcteryx-amer-sports-1239507105/",
-      "original_publish_time": "2026-12-21T15:56:44+00:00",
-      "scraped_time": "2026-12-21T20:04:20.034257+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "Don Reardon was named vice president, design and innovation for footwear, at Arc'teryx earlier this month.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "1dace472e8cd",
-      "title": "Most Shoppers Don’t Trust AI Agents to Buy Their Shoes — Yet",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/holiday-ai-research-price-comparisons-shopping-agents-1239504905/",
-      "original_publish_time": "2026-12-21T15:40:50+00:00",
-      "scraped_time": "2026-12-21T20:04:20.036133+00:00",
-      "time_delta_mins": 0,
-      "category": "Quality",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "shoes"
-      ],
-      "relevance_score": 3,
-      "summary": "Consumers are using AI for research and price comparisons, and the use of shopping agents could be next on the horizon.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "06d0e9588180",
-      "title": "Hypebeast 2026 Gift Guide: Everyday Nike Icons and Cold-Weather Staples",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/12/hypebeast-2026-gift-guide-everyday-nike-icons-and-cold-weather-staples",
-      "original_publish_time": "2026-12-21T15:00:35+00:00",
-      "scraped_time": "2026-12-21T20:04:30.469861+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "footwear",
-        "lasting",
-        "upper"
-      ],
-      "relevance_score": 5,
-      "summary": "Holiday gifting gets much easier when the focus stays on wearable utility and lasting design. This season, Nike’s lineup hits the sweet spot between archival footwear heritage, everyday training performance and cold-weather layering. Whether shopping for a collector chasing early-2000s running silhouettes or someone dialing in a streamlined winter uniform, the brand’s latest curation delivers versatile staples built for heavy rotation.Check out below for 10 Hypebeast picks featuring Nike footwear and apparel essentials this season.Nike Moon ShoeRooted in co-founder Bill Bowerman’s original waffle-iron prototype, the Moon Shoe brings a foundational piece of '70s track heritage into the modern lineup. Its low-profile build pairs a lightweight nylon and leather upper with the signature Waffle",
       "ren_take": "",
       "image_url": ""
     }
