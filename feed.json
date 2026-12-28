@@ -1,8 +1,50 @@
 {
-  "last_updated": "2026-12-27T21:27:07.849591+00:00",
-  "total_articles": 97,
+  "last_updated": "2026-12-28T02:53:53.581029+00:00",
+  "total_articles": 99,
   "sources_checked": 60,
   "articles": [
+    {
+      "id": "f2e359d01e84",
+      "title": "A Closer Look at the Nike Air Flightposite 3 in “Black/Royal Blue”",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/nike-air-flightposite-3-black-royal-blue-io9202-001-release-info",
+      "original_publish_time": "2026-12-27T22:47:08+00:00",
+      "scraped_time": "2026-12-28T02:43:05.868849+00:00",
+      "time_delta_mins": 0,
+      "category": "Supply Chain",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "upper"
+      ],
+      "relevance_score": 3,
+      "summary": "Summary New images show the Nike Air Flightposite 3 in its original black and royal blue colorwayTwo blue straps frame the shoe’s distinctive dimpled podsA March 5, 2027 release is reported at $240 USD Name: Nike Air Flightposite 3Colorway: Black/Metallic Silver/Royal Blue/AllureSKU: IO9202-001MSRP: $240 USD (reported)Release Date: March 5, 2027 (reported)Where to Buy: TBCWhen word of a Nike Air Flightposite 3 comeback surfaced in February, the colorways were still up in the air. New product images now offer a close look at one of the originals, “Black/Royal Blue.”Eric Avar designed the third Flightposite for Nike’s Alpha Project in 2001. Its most recognizable feature is easiest to spot in profile. Two translucent, dimpled pods bulge out of the molded black upper on either side of the shoe",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "dc68fe082b3d",
+      "title": "Kiko Kostadinov Puts His ASICS Projects on Pause After a Decade",
+      "source_name": "Hypebeast",
+      "source_domain": "hypebeast.com",
+      "source_url": "https://hypebeast.com/2026/12/kiko-kostadinov-asics-partnership-pause-announcement",
+      "original_publish_time": "2026-12-27T22:09:31+00:00",
+      "scraped_time": "2026-12-28T02:43:05.872168+00:00",
+      "time_delta_mins": 0,
+      "category": "Supply Chain",
+      "brands_mentioned": [
+        "ASICS"
+      ],
+      "keywords_matched": [
+        "shoes"
+      ],
+      "relevance_score": 3,
+      "summary": "Summary Kiko Kostadinov announced a pause in his ASICS projects on InstagramThe partnership dates back to the GEL-BURZ 1 on his Spring/Summer 2018 runwayKostadinov didn’t say what the break means for ASICS NOVALIS Kiko Kostadinov is taking a break from ASICS. “A decade of Asics projects,” the designer wrote on Instagram on December 27. “What a journey and so much fun seeing our shoes reaching so many parts of the world. Now is time for a pause.”Kostadinov thanked the ASICS development team that turned his ideas into shoes. One of the earliest, the GEL-BURZ 1, made its debut on his Spring/Summer 2018 runway. By 2020, his studio was helping shape the wider ASICS SportStyle range, starting with the GEL-KAYANO 14.This fall alone, the partnership produced two very different takes on a running s",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "6aa576e136af",
       "title": "This Is adidas’ Most Ornate Loafer Yet",
@@ -85,6 +127,26 @@
       ],
       "relevance_score": 3,
       "summary": "New Balance's 9060P is an updated version of the chunky dad shoe featuring a redesigned upper. Here's everything on the debut.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "37933eaefdef",
+      "title": "Piyush Goyal urges leather, footwear industry to target $15 billion exports in next 5-6 years - DD News",
+      "source_name": "Google News - Footwear Industry",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV0JrMjZ3M3pjVnZDLVJvVnZzOWxjcEkzWnRBNjZwZGV0WGtPT19qajlGbU13M2t1b1NBRmJIT2RkYmZhbldVd05SNWpVRWF6dlBLU3o0LVZ3NGdZa1h1b1N3LVlFNVA2WHVCc0xsT0l4amVwZEdRX1lsQ3N2Mll5eHZWTEo1NzBwYkRIMTBnd2VPc0ZBY25YYWtrY0xtcUlGeE8xTHZXV3JPam44TTFLU3dnYzlEb3NI?oc=5",
+      "original_publish_time": "2026-12-27T16:50:02+00:00",
+      "scraped_time": "2026-12-28T02:43:16.824932+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "footwear",
+        "footwear industry"
+      ],
+      "relevance_score": 6,
+      "summary": "Piyush Goyal urges leather, footwear industry to target $15 billion exports in next 5-6 years DD News",
       "ren_take": "",
       "image_url": ""
     },
@@ -2035,29 +2097,6 @@
       ],
       "relevance_score": 6,
       "summary": "Vietnam’s footwear industry shifts to targeted supply chain promotion Báo VietNamNet",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "2f79d1d70625",
-      "title": "NOCTA and Nike Revisit the Air Max BW in \"Dusty Cactus\"",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/12/nocta-nike-air-max-bw-dusty-cactus-iw7854-300-first-look-release-info",
-      "original_publish_time": "2026-12-21T01:18:01+00:00",
-      "scraped_time": "2026-12-21T01:54:00.364544+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "insole",
-        "sole",
-        "upper"
-      ],
-      "relevance_score": 5,
-      "summary": "Summary Following emerging images of a \"Black/White\" pair, NOCTA and Nike have surfaced the Air Max BW \"Dusty Cactus\" as one of several colorways set to drop in 2027Closely tied to Grime and UK sneaker culture, the silhouette pairs a two-tone blue leather upper with vivid orange Swooshes, rear NOCTA hits, and a silver insoleExpected in Spring 2027 in unisex sizing, the sneaker will retail for $150 USD via NOCTA, Nike, and other retailers Name: NOCTA x Nike Air Max BW \"Dusty Cactus\"Colorway: Dusty Cactus/Safety OrangeSKU: IW7854-300MSRP: $150 USDRelease Date: Spring 2027Where to Buy: NikeNOCTA and Nike are expanding their partnership with the NOCTA x Nike Air Max BW \"Dusty Cactus\". After unveiling a run of original models through Drake’s NOCTA line—most recently the Hot Step Terra and Air M",
       "ren_take": "",
       "image_url": ""
     }
