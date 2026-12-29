@@ -1,8 +1,133 @@
 {
-  "last_updated": "2026-12-29T18:48:20.774899+00:00",
-  "total_articles": 93,
-  "sources_checked": 60,
+  "last_updated": "2026-12-29T22:53:51.151172+00:00",
+  "total_articles": 96,
+  "sources_checked": 76,
   "articles": [
+    {
+      "id": "98d749d400d3",
+      "title": "It Took One Piece of Good Leather To Make This Elegant Vans Shoe",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/vans-authentic-one-piece/",
+      "original_publish_time": "2026-12-29T22:02:19+00:00",
+      "scraped_time": "2026-12-29T22:39:37.282884+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Vans"
+      ],
+      "keywords_matched": [
+        "upper"
+      ],
+      "relevance_score": 3,
+      "summary": "Vans & Billy's drops a Premium Authentic sneaker featuring a one-piece upper. Here's everything on the super-elegant release.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "f3f2fd9e99fe",
+      "title": "Nike’s Wonderfully Wild Dunks Aren’t For Everyone",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/nike-dunk-low-animal-print/",
+      "original_publish_time": "2026-12-29T22:00:13+00:00",
+      "scraped_time": "2026-12-29T22:39:37.283394+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "sneakers"
+      ],
+      "relevance_score": 3,
+      "summary": "Nike drops \"Animal Print\" Dunk Low sneakers covered in various wild prints. Here's everything on the release.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "12b43b7893e9",
+      "title": "ASICS’s GEL-Trainer Ballet Shoes Arrive In Two New Colorways",
+      "source_name": "Sneaker News",
+      "source_domain": "sneakernews.com",
+      "source_url": "https://sneakernews.com/2026/12/29/asics-gel-trainer-sp-ballet-1203b482-100-1203b482-020/",
+      "original_publish_time": "2026-12-29T22:00:01+00:00",
+      "scraped_time": "2026-12-29T22:33:58.439340+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "ASICS"
+      ],
+      "keywords_matched": [
+        "shoes"
+      ],
+      "relevance_score": 5,
+      "summary": "If the 2020’s are to be remembered for one thing, hopefully it’s not the “Panda Dunk,” but something more meaningful. For our money, one of... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post ASICS's GEL-Trainer Ballet Shoes Arrive In Two New Colorways appeared first on Sneaker News . The post ASICS’s GEL-Trainer Ballet Shoes Arrive In Two New Colorways appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "6abe7f26376f",
+      "title": "Nike’s Air Max Sneaker-Boot Looks Even Slicker on Grey Days",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/nike-air-max-goadome-low-grey/",
+      "original_publish_time": "2026-12-29T21:57:54+00:00",
+      "scraped_time": "2026-12-29T22:39:37.283900+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "boot"
+      ],
+      "relevance_score": 5,
+      "summary": "NIke's Air Max Goadome Low gets a \"Smoke Grey\" makeover, resulting in this extra sleek take on the ACG model.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "6f5563164f31",
+      "title": "Nike's Luxe Leather Air Jordans Caught a Tokyo Drift",
+      "source_name": "Highsnobiety",
+      "source_domain": "highsnobiety.com",
+      "source_url": "https://www.highsnobiety.com/p/jordan-12-motorsport/",
+      "original_publish_time": "2026-12-29T21:56:03+00:00",
+      "scraped_time": "2026-12-29T22:39:37.284329+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Nike",
+        "Jordan"
+      ],
+      "keywords_matched": [],
+      "relevance_score": 4,
+      "summary": "The Air Jordan 12 \"Motorsport\" sneaker arrives as clean black leather take inspired by Tokyo's late-night car scene.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "f726e5454a54",
+      "title": "One of Michael Jordan’s Most Important Sneakers Is Getting a Major Update With Snakeskin",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-12-retro-heritage-reimagined-release-date-ja7878-001-1239515185/",
+      "original_publish_time": "2026-12-29T19:02:16+00:00",
+      "scraped_time": "2026-12-29T22:33:47.627644+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Jordan"
+      ],
+      "keywords_matched": [
+        "sneakers"
+      ],
+      "relevance_score": 5,
+      "summary": "Western-style stitching is also featured on the upcoming Heritage Reimagined style.",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "3cbeecab4a5a",
       "title": "Six of the Biggest Footwear Legal Dramas in 2026",
@@ -1907,67 +2032,6 @@
       ],
       "relevance_score": 6,
       "summary": "Summary The YEEZY AB-01 launches December 25 at 10 a.m. PT / 1 p.m. ETThe black boot pairs a padded collar with a rounded toe and a thick lug soleYEEZY has also listed the BB-11 jacket in black and brown, the YS-02 slide and the TC-02 coat The laces on YEEZY’s AB-01 run from the forefoot to just below the knee. The black boot arrives December 25 at 10 a.m. PT / 1 p.m. ET, according to YEEZY.In YEEZY’s November lookbook for Season 01, a model wears black lace-up boots with a cropped bomber and slim trousers tucked into the shafts. The AB-01 product photos give a closer look at the curved seam that sweeps from the heel toward the laces, leaving the tall side panel almost completely bare.Below the ankle, the proportions change. The laces taper toward a bulbous toe, and the heavily treaded sol",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "914052ebaa2a",
-      "title": "Canvas, Leather, And Suede Combine On This Patchwork Nike Air Force 1",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/12/22/nike-air-force-1-low-patchwork-jk4827-104/",
-      "original_publish_time": "2026-12-22T22:00:46+00:00",
-      "scraped_time": "2026-12-23T03:10:22.342173+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "Nike",
-        "Vans"
-      ],
-      "keywords_matched": [],
-      "relevance_score": 3,
-      "summary": "A wave of recent Vans releases, coupled with fashion’s growing nostalgia for the early 2010s, has helped bring bohemian chic back into the conversation across... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Canvas, Leather, And Suede Combine On This Patchwork Nike Air Force 1 appeared first on Sneaker News . The post Canvas, Leather, And Suede Combine On This Patchwork Nike Air Force 1 appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "738ecb41b066",
-      "title": "adidas’ “Birkenstock” Clog’s Having a Good Fuzzy Hair Day",
-      "source_name": "Highsnobiety",
-      "source_domain": "highsnobiety.com",
-      "source_url": "https://www.highsnobiety.com/p/adidas-adimule-silver-green/",
-      "original_publish_time": "2026-12-22T20:46:59+00:00",
-      "scraped_time": "2026-12-22T21:51:53.382915+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "Adidas",
-        "Birkenstock"
-      ],
-      "keywords_matched": [],
-      "relevance_score": 4,
-      "summary": "adidas releases a fuzzy suede version of its Birkenstock-style Adimules. Here's everything on the \"Silver Green\" pair.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "090f5febd673",
-      "title": "Timberland’s Hyper-Limited ‘Sonic the Hedgehog’ 6-Inch Boot Collaboration Is Back — and This Time They Made More Pairs",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/sneaker-news/sonic-the-hedgehog-timberland-premium-6-inch-waterproof-boot-tb0a5rnw05j-1239510203/",
-      "original_publish_time": "2026-12-22T19:10:29+00:00",
-      "scraped_time": "2026-12-22T21:48:03.818747+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [
-        "Timberland"
-      ],
-      "keywords_matched": [
-        "boot"
-      ],
-      "relevance_score": 5,
-      "summary": "In celebration of the iconic video game franchise's 35th anniversary.",
       "ren_take": "",
       "image_url": ""
     }
