@@ -1,8 +1,112 @@
 {
-  "last_updated": "2026-12-30T12:32:31.338928+00:00",
-  "total_articles": 98,
-  "sources_checked": 54,
+  "last_updated": "2026-12-30T18:29:00.179469+00:00",
+  "total_articles": 97,
+  "sources_checked": 60,
   "articles": [
+    {
+      "id": "43a29598d5b7",
+      "title": "The Nike KD 19 Hides In “Vivid Purple Camo”",
+      "source_name": "Sneaker News",
+      "source_domain": "sneakernews.com",
+      "source_url": "https://sneakernews.com/2026/12/30/nike-kd-19-vivid-purple-camo-ix5218-500/",
+      "original_publish_time": "2026-12-30T17:30:19+00:00",
+      "scraped_time": "2026-12-30T18:18:09.082569+00:00",
+      "time_delta_mins": 0,
+      "category": "Leather",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "hide"
+      ],
+      "relevance_score": 5,
+      "summary": "Whether Kevin Durant and Nike get back together or not, his signature line will remain in rotation. That includes the expected launch of the Nike... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post The Nike KD 19 Hides In \"Vivid Purple Camo\" appeared first on Sneaker News . The post The Nike KD 19 Hides In “Vivid Purple Camo” appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "5dd3776dfc03",
+      "title": "Vans’ Hottest Collaborator Is Going Tropical for Its Next Sneaker",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/sneaker-news/satoshi-nakamoto-vans-era-round-jewel-release-date-1239516099/",
+      "original_publish_time": "2026-12-30T17:24:20+00:00",
+      "scraped_time": "2026-12-30T18:17:53.657828+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [
+        "Vans"
+      ],
+      "keywords_matched": [
+        "midsole",
+        "sole"
+      ],
+      "relevance_score": 4,
+      "summary": "Satoshi Nakamoto brings palm trees and new midsole branding to the Era.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "dbf3a8e8d7c7",
+      "title": "From On to JD Sports, These Were the 10 Biggest Footwear CEO Changes of 2026",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/biggest-footwear-ceo-changes-2026-end-of-the-year-review-1239515198/",
+      "original_publish_time": "2026-12-30T16:48:30+00:00",
+      "scraped_time": "2026-12-30T18:17:53.659734+00:00",
+      "time_delta_mins": 0,
+      "category": "Supply Chain",
+      "brands_mentioned": [
+        "Mephisto"
+      ],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 4,
+      "summary": "On, Mephisto USA, Hoff and more footwear companies hired new chief executive officers this year.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "b9c174f2e861",
+      "title": "How Top Shoe Brands Were Impacted by Bankrupt Retailers in 2026",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/retail-unsecured-creditors-bankruptcies-saks-harvey-nichols-1239511764/",
+      "original_publish_time": "2026-12-30T14:00:00+00:00",
+      "scraped_time": "2026-12-30T18:17:53.660229+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "shoe brand"
+      ],
+      "relevance_score": 3,
+      "summary": "The bankruptcies of Saks Global and Harvey Nichols made big waves in the luxury industry.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "2200f9c13739",
+      "title": "ASICS Sprints Ahead in India with 42.3% Revenue Growth; Retail Network Reaches 156 Stores",
+      "source_name": "Apparel Resources",
+      "source_domain": "apparelresources.com",
+      "source_url": "https://apparelresources.com/business-news/retail/asics-sprints-ahead-india-42-3-revenue-growth-retail-network-reaches-156-stores/",
+      "original_publish_time": "2026-12-30T13:56:14+00:00",
+      "scraped_time": "2026-12-30T18:22:00.760830+00:00",
+      "time_delta_mins": 0,
+      "category": "Supply Chain",
+      "brands_mentioned": [
+        "ASICS"
+      ],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 3,
+      "summary": "Japanese sportswear brand ASICS recorded a 42.3% increase in revenue from India in FY26, making the country its fastest-growing international market. The company attributed the performance to rising health awareness, greater participation in running and fitness activities and increasing demand for performance-oriented footwear. India has also emerged as one of its key growth markets. ASICS […] The post ASICS Sprints Ahead in India with 42.3% Revenue Growth; Retail Network Reaches 156 Stores appeared first on Apparel Resources .",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "bace7004eeb5",
       "title": "Young Thug's SP5DER Covers the adidas Superstar \"Snakeskin\" in Scales, Shell Toe Included",
@@ -332,6 +436,27 @@
       "keywords_matched": [],
       "relevance_score": 4,
       "summary": "The Air Jordan 12 \"Motorsport\" sneaker arrives as clean black leather take inspired by Tokyo's late-night car scene.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "da5af1805850",
+      "title": "A Darth Vader Adidas Superstar With Lightsaber Stripes Is Coming for ‘Star Wars’ 50th Anniversary",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/sneaker-news/star-wars-adidas-superstar-darth-vader-release-date-1239515488/",
+      "original_publish_time": "2026-12-29T21:06:30+00:00",
+      "scraped_time": "2026-12-30T18:17:53.660601+00:00",
+      "time_delta_mins": 0,
+      "category": "Trade Data",
+      "brands_mentioned": [
+        "Adidas"
+      ],
+      "keywords_matched": [
+        "sneakers"
+      ],
+      "relevance_score": 3,
+      "summary": "Expect many more sneakers to come from the franchise's longtime licensee.",
       "ren_take": "",
       "image_url": ""
     },
@@ -1919,152 +2044,6 @@
       ],
       "relevance_score": 3,
       "summary": "Nike has never shied away from taking a big swing aesthetically. How could imagination-defying footwear like the Air Mag become reality if not? Even so,... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Slick Pony Hair Appears On The Nike Air Max 95 appeared first on Sneaker News . The post Slick Pony Hair Appears On The Nike Air Max 95 appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "ddceefd81c63",
-      "title": "Caitlin Clark’s New Taylor Swift-themed Nikes Are Coming Out Soon — Here’s the Best Look Yet",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/sneaker-news/nike-caitlin-1-premium-friendship-bracelet-release-date-jj9579-900-1239511419/",
-      "original_publish_time": "2026-12-23T18:13:03+00:00",
-      "scraped_time": "2026-12-23T21:48:00.607848+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "sneakers"
-      ],
-      "relevance_score": 3,
-      "summary": "Find a full look at the soon-to-be-released \"Friendship Bracelet\" sneakers.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "52e688b8d45e",
-      "title": "The Nike Moon Shoe Goes Full Reflective",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/12/23/nike-moon-shoe-reflective-ix4828-001/",
-      "original_publish_time": "2026-12-23T18:00:24+00:00",
-      "scraped_time": "2026-12-23T21:48:11.156426+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "upper"
-      ],
-      "relevance_score": 3,
-      "summary": "The Nike Moon Shoe has surfaced in a new colorway that feels all too perfectly aligned with its namesake, arriving with all-reflective uppers for Spring... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post The Nike Moon Shoe Goes Full Reflective appeared first on Sneaker News . The post The Nike Moon Shoe Goes Full Reflective appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "08652a21c9a4",
-      "title": "The Nike Air Max Goadome Continues Its Croc Movement In Green",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/12/23/nike-air-goadome-low-croc-cosmic-bonsai-iv4517-300/",
-      "original_publish_time": "2026-12-23T17:30:40+00:00",
-      "scraped_time": "2026-12-23T17:45:38.357845+00:00",
-      "time_delta_mins": 0,
-      "category": "Sustainability",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "footwear"
-      ],
-      "relevance_score": 3,
-      "summary": "For those who try to keep their kicks as pristine as possible, colder weather once heralded a huge downturn in the footwear at your disposal.... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post The Nike Air Max Goadome Continues Its Croc Movement In Green appeared first on Sneaker News . The post The Nike Air Max Goadome Continues Its Croc Movement In Green appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "0d28e092fff2",
-      "title": "Foot Locker’s New AI Shopping Tool Lets Consumers Pair New Sneakers to What’s Already in Their Closets",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/foot-locker-fits-ai-shopping-tool-details-1239511276/",
-      "original_publish_time": "2026-12-23T17:22:47+00:00",
-      "scraped_time": "2026-12-23T17:45:27.776618+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "sneakers"
-      ],
-      "relevance_score": 3,
-      "summary": "Foot Locker’s chief technology officer Amit Shah explains how the tool works in a new interview.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "fd0986b0ec39",
-      "title": "What Can Be Learned From Nike and Jordan Brand’s Most-wanted Sneakers of 2026",
-      "source_name": "Footwear News",
-      "source_domain": "footwearnews.com",
-      "source_url": "https://wwd.com/footwear-news/sneaker-news/nike-jordan-most-wanted-sneakers-2026-1239510993/",
-      "original_publish_time": "2026-12-23T16:32:11+00:00",
-      "scraped_time": "2026-12-23T17:45:27.778953+00:00",
-      "time_delta_mins": 0,
-      "category": "Brand News",
-      "brands_mentioned": [
-        "Nike",
-        "Jordan"
-      ],
-      "keywords_matched": [
-        "sneakers"
-      ],
-      "relevance_score": 7,
-      "summary": "Travis Scott and Kobe Bryant remain major forces, while Mind is Nike's new technology leader.",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "e3a507ec55e4",
-      "title": "The Nike Kobe AD Protro “Black/Off-Noir” Features Speckled Midsoles",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/12/23/nike-kobe-ad-protro-black-off-noir-io8233-003/",
-      "original_publish_time": "2026-12-23T16:00:34+00:00",
-      "scraped_time": "2026-12-23T17:45:38.360935+00:00",
-      "time_delta_mins": 0,
-      "category": "Sustainability",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "midsole",
-        "sole"
-      ],
-      "relevance_score": 8,
-      "summary": "Kobe Brand is already a pretty unmissable, integral part of the overall Nike ecosystem. The headlines coming out of Nike Investor Day are pointing to... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post The Nike Kobe AD Protro \"Black/Off-Noir\" Features Speckled Midsoles appeared first on Sneaker News . The post The Nike Kobe AD Protro “Black/Off-Noir” Features Speckled Midsoles appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "042ef9f87074",
-      "title": "Nike Gives the Air Max Goadome Low a Green Croc Finish",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/12/nike-air-max-goadome-low-cosmic-bonsai-iv4517-300-release-info",
-      "original_publish_time": "2026-12-23T13:20:55+00:00",
-      "scraped_time": "2026-12-23T17:45:38.257625+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "sole",
-        "upper"
-      ],
-      "relevance_score": 4,
-      "summary": "Summary The Nike Air Max Goadome Low has surfaced in “Cosmic Bonsai”Dark green croc-embossed leather wraps the low-cut upper above a black lug soleSneaker Wars lists a possible January 4 release, but Nike has yet to confirm timing Name: Nike Air Max Goadome Low “Cosmic Bonsai”Colorway: Cosmic Bonsai/Cosmic Bonsai/BlackSKU: IV4517-300Release Date: TBCWhere to Buy: NikeNike has traded the bright yellow of its “Vivid Sulfur” Air Max Goadome Low for a deep green. On the new “Cosmic Bonsai” pair, the green leather looks almost black until the light catches the raised edges of the scales.The embossed pattern runs from the toe box to the heel, stopping just short of the smooth green collar. Round green laces run through holes punched straight into the leather, leaving a tiny metallic Swoosh near ",
       "ren_take": "",
       "image_url": ""
     }
