@@ -1,8 +1,55 @@
 {
-  "last_updated": "2026-12-31T12:57:04.349500+00:00",
+  "last_updated": "2026-12-31T18:37:52.471442+00:00",
   "total_articles": 95,
   "sources_checked": 60,
   "articles": [
+    {
+      "id": "1dcc284f168c",
+      "title": "Nike, Birkenstock, On, Kith and More Footwear Companies Opening New Stores in 2027",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/shoe-store-openings-2027-1239516696/",
+      "original_publish_time": "2026-12-31T15:30:00+00:00",
+      "scraped_time": "2026-12-31T18:26:54.828472+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [
+        "Nike",
+        "Salomon",
+        "Timberland",
+        "Birkenstock"
+      ],
+      "keywords_matched": [
+        "boot",
+        "footwear"
+      ],
+      "relevance_score": 10,
+      "summary": "Other openings are slated to come from Boot Barn, Salomon and Timberland.",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "457db0ca5d89",
+      "title": "Puma, Allbirds and More Brand Deals That Made Headlines in 2026",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/mergers-acquisitions-2026-footwear-puma-allbirds-1239512018/",
+      "original_publish_time": "2026-12-31T14:30:00+00:00",
+      "scraped_time": "2026-12-31T18:26:54.831228+00:00",
+      "time_delta_mins": 0,
+      "category": "Supply Chain",
+      "brands_mentioned": [
+        "Puma",
+        "Allbirds"
+      ],
+      "keywords_matched": [
+        "footwear"
+      ],
+      "relevance_score": 5,
+      "summary": "Several sizable transactions in 2026 occurred in the footwear space, including Anta Sports' 29 percent stake in Puma, valued at $1.8 billion.",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "55ba0236ef47",
       "title": "India’s VKC Targets Wider Market with Affordable, Fashion-Led Footwear - Machine Maker",
@@ -252,6 +299,25 @@
       ],
       "relevance_score": 3,
       "summary": "After a Brutal Year for Footwear Stocks, Can Steven Madden Find Its Footing? TradingView",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "55488bc12057",
+      "title": "Complex’s Favorite Sneakers of 2026 - Complex",
+      "source_name": "Google News - Sneaker Brand",
+      "source_domain": "news.google.com",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUHN0VkFJbWJjQjQ4N1c3MDdUNzlIeWQ1NU5yNTh0SmlWaG5WbllfVnFraXVNSXd6S19zS3hZQWpzdDVTOWdYM3UzNE1XXy0xSjNlekZVcXdpQUVLS2RPNUdLMjAybU5MTmtvR1dfZmVJcEVjR3ZqT3Vma29PTzVJVENrNE0wS00?oc=5",
+      "original_publish_time": "2026-12-30T15:00:05+00:00",
+      "scraped_time": "2026-12-31T18:27:17.012650+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [],
+      "keywords_matched": [
+        "sneakers"
+      ],
+      "relevance_score": 3,
+      "summary": "Complex’s Favorite Sneakers of 2026 Complex",
       "ren_take": "",
       "image_url": ""
     },
@@ -1931,67 +1997,6 @@
       ],
       "relevance_score": 9,
       "summary": "Summary Timothée Chalamet and stylist Taylor McNeill co-designed the Sand Walker with adidas for the Dune: Part Three press tour.The leather boot pairs a strap closure with an UltraBOOST sole.adidas made the boots exclusively for Chalamet, with no retail release announced. Timothée Chalamet’s custom adidas Sand Walker borrows its shape from the boots worn with Fremen stillsuits in Dune. Beneath the leather upper sits the distinctive pebbled foam sole of the adidas UltraBOOST.Chalamet and his stylist Taylor McNeill worked with adidas to design the boot for the Dune: Part Three press tour, according to GQ. A broad leather strap wraps across the ankle, while a second panel runs down the instep in place of exposed laces.The black pair pictured here takes its name from Giedi Prime, the industri",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "eb4a09c5c880",
-      "title": "Kevin Durant wears his signature Nike sneakers during game after split from company - Fox News",
-      "source_name": "Google News - Sneaker Brand",
-      "source_domain": "news.google.com",
-      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSFZjZERhWlpYbnR2ajJ5M2hGM1U2ODU4d2pLdjNPenZuRFIzcjl1MEFrYnRiWlR5c0Q2X0t2VExGR2syNkdkTmZBUzJMZFNxcGRmS1Y2MnVwa1Etck1KNzlYR2FxaG0wblAyRklUNF9wX0hKeUdTak9QeEExMlJZLXM2V0FSbTFid05UWVlwY1VGNk54aWp2R3NZWDRRR1d2cUlpd1hvazF3Wno4QVFrTVdVOA?oc=5",
-      "original_publish_time": "2026-12-24T18:19:56+00:00",
-      "scraped_time": "2026-12-26T11:20:04.622745+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "sneakers"
-      ],
-      "relevance_score": 5,
-      "summary": "Kevin Durant wears his signature Nike sneakers during game after split from company Fox News",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "47c370a9a3c9",
-      "title": "Could There Still Be Hope For The Kevin Durant Nike Relationship?",
-      "source_name": "Sneaker News",
-      "source_domain": "sneakernews.com",
-      "source_url": "https://sneakernews.com/2026/12/24/kevin-durant-says-he-hopes-to-continue-nike-relationship/",
-      "original_publish_time": "2026-12-24T16:00:06+00:00",
-      "scraped_time": "2026-12-24T17:33:54.677131+00:00",
-      "time_delta_mins": 0,
-      "category": "Retail",
-      "brands_mentioned": [
-        "Nike"
-      ],
-      "keywords_matched": [
-        "sneakers"
-      ],
-      "relevance_score": 3,
-      "summary": "There are few storylines in basketball sneakers in the past decade that have caught us by surprise more than the news of the Nike-Kevin Durant... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Could There Still Be Hope For The Kevin Durant Nike Relationship? appeared first on Sneaker News . The post Could There Still Be Hope For The Kevin Durant Nike Relationship? appeared first on Sneaker News .",
-      "ren_take": "",
-      "image_url": ""
-    },
-    {
-      "id": "f4587f7b603b",
-      "title": "The North Face Hides Yosemite Inside 300 Down Parkas and Vests",
-      "source_name": "Hypebeast",
-      "source_domain": "hypebeast.com",
-      "source_url": "https://hypebeast.com/2026/12/the-north-face-shaded-dyeing-sierra-parka-vest-yosemite-japan-release",
-      "original_publish_time": "2026-12-24T13:19:46+00:00",
-      "scraped_time": "2026-12-24T17:33:54.537167+00:00",
-      "time_delta_mins": 0,
-      "category": "Leather",
-      "brands_mentioned": [],
-      "keywords_matched": [
-        "hide"
-      ],
-      "relevance_score": 3,
-      "summary": "The North Face has lined its Shaded-Dyeing Sierra Parka and Vest with a black-and-white photograph of Yosemite National Park by Yuri Shibuya. Just 300 pieces will go on sale in Japan on January 2, 2027, split between 200 parkas and 100 vests.The shell echoes the weathered surface of rock. The North Face dyes each piece after sewing it together, so the gray varies across the down-filled panels and fades along the seams. The result is a different pattern on every piece. Inside, an inkjet print stretches the landscape across the lining, with the peaks rising from the hem of the vest.The parka takes its shape from the brand’s 1970 Sierra, retaining the generous cut and two large flap pockets. The vest keeps the same broad horizontal quilting.The Shaded-Dyeing Sierra Parka is priced at ¥165,000",
       "ren_take": "",
       "image_url": ""
     }
