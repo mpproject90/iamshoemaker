@@ -1,8 +1,71 @@
 {
-  "last_updated": "2026-12-31T18:37:52.471442+00:00",
-  "total_articles": 95,
+  "last_updated": "2026-12-31T22:38:22.081824+00:00",
+  "total_articles": 98,
   "sources_checked": 60,
   "articles": [
+    {
+      "id": "772dfa1dcc9f",
+      "title": "This Nike Air Force 1 Low Grabs Grungy Canvas",
+      "source_name": "Sneaker News",
+      "source_domain": "sneakernews.com",
+      "source_url": "https://sneakernews.com/2026/12/31/nike-air-force-1-low-canvas-off-noir-brownstone-ir3544-001/",
+      "original_publish_time": "2026-12-31T21:00:12+00:00",
+      "scraped_time": "2026-12-31T22:27:45.398704+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [
+        "boot"
+      ],
+      "relevance_score": 3,
+      "summary": "We’ve seen the Nike Air Force 1 in ’80s glam rock hair, as an ultra-high boot, with formal square toes — all within the last... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post This Nike Air Force 1 Low Grabs Grungy Canvas appeared first on Sneaker News . The post This Nike Air Force 1 Low Grabs Grungy Canvas appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "3e04b12e642b",
+      "title": "Paris Saint-Germain Finally Gets Its Own Nike Air Force 1",
+      "source_name": "Sneaker News",
+      "source_domain": "sneakernews.com",
+      "source_url": "https://sneakernews.com/2026/12/31/nike-air-force-1-low-psg-ja7533-400/",
+      "original_publish_time": "2026-12-31T20:30:47+00:00",
+      "scraped_time": "2026-12-31T22:27:45.400244+00:00",
+      "time_delta_mins": 0,
+      "category": "Brand News",
+      "brands_mentioned": [
+        "Nike"
+      ],
+      "keywords_matched": [],
+      "relevance_score": 3,
+      "summary": "Paris Saint-Germain’s partnership with Nike Inc. has delivered myriad Jordans with a sprinkling of Nike styles mixed in. But even with the Jumpman serving as... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Paris Saint-Germain Finally Gets Its Own Nike Air Force 1 appeared first on Sneaker News . The post Paris Saint-Germain Finally Gets Its Own Nike Air Force 1 appeared first on Sneaker News .",
+      "ren_take": "",
+      "image_url": ""
+    },
+    {
+      "id": "d19575fb2b9d",
+      "title": "Gen Z’s Changing the Meaning of Active Culture",
+      "source_name": "Footwear News",
+      "source_domain": "footwearnews.com",
+      "source_url": "https://wwd.com/footwear-news/shoe-industry-news/gen-z-movement-shoes-asics-adidas-adizero-hoka-active-1239516997/",
+      "original_publish_time": "2026-12-31T20:18:46+00:00",
+      "scraped_time": "2026-12-31T22:27:34.692552+00:00",
+      "time_delta_mins": 0,
+      "category": "Retail",
+      "brands_mentioned": [
+        "Adidas",
+        "ASICS",
+        "Hoka"
+      ],
+      "keywords_matched": [
+        "shoes"
+      ],
+      "relevance_score": 4,
+      "summary": "Gen Z's focus is on consistency in movement; their top three running shoes in 2026 were the Asics Novablast, Adidas Adizero Evo SL and Hoka Clifton.",
+      "ren_take": "",
+      "image_url": ""
+    },
     {
       "id": "1dcc284f168c",
       "title": "Nike, Birkenstock, On, Kith and More Footwear Companies Opening New Stores in 2027",
